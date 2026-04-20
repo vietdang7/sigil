@@ -245,15 +245,17 @@ profiles:
     aggressive_conjunction_drop: true   # drop redundant "that", conjunctions
     preserve_capitalized_multiword: false
     warn_on_legal_indicators: true      # v1: detector-only warning
-    warn_on_medical_indicators: true
+    legal_density_threshold: 2          # warn if ≥2 legal indicators per 100 words
 ```
+
+Medical / scientific / creative indicator detectors are deferred to v2 along with their profiles (§4.4).
 
 ### 4.3 Legal content detector (v1 warning-only)
 
-Triggers a stderr warning when density exceeds threshold:
+Triggers a stderr warning when indicator density exceeds **2 matches per 100 words** (configurable via `legal_density_threshold`):
 
-- English indicators: `shall`, `hereby`, `thereof`, `whereas`, `pursuant to`, `notwithstanding`, `herein`, `aforementioned`
-- Vietnamese indicators: `Điều`, `Khoản`, `Điểm`, `Nghị định`, `Luật số`, `theo quy định`, `tại khoản`
+- English indicators: `shall`, `hereby`, `thereof`, `whereas`, `pursuant to`, `notwithstanding`, `herein`, `aforementioned`, `wherein`, `thereunder`
+- Vietnamese indicators: `Điều`, `Khoản`, `Điểm`, `Nghị định`, `Luật số`, `theo quy định`, `tại khoản`, `căn cứ`, `quy định tại`
 
 **Warning text:**
 > ⚠️ Legal/regulatory content detected. SIGIL v1 General profile may lose legal precision (modal verbs, defined terms, cross-references). Recommend: manual review of output, or wait for v2 Legal profile.
