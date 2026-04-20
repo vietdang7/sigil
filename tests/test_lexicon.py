@@ -71,3 +71,27 @@ idioms:
     # Longest phrase first
     assert lex.idioms[0][0] == "write a test"
     assert lex.idioms[-1][0] == "a"
+
+
+def test_lexicon_loader_safe_on_empty_file(tmp_path):
+    f = tmp_path / "empty.yml"
+    f.write_text("", encoding="utf-8")
+    lex = Lexicon.from_file(str(f))
+    assert lex.version == "unknown"
+    assert lex.lookup("anything") is None
+
+
+def test_lexicon_missing_sections_ok(tmp_path):
+    f = tmp_path / "minimal.yml"
+    f.write_text(
+        """
+meta: {version: "0.1"}
+verbs:
+  - {sigil: X, en: [foo], vi: []}
+""",
+        encoding="utf-8",
+    )
+    lex = Lexicon.from_file(str(f))
+    assert lex.lookup("foo") == "X"
+    assert lex.idioms == []
+    assert lex.preserve_patterns == []

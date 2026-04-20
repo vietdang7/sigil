@@ -9,8 +9,7 @@ classes (Lexicon, Profile).
 from __future__ import annotations
 
 import yaml
-from dataclasses import dataclass, field
-from pathlib import Path
+from dataclasses import dataclass
 from typing import Optional
 
 
@@ -30,7 +29,7 @@ class Lexicon:
     @classmethod
     def from_file(cls, path: str) -> "Lexicon":
         with open(path, "r", encoding="utf-8") as f:
-            data = yaml.safe_load(f)
+            data = yaml.safe_load(f) or {}
         version = data.get("meta", {}).get("version", "unknown")
 
         lookup: dict = {}

@@ -4,7 +4,7 @@ meta:
   tokenizer_reference: "cl100k_base"
 
 verbs:
-  - {sigil: 析, en: [analyze, examine, study, inspect], vi: [phân tích, xem xét]}
+  - {sigil: 析, en: [analyze, examine, study], vi: [phân tích, xem xét]}
   - {sigil: 釋, en: [explain, describe, clarify], vi: [giải thích, mô tả]}
   - {sigil: 檢, en: [check, verify, inspect], vi: [kiểm tra]}
   - {sigil: 修, en: [fix, repair, modify], vi: [sửa]}
