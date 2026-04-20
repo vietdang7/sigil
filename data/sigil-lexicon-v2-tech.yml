@@ -1,0 +1,342 @@
+# SIGIL v2 Lexicon — Tokenizer-native compression for Vietnamese
+#
+# Strategy: map long VN phrases → short English acronyms + ASCII abbreviations
+# that are already 1-2 tokens in BPE tokenizers (cl100k, Claude).
+#
+# Three entry classes:
+#   - acronyms: canonical industry acronyms (ERC, IRC, LDN, LDT...) — LLMs know these
+#   - phrases:  multi-word VN → ≤2-word English replacement
+#   - words:    single VN word → single English word replacement
+#
+# Case-insensitive match on full phrase. Longest phrase first at substitute time.
+
+meta:
+  version: "2.0"
+  tokenizer_reference: "cl100k_base + claude-sonnet-4.5"
+  primary_language: "vi"
+  focus_domains: ["legal", "business", "tech"]
+
+# =============================================================================
+# LEGAL DOCUMENTS & REFERENCES
+# =============================================================================
+acronyms:
+  - {sigil: "LDN",     vi: ["Luật Doanh nghiệp"], en: []}
+  - {sigil: "LDT",     vi: ["Luật Đầu tư"], en: []}
+  - {sigil: "LCK",     vi: ["Luật Chứng khoán"], en: []}
+  - {sigil: "LLD",     vi: ["Luật Lao động", "Bộ luật Lao động"], en: []}
+  - {sigil: "LTM",     vi: ["Luật Thương mại"], en: []}
+  - {sigil: "LTC",     vi: ["Luật Thuế"], en: []}
+  - {sigil: "LDD",     vi: ["Luật Đất đai"], en: []}
+  - {sigil: "LSH",     vi: ["Luật Sở hữu trí tuệ"], en: []}
+  - {sigil: "ND",      vi: ["Nghị định"], en: []}
+  - {sigil: "TT",      vi: ["Thông tư"], en: []}
+  - {sigil: "QD",      vi: ["Quyết định"], en: []}
+  - {sigil: "CV",      vi: ["Công văn"], en: []}
+  - {sigil: "VBPL",    vi: ["văn bản pháp luật", "văn bản quy phạm pháp luật"], en: []}
+
+  # Business entity types — canonical English acronyms
+  - {sigil: "ERC",     vi: ["Giấy chứng nhận đăng ký doanh nghiệp", "giấy chứng nhận đăng ký doanh nghiệp"], en: []}
+  - {sigil: "IRC",     vi: ["Giấy chứng nhận đăng ký đầu tư", "giấy chứng nhận đăng ký đầu tư"], en: []}
+  - {sigil: "BRC",     vi: ["Giấy chứng nhận đăng ký kinh doanh"], en: []}
+  - {sigil: "LLC",     vi: ["công ty trách nhiệm hữu hạn", "Công ty TNHH", "công ty TNHH"], en: []}
+  - {sigil: "JSC",     vi: ["công ty cổ phần", "Công ty cổ phần"], en: []}
+  - {sigil: "SME",     vi: ["doanh nghiệp nhỏ và vừa", "doanh nghiệp vừa và nhỏ"], en: []}
+  - {sigil: "SOE",     vi: ["doanh nghiệp nhà nước"], en: []}
+  - {sigil: "FDI_Ent", vi: ["doanh nghiệp có vốn đầu tư nước ngoài", "Doanh nghiệp có vốn đầu tư nước ngoài"], en: []}
+  - {sigil: "FDI",     vi: ["nhà đầu tư nước ngoài", "đầu tư trực tiếp nước ngoài"], en: []}
+
+  # Administrative bodies
+  - {sigil: "ProvPC",  vi: ["Ủy ban nhân dân cấp tỉnh", "UBND cấp tỉnh", "Uỷ ban nhân dân cấp tỉnh"], en: []}
+  - {sigil: "DistPC",  vi: ["Ủy ban nhân dân cấp huyện", "UBND cấp huyện"], en: []}
+  - {sigil: "CmPC",    vi: ["Ủy ban nhân dân cấp xã", "UBND cấp xã"], en: []}
+  - {sigil: "BR",      vi: ["Phòng đăng ký kinh doanh", "Cơ quan đăng ký kinh doanh"], en: []}
+  - {sigil: "MPI",     vi: ["Bộ Kế hoạch và Đầu tư"], en: []}
+  - {sigil: "MOF",     vi: ["Bộ Tài chính"], en: []}
+  - {sigil: "MOJ",     vi: ["Bộ Tư pháp"], en: []}
+  - {sigil: "NA",      vi: ["Quốc hội"], en: []}
+  - {sigil: "Gov",     vi: ["Chính phủ"], en: []}
+
+# =============================================================================
+# LEGAL / BUSINESS ROLES & CONCEPTS
+# =============================================================================
+phrases:
+  # Roles
+  - {sigil: "LegalRep",         vi: ["người đại diện theo pháp luật", "Người đại diện theo pháp luật"], en: ["legal representative"]}
+  - {sigil: "Director",          vi: ["Giám đốc", "giám đốc"], en: []}
+  - {sigil: "GenDirector",       vi: ["Tổng giám đốc", "tổng giám đốc"], en: []}
+  - {sigil: "BoardChair",        vi: ["Chủ tịch Hội đồng quản trị", "Chủ tịch HĐQT"], en: []}
+  - {sigil: "BoD",               vi: ["Hội đồng quản trị", "HĐQT"], en: []}
+  - {sigil: "BoM",               vi: ["Hội đồng thành viên", "HĐTV"], en: []}
+  - {sigil: "SH",                vi: ["cổ đông", "Cổ đông"], en: ["shareholder"]}
+  - {sigil: "Member",            vi: ["thành viên góp vốn"], en: []}
+  - {sigil: "Investor",          vi: ["nhà đầu tư", "Nhà đầu tư"], en: []}
+
+  # Core legal documents / concepts
+  - {sigil: "Charter",           vi: ["Điều lệ công ty", "điều lệ công ty", "Điều lệ", "điều lệ"], en: []}
+  - {sigil: "CharterCapital",    vi: ["vốn điều lệ"], en: []}
+  - {sigil: "InvCapital",        vi: ["vốn đầu tư"], en: []}
+  - {sigil: "OwnCapital",        vi: ["vốn chủ sở hữu"], en: []}
+  - {sigil: "ContribCapital",    vi: ["vốn góp"], en: []}
+  - {sigil: "Shares",            vi: ["cổ phần", "Cổ phần"], en: []}
+  - {sigil: "CommonShare",       vi: ["cổ phần phổ thông"], en: []}
+  - {sigil: "PreferredShare",    vi: ["cổ phần ưu đãi"], en: []}
+  - {sigil: "DividendShare",     vi: ["cổ phần ưu đãi cổ tức"], en: []}
+  - {sigil: "VotingShare",       vi: ["cổ phần ưu đãi biểu quyết"], en: []}
+  - {sigil: "Dividend",          vi: ["cổ tức"], en: []}
+  - {sigil: "RightsDuties",      vi: ["quyền và nghĩa vụ", "Quyền và nghĩa vụ"], en: []}
+  - {sigil: "RightsObligations", vi: ["quyền và trách nhiệm"], en: []}
+
+  # Actions
+  - {sigil: "Establish",         vi: ["thành lập", "thành lập doanh nghiệp", "thành lập công ty"], en: []}
+  - {sigil: "Dissolve",          vi: ["giải thể", "giải thể doanh nghiệp"], en: []}
+  - {sigil: "Bankruptcy",        vi: ["phá sản", "tuyên bố phá sản"], en: []}
+  - {sigil: "Merge",             vi: ["sáp nhập", "hợp nhất"], en: []}
+  - {sigil: "Acquire",           vi: ["mua lại", "thâu tóm"], en: []}
+  - {sigil: "Transfer",          vi: ["chuyển nhượng", "chuyển nhượng cổ phần"], en: []}
+  - {sigil: "Contribute",        vi: ["góp vốn"], en: []}
+  - {sigil: "Register",          vi: ["đăng ký", "đăng ký doanh nghiệp"], en: []}
+  - {sigil: "Approve",           vi: ["phê duyệt", "chấp thuận"], en: []}
+  - {sigil: "Issue",             vi: ["cấp", "cấp giấy chứng nhận"], en: []}
+  - {sigil: "Submit",            vi: ["nộp", "nộp hồ sơ"], en: []}
+  - {sigil: "Comply",            vi: ["tuân thủ", "chấp hành"], en: []}
+  - {sigil: "Violate",           vi: ["vi phạm"], en: []}
+
+  # Procedures / documents
+  - {sigil: "Dossier",           vi: ["hồ sơ", "bộ hồ sơ"], en: []}
+  - {sigil: "Procedure",         vi: ["thủ tục", "quy trình"], en: []}
+  - {sigil: "Cert",              vi: ["giấy chứng nhận", "chứng nhận"], en: []}
+  - {sigil: "License",           vi: ["giấy phép", "giấy phép kinh doanh"], en: []}
+  - {sigil: "Permit",            vi: ["giấy phép hoạt động"], en: []}
+  - {sigil: "Resolution",        vi: ["nghị quyết", "quyết nghị"], en: []}
+  - {sigil: "Contract",          vi: ["hợp đồng"], en: []}
+  - {sigil: "Agreement",         vi: ["thỏa thuận"], en: []}
+
+  # Legal status
+  - {sigil: "LegalEntity",       vi: ["pháp nhân", "tư cách pháp nhân"], en: []}
+  - {sigil: "Liability",         vi: ["trách nhiệm pháp lý", "nghĩa vụ pháp lý"], en: []}
+  - {sigil: "LimitedLiab",       vi: ["trách nhiệm hữu hạn"], en: []}
+  - {sigil: "UnlimitedLiab",     vi: ["trách nhiệm vô hạn"], en: []}
+  - {sigil: "Authority",         vi: ["thẩm quyền"], en: []}
+  - {sigil: "Right",             vi: ["quyền", "quyền hạn"], en: []}
+  - {sigil: "Duty",              vi: ["nghĩa vụ", "trách nhiệm"], en: []}
+
+  # Tax / financial
+  - {sigil: "CIT",               vi: ["thuế thu nhập doanh nghiệp"], en: []}
+  - {sigil: "PIT",               vi: ["thuế thu nhập cá nhân"], en: []}
+  - {sigil: "VAT",               vi: ["thuế giá trị gia tăng"], en: []}
+  - {sigil: "SCT",               vi: ["thuế tiêu thụ đặc biệt"], en: []}
+  - {sigil: "TaxCode",           vi: ["mã số thuế"], en: []}
+  - {sigil: "TaxDecl",           vi: ["tờ khai thuế", "khai thuế"], en: []}
+  - {sigil: "TaxIncentive",      vi: ["ưu đãi thuế"], en: []}
+  - {sigil: "TaxExempt",         vi: ["miễn thuế"], en: []}
+  - {sigil: "TaxReduce",         vi: ["giảm thuế"], en: []}
+  - {sigil: "InvIncentive",      vi: ["ưu đãi đầu tư"], en: []}
+
+  # Reference patterns ("theo quy định tại Khoản X Điều Y")
+  - {sigil: "per",               vi: ["theo quy định tại", "theo quy định", "căn cứ quy định tại", "căn cứ theo quy định"], en: []}
+  - {sigil: "RegAt",             vi: ["quy định tại", "quy định ở"], en: []}
+
+  # Common legal verbs
+  - {sigil: "Provide",           vi: ["quy định", "có quy định"], en: []}
+  - {sigil: "State",             vi: ["nêu rõ", "nêu"], en: []}
+  - {sigil: "Stipulate",         vi: ["quy định rõ", "nêu rõ"], en: []}
+  - {sigil: "Apply",             vi: ["áp dụng"], en: []}
+  - {sigil: "Effective",         vi: ["có hiệu lực", "hiệu lực thi hành"], en: []}
+  - {sigil: "Expire",            vi: ["hết hiệu lực"], en: []}
+
+# =============================================================================
+# COMMON WORDS (verbs, connectors)
+# =============================================================================
+words:
+  # Verbs
+  - {sigil: "anl",       vi: ["phân tích"], en: []}
+  - {sigil: "exp",       vi: ["giải thích"], en: []}
+  - {sigil: "chk",       vi: ["kiểm tra"], en: []}
+  - {sigil: "rcg",       vi: ["nhận diện", "nhận biết"], en: []}
+  - {sigil: "rem",       vi: ["nhắc nhở", "nhắc"], en: []}
+  - {sigil: "sv",        vi: ["cứu vãn", "cứu"], en: []}
+  - {sigil: "fix",       vi: ["sửa", "khắc phục"], en: []}
+  - {sigil: "create",    vi: ["tạo", "xây dựng", "tạo ra"], en: []}
+  - {sigil: "delete",    vi: ["xóa", "xoá"], en: []}
+  - {sigil: "exec",      vi: ["thực hiện", "tiến hành"], en: []}
+  - {sigil: "show",      vi: ["hiển thị", "trình bày"], en: []}
+  - {sigil: "read",      vi: ["đọc"], en: []}
+  - {sigil: "write",     vi: ["viết", "biên soạn"], en: []}
+  - {sigil: "build",     vi: ["xây", "xây dựng"], en: []}
+  - {sigil: "deploy",    vi: ["triển khai", "phát hành"], en: []}
+  - {sigil: "compare",   vi: ["so sánh"], en: []}
+  - {sigil: "optimize",  vi: ["tối ưu", "tối ưu hóa"], en: []}
+  - {sigil: "improve",   vi: ["cải thiện", "nâng cấp"], en: []}
+
+  # Nouns
+  - {sigil: "fn",        vi: ["hàm", "phương thức"], en: []}
+  - {sigil: "code",      vi: ["mã", "mã nguồn"], en: []}
+  - {sigil: "err",       vi: ["lỗi"], en: []}
+  - {sigil: "sys",       vi: ["hệ thống"], en: []}
+  - {sigil: "algo",      vi: ["thuật toán"], en: []}
+  - {sigil: "acct",      vi: ["tài khoản"], en: []}
+  - {sigil: "apol",      vi: ["lời xin lỗi"], en: []}
+  - {sigil: "incident",  vi: ["sự cố", "sự việc"], en: []}
+  - {sigil: "prt",       vi: ["đối tác", "bên đối tác"], en: []}
+  - {sigil: "doc",       vi: ["tài liệu"], en: []}
+  - {sigil: "file",      vi: ["tệp", "tệp tin"], en: []}
+  - {sigil: "user",      vi: ["người dùng"], en: []}
+  - {sigil: "ent",       vi: ["doanh nghiệp"], en: []}
+  - {sigil: "cust",      vi: ["khách hàng"], en: []}
+
+  # === TECH / SEMICONDUCTOR / INFRA (v2-tech extension) ===
+  - {sigil: "mfr",       vi: ["nhà sản xuất", "hãng sản xuất", "hãng"], en: ["manufacturer"]}
+  - {sigil: "capacity",  vi: ["năng lực sản xuất", "khả năng sản xuất", "công suất"], en: []}
+  - {sigil: "supply",    vi: ["nguồn cung", "nguồn hàng"], en: []}
+  - {sigil: "demand",    vi: ["nhu cầu"], en: []}
+  - {sigil: "shortage",  vi: ["thiếu hụt"], en: []}
+  - {sigil: "mkt",       vi: ["thị trường"], en: []}
+  - {sigil: "growth",    vi: ["tăng trưởng"], en: []}
+  - {sigil: "boom",      vi: ["bùng nổ", "tăng đột biến"], en: []}
+  - {sigil: "DC",        vi: ["datacenter", "trung tâm dữ liệu"], en: []}
+  - {sigil: "fab",       vi: ["nhà máy", "nhà máy sản xuất", "nhà máy chip"], en: []}
+  - {sigil: "forecast",  vi: ["dự kiến", "dự báo"], en: []}
+  - {sigil: "price",     vi: ["giá", "mức giá"], en: []}
+  - {sigil: "rise",      vi: ["tăng", "tăng lên"], en: []}
+  - {sigil: "drop",      vi: ["giảm", "giảm xuống"], en: []}
+  - {sigil: "upgrade",   vi: ["nâng cấp"], en: []}
+  - {sigil: "expensive", vi: ["đắt đỏ", "đắt"], en: []}
+  - {sigil: "contract",  vi: ["hợp đồng"], en: []}
+  - {sigil: "long_term", vi: ["dài hạn"], en: []}
+  - {sigil: "short_term",vi: ["ngắn hạn"], en: []}
+  - {sigil: "key",       vi: ["then chốt", "chủ chốt"], en: []}
+  - {sigil: "resource",  vi: ["tài nguyên"], en: []}
+  - {sigil: "expand",    vi: ["mở rộng"], en: []}
+  - {sigil: "meet",      vi: ["đáp ứng"], en: []}
+  - {sigil: "access",    vi: ["tiếp cận"], en: []}
+  - {sigil: "deploy",    vi: ["triển khai"], en: []}
+  - {sigil: "support",   vi: ["hỗ trợ"], en: []}
+  - {sigil: "server",    vi: ["máy chủ"], en: []}
+  - {sigil: "chip",      vi: ["chip nhớ"], en: []}
+  - {sigil: "memchip",   vi: ["hãng nhớ", "nhà sản xuất chip nhớ"], en: []}
+  - {sigil: "prolonged", vi: ["kéo dài"], en: []}
+  - {sigil: "gap",       vi: ["khoảng trống", "khoảng cách"], en: []}
+  - {sigil: "late",      vi: ["theo kịp", "kịp"], en: []}
+  - {sigil: "priority",  vi: ["ưu tiên"], en: []}
+  - {sigil: "order",     vi: ["đặt hàng"], en: []}
+  - {sigil: "rest",      vi: ["phần còn lại"], en: []}
+  - {sigil: "reasonable",vi: ["dễ chịu", "hợp lý"], en: []}
+  - {sigil: "analysis",  vi: ["phân tích mới", "báo cáo phân tích"], en: []}
+  - {sigil: "mainly",    vi: ["lớn nhất", "chủ yếu"], en: []}
+  - {sigil: "trend",     vi: ["làn sóng", "xu hướng"], en: []}
+  - {sigil: "specialized", vi: ["chuyên dụng", "chuyên biệt"], en: []}
+  - {sigil: "model",     vi: ["mô hình"], en: []}
+  - {sigil: "infra",     vi: ["hạ tầng", "cơ sở hạ tầng"], en: []}
+  - {sigil: "train",     vi: ["huấn luyện", "đào tạo"], en: []}
+  - {sigil: "global",    vi: ["toàn cầu"], en: []}
+  - {sigil: "end",       vi: ["chấm dứt", "kết thúc"], en: []}
+  - {sigil: "cheap",     vi: ["rẻ", "giá rẻ"], en: []}
+  - {sigil: "era",       vi: ["thời kỳ", "thời đại"], en: []}
+  - {sigil: "milestone", vi: ["mốc"], en: []}
+
+  # Modals
+  - {sigil: "must",          vi: ["phải", "bắt buộc"], en: []}
+  - {sigil: "should",        vi: ["nên"], en: []}
+  - {sigil: "can",           vi: ["có thể"], en: []}
+  - {sigil: "is_allowed",    vi: ["được", "được phép"], en: []}
+  - {sigil: "not_allowed",   vi: ["không được", "không được phép"], en: []}
+  - {sigil: "not_must",      vi: ["không phải"], en: []}
+
+  # Connectors (moderate — don't over-substitute pure function words which might harm fidelity)
+  - {sigil: "but",           vi: ["nhưng", "tuy nhiên"], en: []}
+  - {sigil: "if",            vi: ["nếu"], en: []}
+  - {sigil: "then",          vi: ["thì"], en: []}
+  - {sigil: "because",       vi: ["bởi vì", "vì", "do"], en: []}
+  - {sigil: "so",            vi: ["do đó", "vì vậy"], en: []}
+  - {sigil: "when",          vi: ["khi", "khi mà"], en: []}
+  - {sigil: "and",           vi: []}   # we use M3 de-diacritic on "và" instead — keeps ASCII
+  - {sigil: "or",            vi: ["hoặc"], en: []}
+  - {sigil: "not",           vi: []}   # keep VN "không" — substitution risks semantic change
+
+# =============================================================================
+# PRESERVE PATTERNS (unchanged from v1 — still needed)
+# =============================================================================
+preserve_patterns:
+  - {name: camelCase,  pattern: '\b[a-z]+[A-Z][a-zA-Z]+\b'}
+  - {name: snake_case, pattern: '\b[a-z]+_[a-z_]+\b'}
+  - {name: number,     pattern: '\b\d+(\.\d+)?\b'}
+  - {name: url,        pattern: 'https?://\S+'}
+  - {name: email,      pattern: '\b[\w.+-]+@[\w.-]+\.\w+\b'}
+  - {name: path_unix,  pattern: '(?<!\w)/[\w./-]+'}
+  - {name: inline_code,pattern: '`[^`]+`'}
+
+# =============================================================================
+# FUNCTION WORDS eligible for de-diacriticization (Method 3)
+# =============================================================================
+# Substitute format: keys are lowercase VN with diacritics; values are ASCII-stripped.
+# Applied per-word (word boundary). Anchor terms below are NEVER stripped.
+dediacritic_function_words:
+  - của   # cua
+  - trong # trong (no diacritic — listed anyway)
+  - trên  # tren
+  - dưới  # duoi
+  - từ    # tu
+  - đến   # den
+  - với   # voi
+  - về    # ve
+  - ra    # ra
+  - vào   # vao
+  - lên   # len
+  - xuống # xuong
+  - sau   # sau
+  - trước # truoc
+  - cho   # cho
+  - bởi   # boi
+  - vì    # vi
+  - để    # de
+  - một   # mot
+  - mọi   # moi
+  - mỗi   # moi
+  - những # nhung
+  - các   # cac
+  - cả    # ca
+  - đã    # da
+  - đang  # dang
+  - sẽ    # se
+  - cũng  # cung
+  - chỉ   # chi
+  - rằng  # rang
+  - này   # nay
+  - đó    # do
+  - kia   # kia
+  - họ    # ho
+  - tôi   # toi
+  - bạn   # ban
+  - chúng # chung
+  - tại   # tai
+  - làm   # lam
+  - thực hiện  # thuc hien
+  - lúc này    # luc nay
+  - đôi khi    # doi khi
+  - hiện nay   # hien nay
+  - nằm gọn    # nam gon
+  - nhầm       # nham
+
+# =============================================================================
+# ANCHOR TERMS — never stripped of diacritics (core semantics preserved)
+# =============================================================================
+dediacritic_anchors:
+  - cổ phần
+  - đầu tư
+  - pháp nhân
+  - doanh nghiệp
+  - vốn điều lệ
+  - người đại diện theo pháp luật
+  - điều lệ
+  - nghị định
+  - thông tư
+  - luật
+  - điều
+  - khoản
+  - điểm
+  - quyết định
+  - hiệu lực
+  - pháp lý
+  - thẩm quyền
+  - quyền hạn
+  - trách nhiệm
