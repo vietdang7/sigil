@@ -28,3 +28,25 @@ def count_tokens_claude(text: str, model: str = "claude-sonnet-4-6") -> int:
         messages=[{"role": "user", "content": text}],
     )
     return r.input_tokens
+
+
+def count_tokens_claude_openrouter(text: str, model: str = "anthropic/claude-sonnet-4.5") -> int:
+    """Exact Claude token count via OpenRouter (OpenAI-compatible).
+
+    Requires OPENROUTER_API_KEY env. Makes a real API call with max_tokens=1
+    and reads response.usage.prompt_tokens to learn input tokenization.
+    """
+    if not text:
+        return 0
+    import os
+    from openai import OpenAI
+    key = os.environ.get("OPENROUTER_API_KEY")
+    if not key:
+        raise RuntimeError("OPENROUTER_API_KEY not set")
+    client = OpenAI(base_url="https://openrouter.ai/api/v1", api_key=key)
+    r = client.chat.completions.create(
+        model=model,
+        messages=[{"role": "user", "content": text}],
+        max_tokens=1,
+    )
+    return r.usage.prompt_tokens
