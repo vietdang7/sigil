@@ -215,6 +215,46 @@ def normalize(text: str) -> str:
 
 
 # ---------------------------------------------------------------------------
+# Substitutor (Stage 3)
+# ---------------------------------------------------------------------------
+
+
+def substitute(prose: str, lexicon: "Lexicon") -> str:
+    """Stage 3: apply lexicon substitution on a prose-only string.
+
+    1) Idioms first (longest phrase first).
+    2) Then word-by-word single-token substitution, case-insensitive.
+
+    Preserves original whitespace where possible.
+    """
+    if not prose:
+        return ""
+
+    s = prose
+
+    # 1) Phrases first (longest first): explicit idioms + multi-word lookup
+    #    entries (e.g. Vietnamese "phân tích" stored under verbs/nouns/modals).
+    multi_word_lookup = sorted(
+        ((phrase, sigil) for phrase, sigil in lexicon._lookup.items() if " " in phrase),
+        key=lambda pair: -len(pair[0]),
+    )
+    for phrase, sigil in lexicon.idioms + multi_word_lookup:
+        pat = re2.compile(r"(?i)\b" + re2.escape(phrase) + r"\b")
+        s = pat.sub(sigil, s)
+
+    # 2) Single-word substitution — tokenize on word boundaries; preserve spaces/punct.
+    def _sub_word(m: re2.Match) -> str:
+        w = m.group(0)
+        hit = lexicon.lookup(w)
+        return hit if hit is not None else w
+
+    # Unicode-aware word regex (letters + combining marks).
+    WORD_RE = re2.compile(r"[\p{L}\p{M}]+")
+    s = WORD_RE.sub(_sub_word, s)
+    return s
+
+
+# ---------------------------------------------------------------------------
 # Compress entry point (pass-through stub — stages wired in Task 13)
 # ---------------------------------------------------------------------------
 
