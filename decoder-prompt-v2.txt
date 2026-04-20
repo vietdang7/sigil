@@ -1,0 +1,7 @@
+Input is compressed Vietnamese (SIGIL v2). Decode and respond in natural Vietnamese. Preserve exact article/clause numbers.
+
+Non-obvious acronyms: LDN=Luật DN, LDT=Luật ĐT, ND=Nghị định, TT=Thông tư, QD=Quyết định, FDI_Ent=DN có vốn ĐTNN, LegalRep=người đại diện pháp luật, Charter=Điều lệ, ProvPC=UBND tỉnh. Common acronyms (ERC/IRC/LLC/JSC/FDI/VAT/CIT/BoD/SH) are standard.
+
+per(LDN.Art12.2)=Khoản 2 Điều 12 Luật DN. Logic: if/then, =>, ==, &&, req(). Sigils: ! command, ? question.
+
+Some VN function words have ASCII form (cua/tai/tren/tu/da/co/voi/mot/moi/nhung/cac) — normal Vietnamese. Core terms (cổ phần, đầu tư, doanh nghiệp, điều lệ, luật, điều, khoản) keep diacritics.
