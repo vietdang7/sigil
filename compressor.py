@@ -115,41 +115,70 @@ _FENCE_RE = re2.compile(
     r"(```[\s\S]*?```|~~~[\s\S]*?~~~)",
     flags=re2.MULTILINE,
 )
+
+_URL_RE = re2.compile(r"https?://\S+")
+_PATH_UNIX_RE = re2.compile(r"(?<!\w)/[\w./-]+")
+_EMAIL_RE = re2.compile(r"\b[\w.+-]+@[\w.-]+\.\w+\b")
+_CAMEL_RE = re2.compile(r"\b[a-z]+[A-Z][a-zA-Z0-9]+\b")
+_SNAKE_RE = re2.compile(r"\b[a-z]+_[a-z_0-9]+\b")
+_NUMBER_RE = re2.compile(r"\b\d+(?:\.\d+)?\b")
 _INLINE_CODE_RE = re2.compile(r"`[^`\n]+`")
+
+# Order matters: inline code first (most specific), then URLs/emails/paths, then identifiers, then numbers.
+_PROSE_PRESERVE = [
+    ("inline_code", _INLINE_CODE_RE),
+    ("url",         _URL_RE),
+    ("email",       _EMAIL_RE),
+    ("path",        _PATH_UNIX_RE),
+    ("identifier",  _CAMEL_RE),
+    ("identifier",  _SNAKE_RE),
+    ("number",      _NUMBER_RE),
+]
+
+
+def _scan_prose(prose_text: str) -> list[Segment]:
+    """Split prose into (prose | preserved) segments using ordered regex scan.
+
+    We run each regex over the full string, collect non-overlapping matches
+    in priority order, then stitch remaining prose around them.
+    """
+    if not prose_text:
+        return []
+
+    claimed: list[tuple[int, int, str, str]] = []  # (start, end, kind, text)
+
+    for kind, rx in _PROSE_PRESERVE:
+        for m in rx.finditer(prose_text):
+            s, e = m.start(), m.end()
+            if not any(cs <= s < ce or cs < e <= ce for cs, ce, _, _ in claimed):
+                claimed.append((s, e, kind, m.group(0)))
+
+    claimed.sort(key=lambda t: t[0])
+
+    out: list[Segment] = []
+    cursor = 0
+    for s, e, kind, text in claimed:
+        if s > cursor:
+            out.append(Segment("prose", prose_text[cursor:s]))
+        out.append(Segment(kind, text))
+        cursor = e
+    if cursor < len(prose_text):
+        out.append(Segment("prose", prose_text[cursor:]))
+    return out
 
 
 def segment(text: str) -> list[Segment]:
-    """Stage 1a: split text into preserved code segments + prose gaps.
-
-    Later tasks extend this to also split off URLs, paths, quoted strings,
-    identifiers, numbers, and explicit ⟨⟩ preserves.
-    """
     if not text:
         return []
-
     segments: list[Segment] = []
-
-    def _split_inline(prose_text: str) -> list[Segment]:
-        out: list[Segment] = []
-        last = 0
-        for m in _INLINE_CODE_RE.finditer(prose_text):
-            if m.start() > last:
-                out.append(Segment("prose", prose_text[last:m.start()]))
-            out.append(Segment("inline_code", m.group(0)))
-            last = m.end()
-        if last < len(prose_text):
-            out.append(Segment("prose", prose_text[last:]))
-        return out
-
     last = 0
     for m in _FENCE_RE.finditer(text):
         if m.start() > last:
-            segments.extend(_split_inline(text[last:m.start()]))
+            segments.extend(_scan_prose(text[last:m.start()]))
         segments.append(Segment("code_fence", m.group(0)))
         last = m.end()
     if last < len(text):
-        segments.extend(_split_inline(text[last:]))
-
+        segments.extend(_scan_prose(text[last:]))
     return segments
 
 
