@@ -47,3 +47,31 @@ def test_cli_stats_flag(tmp_path):
     assert r.returncode == 0
     # Stats go to stderr — check it mentions ratio/tokens.
     assert "tokens" in r.stderr.lower() and "ratio" in r.stderr.lower()
+
+
+def test_cli_warns_on_legal_density(tmp_path):
+    inp = tmp_path / "law.txt"
+    inp.write_text(
+        "The party shall hereby agree. Pursuant to Section 4, "
+        "whereas herein the aforementioned clause notwithstanding.",
+        encoding="utf-8",
+    )
+    r = subprocess.run(
+        [sys.executable, "compressor.py", "compress", "--in", str(inp)],
+        cwd="/Users/vietdang/lang-research",
+        capture_output=True, text=True,
+    )
+    assert r.returncode == 0
+    assert "legal" in r.stderr.lower()
+
+
+def test_cli_does_not_warn_on_non_legal(tmp_path):
+    inp = tmp_path / "prose.txt"
+    inp.write_text("please analyze the function", encoding="utf-8")
+    r = subprocess.run(
+        [sys.executable, "compressor.py", "compress", "--in", str(inp)],
+        cwd="/Users/vietdang/lang-research",
+        capture_output=True, text=True,
+    )
+    assert r.returncode == 0
+    assert "legal" not in r.stderr.lower()

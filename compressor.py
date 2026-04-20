@@ -423,6 +423,16 @@ def main(argv: Optional[list] = None) -> int:
         )
         lex = Lexicon.from_file(args.lexicon)
         prof = Profile.from_file(args.profile_file, name=args.profile)
+        if prof.warn_on_legal_indicators:
+            density = detect_legal_density(text)
+            if density >= prof.legal_density_threshold:
+                print(
+                    "[sigil] ⚠️ Legal/regulatory content detected (density "
+                    f"{density:.1f}/100 words). SIGIL v1 General profile may "
+                    "lose legal precision (modals, defined terms, cross-refs). "
+                    "Recommend manual review or wait for v2 Legal profile.",
+                    file=_sys.stderr,
+                )
         result = compress(text, lex, prof)
 
         if args.out:
