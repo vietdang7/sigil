@@ -9,6 +9,7 @@ classes (Lexicon, Profile).
 from __future__ import annotations
 
 import yaml
+import regex as re2  # `regex` package — richer than stdlib `re`
 from dataclasses import dataclass
 from typing import Optional
 
@@ -96,6 +97,60 @@ class Profile:
             description=cfg.get("description", ""),
             **{k: v for k, v in cfg.items() if k != "description"},
         )
+
+
+# ---------------------------------------------------------------------------
+# Segmenter (Stage 1)
+# ---------------------------------------------------------------------------
+
+
+@dataclass
+class Segment:
+    kind: str   # "prose" | "code_fence" | "inline_code" | "url" | "path" | "email" | "identifier" | "number" | "quoted" | "explicit_preserve"
+    text: str
+
+
+# Order matters: fenced code blocks first (greedy), then inline.
+_FENCE_RE = re2.compile(
+    r"(```[\s\S]*?```|~~~[\s\S]*?~~~)",
+    flags=re2.MULTILINE,
+)
+_INLINE_CODE_RE = re2.compile(r"`[^`\n]+`")
+
+
+def segment(text: str) -> list[Segment]:
+    """Stage 1a: split text into preserved code segments + prose gaps.
+
+    Later tasks extend this to also split off URLs, paths, quoted strings,
+    identifiers, numbers, and explicit ⟨⟩ preserves.
+    """
+    if not text:
+        return []
+
+    segments: list[Segment] = []
+
+    def _split_inline(prose_text: str) -> list[Segment]:
+        out: list[Segment] = []
+        last = 0
+        for m in _INLINE_CODE_RE.finditer(prose_text):
+            if m.start() > last:
+                out.append(Segment("prose", prose_text[last:m.start()]))
+            out.append(Segment("inline_code", m.group(0)))
+            last = m.end()
+        if last < len(prose_text):
+            out.append(Segment("prose", prose_text[last:]))
+        return out
+
+    last = 0
+    for m in _FENCE_RE.finditer(text):
+        if m.start() > last:
+            segments.extend(_split_inline(text[last:m.start()]))
+        segments.append(Segment("code_fence", m.group(0)))
+        last = m.end()
+    if last < len(text):
+        segments.extend(_split_inline(text[last:]))
+
+    return segments
 
 
 # ---------------------------------------------------------------------------
