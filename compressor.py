@@ -282,6 +282,57 @@ def reduce_grammar(prose: str, profile: "Profile") -> str:
 
 
 # ---------------------------------------------------------------------------
+# Stitcher + sentence sigils (Stage 5)
+# ---------------------------------------------------------------------------
+
+_IMPERATIVE_LEAD = re2.compile(
+    r"(?i)^\s*(please|kindly|let's|go ahead( and)?|can you|could you|would you|make sure|ensure|do)\b"
+)
+_IMPERATIVE_VERB_FIRST = re2.compile(
+    r"(?i)^\s*(analyze|check|fix|create|delete|write|add|remove|list|run|test|build|explain|show|read|find|optimize)\b"
+)
+_QUESTION_SUFFIX = re2.compile(r"\?\s*$")
+_QUESTION_LEAD = re2.compile(r"(?i)^\s*(what|why|how|when|where|who|which|can|does|do|is|are|will|would)\b")
+_HEDGE_LEAD = re2.compile(
+    r"(?i)^\s*(this|that|it|we|they|the \w+)?\s*(might|may|could|possibly|perhaps|maybe)\b"
+)
+
+
+def apply_sentence_sigils(prose: str) -> str:
+    """Prefix a sentence-level sigil (!/?/~/⚠) when structure signals it.
+
+    Heuristics (precedence):
+    1) ⚠ if starts with 'warning:' or 'caution:'
+    2) ? if ends with ? or starts with interrogative word
+    3) ~ if starts with a hedge ('might', 'may', 'could', 'possibly'...)
+    4) ! if lead is imperative verb or polite imperative lead
+    5) else: no prefix (declarative default)
+    """
+    if not prose:
+        return ""
+    stripped = prose.lstrip()
+
+    if re2.match(r"(?i)^\s*(warning|caution|⚠)\b[:.!]?\s*", stripped):
+        return "⚠ " + re2.sub(r"(?i)^\s*(warning|caution|⚠)\b[:.!]?\s*", "", prose, count=1)
+
+    if _QUESTION_SUFFIX.search(stripped) or _QUESTION_LEAD.match(stripped):
+        return "? " + prose
+
+    if _HEDGE_LEAD.match(stripped):
+        return "~ " + prose
+
+    if _IMPERATIVE_LEAD.match(stripped) or _IMPERATIVE_VERB_FIRST.match(stripped):
+        return "! " + prose
+
+    return prose
+
+
+def stitch(segments: list["Segment"]) -> str:
+    """Stage 5: concatenate segment texts back into one string."""
+    return "".join(seg.text for seg in segments)
+
+
+# ---------------------------------------------------------------------------
 # Compress entry point (pass-through stub — stages wired in Task 13)
 # ---------------------------------------------------------------------------
 
