@@ -96,3 +96,57 @@ class Profile:
             description=cfg.get("description", ""),
             **{k: v for k, v in cfg.items() if k != "description"},
         )
+
+
+# ---------------------------------------------------------------------------
+# Compress entry point (pass-through stub — stages wired in Task 13)
+# ---------------------------------------------------------------------------
+
+def compress(text: str, lexicon: "Lexicon", profile: "Profile") -> str:
+    """Top-level compress function — stages wired in later tasks."""
+    # v0.0 stub: return input unchanged.
+    return text
+
+
+# ---------------------------------------------------------------------------
+# CLI
+# ---------------------------------------------------------------------------
+
+import argparse
+import sys as _sys
+
+
+def main(argv: Optional[list] = None) -> int:
+    parser = argparse.ArgumentParser(prog="sigil")
+    sub = parser.add_subparsers(dest="cmd", required=True)
+
+    c = sub.add_parser("compress", help="Compress input to SIGIL")
+    c.add_argument("--in", dest="inp", help="Input file (default: stdin)")
+    c.add_argument("--out", dest="out", help="Output file (default: stdout)")
+    c.add_argument("--profile", default="general")
+    c.add_argument("--lexicon", default="data/sigil-lexicon-v1.yml")
+    c.add_argument("--profile-file", default="data/sigil-profiles-v1.yml")
+    c.add_argument("--stats", action="store_true")
+    c.add_argument("--trace", action="store_true")
+
+    args = parser.parse_args(argv)
+
+    if args.cmd == "compress":
+        from pathlib import Path as _Path
+        text = (
+            _Path(args.inp).read_text(encoding="utf-8")
+            if args.inp else _sys.stdin.read()
+        )
+        lex = Lexicon.from_file(args.lexicon)
+        prof = Profile.from_file(args.profile_file, name=args.profile)
+        result = compress(text, lex, prof)
+        if args.out:
+            _Path(args.out).write_text(result, encoding="utf-8")
+        else:
+            _sys.stdout.write(result)
+        return 0
+    return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
