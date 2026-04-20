@@ -255,6 +255,33 @@ def substitute(prose: str, lexicon: "Lexicon") -> str:
 
 
 # ---------------------------------------------------------------------------
+# Grammatical Reducer (Stage 4)
+# ---------------------------------------------------------------------------
+
+_ARTICLES_RE = re2.compile(r"(?i)\b(?:a|an|the)\b\s*")
+_THAT_CONJ_RE = re2.compile(r"(?i)\b(?:think|know|said|say|believe|assume|hope|feel|see)\b\s+that\b")
+
+
+def reduce_grammar(prose: str, profile: "Profile") -> str:
+    """Stage 4: drop low-information function words per profile config."""
+    if not prose:
+        return ""
+
+    s = prose
+
+    if profile.aggressive_article_drop:
+        s = _ARTICLES_RE.sub("", s)
+
+    if profile.aggressive_conjunction_drop:
+        # Drop 'that' after a list of reporting verbs.
+        s = _THAT_CONJ_RE.sub(lambda m: m.group(0).rsplit(" that", 1)[0], s)
+
+    # Collapse any double spaces introduced by removals.
+    s = re2.sub(r"  +", " ", s).strip()
+    return s
+
+
+# ---------------------------------------------------------------------------
 # Compress entry point (pass-through stub — stages wired in Task 13)
 # ---------------------------------------------------------------------------
 
