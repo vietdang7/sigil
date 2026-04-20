@@ -123,16 +123,21 @@ _CAMEL_RE = re2.compile(r"\b[a-z]+[A-Z][a-zA-Z0-9]+\b")
 _SNAKE_RE = re2.compile(r"\b[a-z]+_[a-z_0-9]+\b")
 _NUMBER_RE = re2.compile(r"\b\d+(?:\.\d+)?\b")
 _INLINE_CODE_RE = re2.compile(r"`[^`\n]+`")
+_QUOTED_RE = re2.compile(r'"[^"\n]+"|\'[^\'\n]+\'')
+_EXPLICIT_RE = re2.compile(r'⟨[^⟩]+⟩')
 
-# Order matters: inline code first (most specific), then URLs/emails/paths, then identifiers, then numbers.
+# Order matters: inline code first (most specific), then explicit/quoted preserves,
+# then URLs/emails/paths, then identifiers, then numbers.
 _PROSE_PRESERVE = [
-    ("inline_code", _INLINE_CODE_RE),
-    ("url",         _URL_RE),
-    ("email",       _EMAIL_RE),
-    ("path",        _PATH_UNIX_RE),
-    ("identifier",  _CAMEL_RE),
-    ("identifier",  _SNAKE_RE),
-    ("number",      _NUMBER_RE),
+    ("inline_code",        _INLINE_CODE_RE),
+    ("explicit_preserve",  _EXPLICIT_RE),
+    ("quoted",             _QUOTED_RE),
+    ("url",                _URL_RE),
+    ("email",              _EMAIL_RE),
+    ("path",               _PATH_UNIX_RE),
+    ("identifier",         _CAMEL_RE),
+    ("identifier",         _SNAKE_RE),
+    ("number",             _NUMBER_RE),
 ]
 
 

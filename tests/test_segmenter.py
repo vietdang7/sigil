@@ -71,3 +71,18 @@ def test_prose_between_preserves_retained():
     prose_texts = [s.text for s in segs if s.kind == "prose"]
     joined = " ".join(prose_texts)
     assert "click" in joined and "then read" in joined and "for" in joined and "minutes" in joined
+
+
+def test_double_quoted_preserved():
+    segs = segment('say "hello world" loudly')
+    assert any(s.kind == "quoted" and s.text == '"hello world"' for s in segs)
+
+
+def test_single_quoted_preserved():
+    segs = segment("say 'hi' briefly")
+    assert any(s.kind == "quoted" and s.text == "'hi'" for s in segs)
+
+
+def test_explicit_angle_preserve():
+    segs = segment("keep ⟨this literal⟩ unchanged")
+    assert any(s.kind == "explicit_preserve" and s.text == "⟨this literal⟩" for s in segs)
