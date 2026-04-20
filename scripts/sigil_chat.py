@@ -44,9 +44,9 @@ CYAN = "\x1b[36m"
 RESET = "\x1b[0m"
 
 
-def load_assets():
+def load_assets(lexicon_path: str = "data/sigil-lexicon-v2.yml"):
     """Load lexicon + profile + primer once per session."""
-    lex = LexiconV2.from_file("data/sigil-lexicon-v2.yml")
+    lex = LexiconV2.from_file(lexicon_path)
     prof = Profile.from_file("data/sigil-profiles-v1.yml", "general")
     primer = Path("decoder-prompt-v2.txt").read_text(encoding="utf-8")
     return lex, prof, primer
@@ -184,6 +184,8 @@ def main() -> int:
     parser.add_argument("--no-cache", action="store_true", help="Disable prompt caching (for testing)")
     parser.add_argument("--model", default="anthropic/claude-sonnet-4.5")
     parser.add_argument("--max-tokens", type=int, default=1024)
+    parser.add_argument("--lexicon", default="data/sigil-lexicon-v2.yml",
+                        help="Lexicon file (default data/sigil-lexicon-v2.yml; use v2-tech for tech content)")
     args = parser.parse_args()
 
     key = os.environ.get("OPENROUTER_API_KEY")
@@ -195,7 +197,8 @@ def main() -> int:
     from openai import OpenAI
     client = OpenAI(base_url="https://openrouter.ai/api/v1", api_key=key)
 
-    lex, prof, primer = load_assets()
+    lex, prof, primer = load_assets(args.lexicon)
+    print(f"{DIM}Lexicon: {args.lexicon}{RESET}", file=sys.stderr)
 
     if args.repl:
         repl(args, client, args.model, lex, prof, primer)
