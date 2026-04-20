@@ -362,6 +362,37 @@ def compress(text: str, lexicon: "Lexicon", profile: "Profile") -> str:
 
 
 # ---------------------------------------------------------------------------
+# ---------------------------------------------------------------------------
+# Legal content detector
+# ---------------------------------------------------------------------------
+
+_LEGAL_INDICATORS_EN = [
+    r"\bshall\b", r"\bhereby\b", r"\bthereof\b", r"\bwhereas\b",
+    r"\bpursuant to\b", r"\bnotwithstanding\b", r"\bherein\b",
+    r"\baforementioned\b", r"\bwherein\b", r"\bthereunder\b",
+]
+_LEGAL_INDICATORS_VI = [
+    r"\bĐiều\b", r"\bKhoản\b", r"\bĐiểm\b", r"\bNghị định\b",
+    r"\bLuật số\b", r"\btheo quy định\b", r"\btại khoản\b",
+    r"\bcăn cứ\b", r"\bquy định tại\b",
+]
+_LEGAL_RE = re2.compile(
+    "|".join(_LEGAL_INDICATORS_EN + _LEGAL_INDICATORS_VI),
+    flags=re2.IGNORECASE,
+)
+
+
+def detect_legal_density(text: str) -> float:
+    """Return indicator matches per 100 words (0.0 if empty)."""
+    if not text.strip():
+        return 0.0
+    word_count = len(re2.findall(r"\S+", text))
+    if word_count == 0:
+        return 0.0
+    hits = len(_LEGAL_RE.findall(text))
+    return hits * 100.0 / word_count
+
+
 # CLI
 # ---------------------------------------------------------------------------
 
