@@ -75,3 +75,18 @@ def test_cli_does_not_warn_on_non_legal(tmp_path):
     )
     assert r.returncode == 0
     assert "legal" not in r.stderr.lower()
+
+
+def test_cli_trace_emits_per_stage_info(tmp_path):
+    inp = tmp_path / "in.txt"
+    inp.write_text("please analyze the function", encoding="utf-8")
+    r = subprocess.run(
+        [sys.executable, "compressor.py", "compress", "--in", str(inp), "--trace"],
+        cwd="/Users/vietdang/lang-research",
+        capture_output=True, text=True,
+    )
+    assert r.returncode == 0
+    lower = r.stderr.lower()
+    # Each stage name should appear at least once.
+    for stage in ("segment", "normalize", "substitute", "reduce", "stitch"):
+        assert stage in lower, f"missing stage '{stage}' in trace stderr"

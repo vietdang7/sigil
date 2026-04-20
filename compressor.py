@@ -361,7 +361,26 @@ def compress(text: str, lexicon: "Lexicon", profile: "Profile") -> str:
     return stitch(out_segs)
 
 
-# ---------------------------------------------------------------------------
+def compress_traced(text: str, lexicon: "Lexicon", profile: "Profile", log) -> str:
+    if not text:
+        return ""
+    segs = segment(text)
+    log(f"segment: {len(segs)} segments ({sum(1 for s in segs if s.kind=='prose')} prose)")
+    out: list[Segment] = []
+    for seg in segs:
+        if seg.kind != "prose":
+            out.append(seg)
+            continue
+        s0 = seg.text
+        s1 = normalize(s0); log(f"normalize: {len(s0)}→{len(s1)} chars")
+        s2 = substitute(s1, lexicon); log(f"substitute: {len(s1)}→{len(s2)} chars")
+        s3 = reduce_grammar(s2, profile); log(f"reduce: {len(s2)}→{len(s3)} chars")
+        s4 = apply_sentence_sigils(s3); log(f"sigils: '{s3[:20]}...' → '{s4[:20]}...'")
+        out.append(Segment("prose", s4))
+    result = stitch(out); log(f"stitch: {len(out)} segments → {len(result)} chars")
+    return result
+
+
 # ---------------------------------------------------------------------------
 # Legal content detector
 # ---------------------------------------------------------------------------
@@ -433,7 +452,13 @@ def main(argv: Optional[list] = None) -> int:
                     "Recommend manual review or wait for v2 Legal profile.",
                     file=_sys.stderr,
                 )
-        result = compress(text, lex, prof)
+        if args.trace:
+            result = compress_traced(
+                text, lex, prof,
+                log=lambda msg: print(f"[sigil:trace] {msg}", file=_sys.stderr),
+            )
+        else:
+            result = compress(text, lex, prof)
 
         if args.out:
             _Path(args.out).write_text(result, encoding="utf-8")
