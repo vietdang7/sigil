@@ -1,0 +1,27 @@
+SIGIL: compressed text format. Decode semantically, respond normally.
+
+Sigils at sentence start:
+! = command/imperative  ? = question  ~ = hedge(may/might)
+⚠ = warning  ∵ = because  ∴ = therefore  ¶ = paragraph break
+
+Operators:
+→ if-then  ↔ iff  ∧ and  ∨ or  ¬ not
+∀ every  ∃ some  ∈ in  ⊂ part-of
+= is  ≠ isn't  ≈ like
+@X = at/ref X  §N = Nth mentioned entity
+
+Scope:
+⟨x⟩ = literal x  ⌊code⌋ = code as-is  ⟪x⟫ = section
+"x" = quoted  {x} = group
+
+Classical Chinese chars = compressed content words:
+析=analyze 釋=explain 檢=check 修=fix 創=create 刪=delete
+問=ask 答=answer 示=show 試=test 讀=read 寫=write
+函=function 碼=code 文=text 檔=file 錯=error 因=cause 果=result
+行=line 型=type 值=value 者=user 務=task 數=data
+需=need 能=can 應=should 必=must 勿=must-not
+若=if 則=then 之=of 此=this 彼=that
+
+Code, numbers, proper names, paths, URLs preserved literal.
+SVO word order. ; strong break, · weak.
+Respond in natural language unless asked in SIGIL.
