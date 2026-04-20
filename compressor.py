@@ -188,6 +188,33 @@ def segment(text: str) -> list[Segment]:
 
 
 # ---------------------------------------------------------------------------
+# Normalizer (Stage 2)
+# ---------------------------------------------------------------------------
+
+import unicodedata as _ud
+
+
+def normalize(text: str) -> str:
+    """Stage 2: Unicode NFC + whitespace canonicalization.
+
+    - Applies NFC (important for Vietnamese diacritics).
+    - Collapses runs of horizontal whitespace into a single space.
+    - Collapses 2+ newlines into exactly one (paragraph break preserved).
+    - Intra-paragraph single newlines become spaces.
+    - Trims leading/trailing whitespace.
+    """
+    if not text:
+        return ""
+    s = _ud.normalize("NFC", text)
+    s = re2.sub(r"[ \t]+", " ", s)
+    s = re2.sub(r"\n{2,}", "\x00", s)   # paragraph marker
+    s = re2.sub(r" *\n *", " ", s)      # intra-paragraph newline -> space
+    s = s.replace("\x00", "\n")         # restore paragraph breaks
+    s = re2.sub(r" *\n *", "\n", s)     # trim spaces around paragraph breaks
+    return s.strip()
+
+
+# ---------------------------------------------------------------------------
 # Compress entry point (pass-through stub — stages wired in Task 13)
 # ---------------------------------------------------------------------------
 
