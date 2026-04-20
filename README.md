@@ -11,6 +11,7 @@ See `docs/superpowers/specs/2026-04-20-sigil-language-design.md` for the full sp
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+pip install -e ".[dev]"  # test tooling (pytest)
 ```
 
 ## Usage
