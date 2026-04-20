@@ -42,3 +42,12 @@ def test_e2e_vietnamese_source():
 def test_e2e_empty_input():
     lex, prof = _assets()
     assert compress("", lex, prof) == ""
+
+
+def test_e2e_preserves_whitespace_around_numbers():
+    lex, prof = _assets()
+    src = "fix line 42 in main.py"
+    out = compress(src, lex, prof)
+    # Spaces around the number must survive — no fusion like "line42in"
+    assert "line 42" in out
+    assert "42 in" in out or "42in main.py" not in out

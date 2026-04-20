@@ -125,6 +125,7 @@ _NUMBER_RE = re2.compile(r"\b\d+(?:\.\d+)?\b")
 _INLINE_CODE_RE = re2.compile(r"`[^`\n]+`")
 _QUOTED_RE = re2.compile(r'"[^"\n]+"|\'[^\'\n]+\'')
 _EXPLICIT_RE = re2.compile(r'⟨[^⟩]+⟩')
+_BOUNDARY_WS_RE = re2.compile(r"^(\s*)(.*?)(\s*)$", re2.DOTALL)
 
 # Order matters: inline code first (most specific), then explicit/quoted preserves,
 # then URLs/emails/paths, then identifiers, then numbers.
@@ -350,11 +351,13 @@ def compress(text: str, lexicon: "Lexicon", profile: "Profile") -> str:
     out_segs: list[Segment] = []
     for seg in segs:
         if seg.kind == "prose":
-            s = normalize(seg.text)
+            m = _BOUNDARY_WS_RE.match(seg.text)
+            lead, mid, trail = (m.group(1), m.group(2), m.group(3)) if m else ("", seg.text, "")
+            s = normalize(mid)
             s = substitute(s, lexicon)
             s = reduce_grammar(s, profile)
             s = apply_sentence_sigils(s)
-            out_segs.append(Segment("prose", s))
+            out_segs.append(Segment("prose", lead + s + trail))
         else:
             out_segs.append(seg)
 
@@ -372,11 +375,13 @@ def compress_traced(text: str, lexicon: "Lexicon", profile: "Profile", log) -> s
             out.append(seg)
             continue
         s0 = seg.text
-        s1 = normalize(s0); log(f"normalize: {len(s0)}→{len(s1)} chars")
+        m = _BOUNDARY_WS_RE.match(s0)
+        lead, mid, trail = (m.group(1), m.group(2), m.group(3)) if m else ("", s0, "")
+        s1 = normalize(mid); log(f"normalize: {len(mid)}→{len(s1)} chars")
         s2 = substitute(s1, lexicon); log(f"substitute: {len(s1)}→{len(s2)} chars")
         s3 = reduce_grammar(s2, profile); log(f"reduce: {len(s2)}→{len(s3)} chars")
         s4 = apply_sentence_sigils(s3); log(f"sigils: '{s3[:20]}...' → '{s4[:20]}...'")
-        out.append(Segment("prose", s4))
+        out.append(Segment("prose", lead + s4 + trail))
     result = stitch(out); log(f"stitch: {len(out)} segments → {len(result)} chars")
     return result
 
