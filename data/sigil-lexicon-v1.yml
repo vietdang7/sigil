@@ -1,0 +1,34 @@
+# data/sigil-lexicon-v1.yml
+meta:
+  version: "1.0"
+  tokenizer_reference: "cl100k_base"
+
+verbs:
+  - {sigil: 析, en: [analyze, examine, study, inspect], vi: [phân tích, xem xét]}
+  - {sigil: 釋, en: [explain, describe, clarify], vi: [giải thích, mô tả]}
+  - {sigil: 檢, en: [check, verify, inspect], vi: [kiểm tra]}
+  - {sigil: 修, en: [fix, repair, modify], vi: [sửa]}
+  - {sigil: 創, en: [create, make, build], vi: [tạo, xây dựng]}
+
+nouns:
+  - {sigil: 函, en: [function, method], vi: [hàm, phương thức]}
+  - {sigil: 碼, en: [code], vi: [mã]}
+  - {sigil: 錯, en: [error, bug], vi: [lỗi]}
+
+modals:
+  - {sigil: 必, en: [must], vi: [phải, bắt buộc]}
+  - {sigil: 應, en: [should, ought to], vi: [nên]}
+  - {sigil: 能, en: [can, able to], vi: [có thể]}
+  - {sigil: 勿, en: ["must not", "do not"], vi: [không được, không nên]}
+
+idioms:
+  - {sigil: "!試", en: ["write a test", "add a test"], vi: ["viết test", "thêm test"]}
+
+preserve_patterns:
+  - {name: camelCase,  pattern: '\b[a-z]+[A-Z][a-zA-Z]+\b'}
+  - {name: snake_case, pattern: '\b[a-z]+_[a-z_]+\b'}
+  - {name: number,     pattern: '\b\d+(\.\d+)?\b'}
+  - {name: url,        pattern: 'https?://\S+'}
+  - {name: email,      pattern: '\b[\w.+-]+@[\w.-]+\.\w+\b'}
+  - {name: path_unix,  pattern: '(?<!\w)/[\w./-]+'}
+  - {name: inline_code,pattern: '`[^`]+`'}
