@@ -62,3 +62,37 @@ class Lexicon:
 
     def lookup(self, word: str) -> Optional[str]:
         return self._lookup.get(word.lower())
+
+
+# ---------------------------------------------------------------------------
+# Profile
+# ---------------------------------------------------------------------------
+
+@dataclass
+class Profile:
+    """Compression profile — which rules are active."""
+
+    name: str
+    description: str = ""
+    substitute_tier1_verbs: bool = True
+    substitute_tier2_nouns: bool = True
+    substitute_tier3_modals: bool = True
+    aggressive_article_drop: bool = True
+    aggressive_conjunction_drop: bool = True
+    preserve_capitalized_multiword: bool = False
+    warn_on_legal_indicators: bool = True
+    legal_density_threshold: int = 2
+
+    @classmethod
+    def from_file(cls, path: str, name: str = "general") -> "Profile":
+        with open(path, "r", encoding="utf-8") as f:
+            data = yaml.safe_load(f) or {}
+        profiles = data.get("profiles") or {}
+        if name not in profiles:
+            raise KeyError(f"profile '{name}' not found in {path}")
+        cfg = profiles[name]
+        return cls(
+            name=name,
+            description=cfg.get("description", ""),
+            **{k: v for k, v in cfg.items() if k != "description"},
+        )

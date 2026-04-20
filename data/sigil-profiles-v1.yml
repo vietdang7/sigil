@@ -1,0 +1,12 @@
+# data/sigil-profiles-v1.yml
+profiles:
+  general:
+    description: "General-purpose prose + code compression (v1 default)"
+    substitute_tier1_verbs: true
+    substitute_tier2_nouns: true
+    substitute_tier3_modals: true
+    aggressive_article_drop: true
+    aggressive_conjunction_drop: true
+    preserve_capitalized_multiword: false
+    warn_on_legal_indicators: true
+    legal_density_threshold: 2
