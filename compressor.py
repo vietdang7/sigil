@@ -337,9 +337,28 @@ def stitch(segments: list["Segment"]) -> str:
 # ---------------------------------------------------------------------------
 
 def compress(text: str, lexicon: "Lexicon", profile: "Profile") -> str:
-    """Top-level compress function — stages wired in later tasks."""
-    # v0.0 stub: return input unchanged.
-    return text
+    """Top-level compression: Segment → Normalize prose → Substitute → Reduce → Stitch.
+
+    Non-prose segments (code, urls, paths, identifiers, numbers, quoted,
+    explicit-preserve) pass through verbatim.
+    """
+    if not text:
+        return ""
+
+    segs = segment(text)
+
+    out_segs: list[Segment] = []
+    for seg in segs:
+        if seg.kind == "prose":
+            s = normalize(seg.text)
+            s = substitute(s, lexicon)
+            s = reduce_grammar(s, profile)
+            s = apply_sentence_sigils(s)
+            out_segs.append(Segment("prose", s))
+        else:
+            out_segs.append(seg)
+
+    return stitch(out_segs)
 
 
 # ---------------------------------------------------------------------------
