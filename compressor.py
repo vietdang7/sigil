@@ -393,10 +393,20 @@ def main(argv: Optional[list] = None) -> int:
         lex = Lexicon.from_file(args.lexicon)
         prof = Profile.from_file(args.profile_file, name=args.profile)
         result = compress(text, lex, prof)
+
         if args.out:
             _Path(args.out).write_text(result, encoding="utf-8")
         else:
             _sys.stdout.write(result)
+
+        if args.stats:
+            from scripts.tokens import count_tokens
+            t_in, t_out = count_tokens(text), count_tokens(result)
+            ratio = (t_in / t_out) if t_out > 0 else float("inf")
+            print(
+                f"[sigil] tokens: {t_in} → {t_out} · ratio: {ratio:.2f}x",
+                file=_sys.stderr,
+            )
         return 0
     return 2
 
