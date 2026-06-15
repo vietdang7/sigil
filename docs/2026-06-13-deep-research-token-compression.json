@@ -1,0 +1,308 @@
+{
+  "summary": "Deep research harness — fan-out web searches, fetch sources, adversarially verify claims, synthesize a cited report.",
+  "agentCount": 108,
+  "logs": [
+    "Q: Các kỹ thuật hiệu quả nhất, bảo toàn ngữ nghĩa (fidelity-preserving), để giảm to…",
+    "Decomposed into 6 angles: primary/input prompt compression (academic + named methods), output token reduction / constrained terse decoding, Vietnamese diacritics + BPE tokenization efficiency, token economics / prompt caching break-even, offline Claude token counting, legal-domain entity/number fidelity under compression",
+    "offline Claude token counting: 6 results",
+    "primary/input prompt compression (academic + named methods): 6 results",
+    "Vietnamese diacritics + BPE tokenization efficiency: 6 results",
+    "Vietnamese diacritics + BPE tokenization efficiency: 4 novel (2 filtered)",
+    "token economics / prompt caching break-even: 6 results",
+    "token economics / prompt caching break-even: 2 novel (4 filtered)",
+    "legal-domain entity/number fidelity under compression: 6 results",
+    "legal-domain entity/number fidelity under compression: 3 novel (3 filtered)",
+    "output token reduction / constrained terse decoding: 6 results",
+    "output token reduction / constrained terse decoding: 4 novel (2 filtered)",
+    "Fetched 25 sources → 112 claims → verifying top 25",
+    "\"LLMLingua-2 achieves 2x-5x compression ratios whil…\": 3-0 ✓",
+    "\"LLMLingua-2 is 3x-6x faster than prior prompt comp…\": 3-0 ✓",
+    "\"LLMLingua-2 formulates prompt compression as a tok…\": 3-0 ✓",
+    "\"LLMLingua achieves up to 20x compression ratio on …\": 3-0 ✓",
+    "\"LongLLMLingua uses query-aware compression and reo…\": 3-0 ✓",
+    "\"500xCompressor compresses prompts of ~500 tokens d…\": 3-0 ✓",
+    "\"The compressed-prompt model retains only 62.26-72.…\": 2-1 ✓",
+    "\"Gist tokens achieve up to 26x compression of promp…\": 3-0 ✓",
+    "\"The gist token method requires training the langua…\": 3-0 ✓",
+    "\"Text regeneration fidelity degrades steeply with c…\": 1-2 ✗",
+    "\"LLMLingua (a hard-prompt method using a smaller ex…\": 2-1 ✓",
+    "\"500xCompressor compresses 96-480 tokens into 1, 4,…\": 3-0 ✓",
+    "\"LLMLingua explicitly incorporates token-preservati…\": 0-3 ✗",
+    "\"For simple data structures, constrained decoding a…\": 3-0 ✓",
+    "\"Plain JSON generation achieves the best one-shot a…\": 2-1 ✓",
+    "\"TALE-EP (zero-shot token-budget prompting) achieve…\": 3-0 ✓",
+    "\"TALE-PT (post-training internalization of token-bu…\": 3-0 ✓",
+    "\"TOON is a lossless encoding of the JSON data model…\": 2-1 ✓",
+    "\"Stripping diacritics from Vietnamese is highly los…\": 3-0 ✓",
+    "\"TOON achieves 39.9% fewer tokens than JSON on mixe…\": 2-1 ✓",
+    "\"Machine-translation-based Vietnamese diacritic res…\": 3-0 ✓",
+    "\"A ByT5-based diacritic restoration approach achiev…\": 3-0 ✓",
+    "\"Diacritic restoration accuracy drops sharply for w…\": 3-0 ✓",
+    "\"Combined simultaneous diacritics restoration and t…\": 2-1 ✓",
+    "\"For Vietnamese diacritic restoration, a Bidirectio…\": 3-0 ✓",
+    "Verify done: 25 claims → 23 confirmed, 2 killed"
+  ],
+  "result": {
+    "question": "Các kỹ thuật hiệu quả nhất, bảo toàn ngữ nghĩa (fidelity-preserving), để giảm token LLM cho CẢ input prompt LẪN output sinh ra — đặc biệt cho tiếng Việt (ngôn ngữ nhiều dấu, tokenize kém hiệu quả trong BPE) trong lĩnh vực pháp lý/doanh nghiệp. Cần bao quát: (1) prompt compression cho INPUT: LLMLingua, LLMLingua-2, Selective Context, 500xCompressor, soft-prompt/gist tokens, dictionary/abbreviation schemes, retrieval/reference replacement; ghi rõ compression ratio đo được và mức ảnh hưởng fidelity. (2) OUTPUT token reduction: terse/structured decoding, instructing model to emit shorthand/acronyms, schema-constrained output, lossless vs lossy decompression của output, diacritic-restoration cho tiếng Việt (độ chính xác bao nhiêu, có lossless không). (3) Token economics: prompt caching (Anthropic), break-even, khi nào net positive. (4) Cách đo token chính xác cho Claude tokenizer khi không gọi API. Với mỗi kỹ thuật, nêu: ratio nén, áp dụng được cho input/output/cả hai, fidelity impact, và điều kiện áp dụng. Mục tiêu cuối: tìm phương pháp khả thi đạt ≥50% giảm token ở cả hai chiều mà vẫn giữ chính xác số/thực thể trong văn bản pháp lý.",
+    "summary": "Achieving the goal of >=50% fidelity-preserving token reduction on BOTH input and output for Vietnamese legal/business text is partially feasible but requires combining several techniques, none of which is a single lossless silver bullet. On INPUT, perplexity/classification-based hard-prompt compression (LLMLingua up to 20x, LLMLingua-2 at a faithfulness-optimized 2x-5x) is the only family applicable to API-only models like Claude and is lossy but tunable; soft-prompt methods (gist tokens up to 26x, 500xCompressor 6x-480x) hit higher ratios but require model-weight access and/or lose 27-38% of capability at extreme ratios, disqualifying them for guaranteed numeric/entity fidelity. On OUTPUT, token-budget prompting (TALE-EP ~67%, TALE-PT ~50%) and terse/structured decoding deliver large reductions but are validated mainly on English math/reasoning, not Vietnamese legal prose, so entity/number preservation is unproven; structured data can be made near-lossless via TOON (39.9% mixed / 58.8% tabular reduction, lossless JSON round-trip) but only for already-JSON-shaped data, not free text. The Vietnamese-specific tactic of stripping then restoring diacritics is fundamentally LOSSY (best-case ~97-98% accuracy, dropping to ~76% on unseen words like proper nouns/legal entities), so it cannot be relied upon where exact entity/number fidelity is required. Net recommendation: use LLMLingua/LLMLingua-2 with number-unit preservation for input + TALE-style budget prompting and TOON for any structured output, treat diacritic stripping as unsafe for legal entities, and verify numbers/entities with a guard rather than trusting any lossy compressor.",
+    "findings": [
+      {
+        "claim": "Hard-prompt input compression via a small external LM (LLMLingua family) is the only input-compression approach usable on API-only models like Claude, achieving up to 20x compression; LLMLingua-2 reframes it as faithfulness-preserving token classification at a practical 2x-5x with 1.6x-2.9x latency speedup and 3x-6x faster compression than prior methods.",
+        "confidence": "high",
+        "vote": "3-0 (merged from 5 unanimous/near-unanimous claims)",
+        "evidence": "LLMLingua: 'up to 20x compression with minimal performance loss' (EMNLP'23, ~1.5% loss on GSM8K), 'works with black-box LLMs' incl. GPT-4/3.5/Claude/Mistral. LLMLingua-2: 'token classification problem to guarantee the faithfulness of the compressed prompt to the original one', 'compression ratios of 2x-5x', '1.6x-2.9x end-to-end latency acceleration', '3x-6x faster than existing prompt compression methods'. LongLLMLingua: query-aware compression yields '17.1% performance improvement with 4x compression' on NaturalQuestions.",
+        "sources": [
+          "https://arxiv.org/pdf/2403.12968",
+          "https://www.microsoft.com/en-us/research/project/llmlingua/",
+          "https://arxiv.org/pdf/2410.12388",
+          "https://aclanthology.org/2024.findings-acl.57/",
+          "https://github.com/microsoft/LLMLingua"
+        ]
+      },
+      {
+        "claim": "Soft-prompt / gist-token input compression reaches far higher ratios (gist up to 26x; 500xCompressor 6x-480x, compressing ~500 tokens to as few as 1) but is NOT viable for the fidelity-preserving legal goal on Claude: gisting requires training the model and modifying attention masks (needs weight access, impossible for API-only Claude), and 500xCompressor retains only 62.26%-72.89% of capability versus uncompressed prompts (a measurable 27-38% loss).",
+        "confidence": "high",
+        "vote": "3-0 / 2-1 (merged from 5 claims)",
+        "evidence": "Gist: 'gisting enables up to 26x compression of prompts ... minimal loss in output quality'; method 'trains an LM to compress prompts ... by simply modifying Transformer attention masks' (input-side only). 500xCompressor: 'compresses prompts of approximately 500 tokens into a minimum of one token with compression ratios ranging from 6x to 480x ... exceeds ICAE (max ~15x)'; but 'the LLM retained 62.26-72.89% of its capabilities compared to using non-compressed prompts' on unseen QA. Note: 500xCompressor figures belong to arXiv:2408.03094, not the 2410.12388 survey URL one claim cited.",
+        "sources": [
+          "https://arxiv.org/abs/2304.08467",
+          "https://arxiv.org/html/2408.03094v1",
+          "https://arxiv.org/pdf/2410.12388"
+        ]
+      },
+      {
+        "claim": "Output-side token reduction via zero-shot/post-trained token-budget prompting achieves large savings: TALE-EP ~67% output-token reduction with <3% accuracy loss, TALE-PT ~50% versus Vanilla CoT with competitive performance.",
+        "confidence": "high",
+        "vote": "3-0",
+        "evidence": "'On average, TALE-EP achieves a 67% reduction in token usage while maintaining accuracy with less than a 3% decrease'; 'TALE-PT cuts token usage by around 50% compared to Vanilla CoT and achieves competitive performance.' Both from ACL 2025 Findings, peer-reviewed.",
+        "sources": [
+          "https://aclanthology.org/2025.findings-acl.1274.pdf",
+          "https://arxiv.org/abs/2412.18547"
+        ]
+      },
+      {
+        "claim": "For STRUCTURED output, TOON is a lossless encoding of the JSON data model (deterministic decode(encode(x))==x) that cuts tokens 39.9% on mixed-structure and 58.8% on flat tabular data (up to 59% on time-series) — the tabular case meets the >=50% target and guarantees entity/number preservation via lossless round-trip — but it only applies to data already shaped as JSON, not Vietnamese free-text prose.",
+        "confidence": "high",
+        "vote": "2-1 (both TOON claims), high verifier confidence",
+        "evidence": "TOON spec: 'deterministic, lossless round-trips ... decode(encode(x)) always equals x (after normalization of non-JSON types)'. Benchmarks: '39.9% fewer tokens than JSON on mixed-structure ... 58.8% fewer tokens on flat tabular datasets ... 59.0% reduction on time-series'. Caveat: first-party benchmarks use a GPT-family (o200k) tokenizer, not Claude's; savings are shape-dependent (deeply nested data ~3%).",
+        "sources": [
+          "https://github.com/toon-format/toon",
+          "https://arxiv.org/abs/2603.03306"
+        ]
+      },
+      {
+        "claim": "Constrained/structured decoding trades accuracy for tokens, and is NOT strictly fidelity-preserving for generation: plain JSON generation achieves the best one-shot and final accuracy (even versus constrained decoding); constrained decoding gives the lowest token usage (beating even TOON on simple structures) but at slightly decreased overall accuracy and severe degradation for some models on complex cases.",
+        "confidence": "medium",
+        "vote": "2-1 / 3-0",
+        "evidence": "'Plain JSON generation shows the best one-shot and final accuracy, even compared with constrained decoding structured output.' 'For simple structures, this lowest token usage of constrained decoding outperformed even TOON' (556 vs 840 tokens) but 'the only significant advantage is the lowest token usage as a trade-off for slightly decreased accuracy overall.' Single-author preprint, reproducible code on GitHub.",
+        "sources": [
+          "https://arxiv.org/abs/2603.03306",
+          "https://github.com/vetertann/TOON-generation-benchmark"
+        ]
+      },
+      {
+        "claim": "Diacritic-stripping as a Vietnamese token-saving trick is fundamentally LOSSY and unsafe for legal entity/number fidelity: 95% of Vietnamese words carry diacritics and 80% become ambiguous when stripped; best restoration accuracy is ~96-98% (never 100%), and drops to ~76% on words unseen in training — precisely the legal proper nouns/entities that must be preserved exactly.",
+        "confidence": "high",
+        "vote": "3-0 (merged from 6 claims, mostly unanimous)",
+        "evidence": "'95% Vietnamese words contain diacritic marks and 80% of these words are ambiguous when removing diacritic marks.' MT-based VN restoration: phrase-based 97.32%, neural 96.15%. ByT5: '>98%' overall but unseen words '>76%'; combined diacritics+typos '>94% alpha-word accuracy' (~1 in 17 words errs). For VN specifically, Bi-GRU beat GRU and Bi-LSTM (best of three tested RNN architectures, 2021 IEEE study). All confirm restoration is measurably lossy.",
+        "sources": [
+          "https://arxiv.org/pdf/1709.07104",
+          "https://arxiv.org/abs/2201.13242",
+          "https://ieeexplore.ieee.org/document/9530818/"
+        ]
+      },
+      {
+        "claim": "LLMLingua's documented token-preservation behavior protecting numbers/units is NOT reliably established as a fidelity guarantee for legal numeric/entity safety.",
+        "confidence": "low",
+        "vote": "refuted (0-3 on the strong claim; 2-1 on the survey-quoted weaker version)",
+        "evidence": "The survey (2410.12388) does state LLMLingua 'incorporates token preservation algorithms that prioritize ... numbers and units', and the weaker claim survived 2-1. However, the stronger claim asserting an explicit, dependable number/entity-preservation mechanism was REFUTED 0-3. Treat number/entity preservation as something to enforce with an external guard/verification step, not assume from the compressor.",
+        "sources": [
+          "https://arxiv.org/pdf/2410.12388"
+        ]
+      }
+    ],
+    "caveats": "No claim addressed two parts of the research question directly: (1) Anthropic prompt-caching economics / break-even / when net-positive, and (2) how to accurately count tokens for the Claude tokenizer without calling the API. These were in scope but produced no surviving verified claims, so the report cannot answer them from this evidence — they remain open. Time-sensitivity: the TOON-vs-JSON benchmark (arXiv 2603.03306) is a single-author, non-peer-reviewed 2026 preprint; treat its numbers as indicative, not authoritative. Tokenizer mismatch: TOON and most cited savings were measured on GPT-family tokenizers (o200k), NOT Claude's tokenizer, and Vietnamese was NOT the test language for TOON, TALE, or the ByT5 diacritic work — so reported percentages may not transfer to Vietnamese-on-Claude and need local re-measurement. Domain mismatch: TALE's 67%/50% output savings were validated on English math/reasoning (GSM8K etc.), not Vietnamese legal prose, so the <3% accuracy / entity-number preservation claim is unproven for the user's use case. Source attribution error to fix: the 500xCompressor 62.26-72.89% retention figures belong to arXiv:2408.03094, even though one claim cited the 2410.12388 survey URL. Soft-prompt methods (gist, 500xCompressor) require model-weight access and are inapplicable to API-only Claude regardless of their ratios. Diacritic restoration is never lossless; do not use diacritic stripping where exact legal entities/numbers must survive.",
+    "openQuestions": [
+      "What is the Anthropic prompt-caching break-even point (cache-write vs cache-read pricing, 5-min/1-hour TTL) and at what reuse frequency does caching a large compressed Vietnamese legal system-prompt become net token/cost positive? (Not answered by any verified claim.)",
+      "How can token counts be measured accurately for the Claude tokenizer offline without calling the API — does Anthropic's count_tokens endpoint or any published tokenizer/approximation give reliable Vietnamese token counts? (Not answered.)",
+      "Do the TOON (39.9-58.8%), TALE (50-67%), and LLMLingua (2-20x) reductions hold when measured on the Claude tokenizer over real Vietnamese legal text, given Vietnamese's known BPE inefficiency? (Needs empirical local benchmarking.)",
+      "Can a verification/guard layer (e.g., regex/NER extraction of numbers, dates, money, and named legal entities, re-checked against the source) make an otherwise-lossy input compressor or diacritic restorer safe enough for legal use by catching the residual 2-38% errors?"
+    ],
+    "refuted": [
+      {
+        "claim": "Text regeneration fidelity degrades steeply with compression ratio: ROUGE-L-F drops from ~60% at 6x to ~20% at 480x, indicating substantial information loss at extreme ratios.",
+        "vote": "1-2",
+        "source": "https://arxiv.org/html/2408.03094v1"
+      },
+      {
+        "claim": "LLMLingua explicitly incorporates token-preservation algorithms to protect key elements such as numbers and units within instructions and questions — directly relevant to preserving numeric/entity fidelity in legal text.",
+        "vote": "0-3",
+        "source": "https://arxiv.org/pdf/2410.12388"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/pdf/2403.12968",
+        "quality": "primary",
+        "angle": "primary/input prompt compression (academic + named methods)",
+        "claimCount": 5
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/research/project/llmlingua/",
+        "quality": "primary",
+        "angle": "primary/input prompt compression (academic + named methods)",
+        "claimCount": 5
+      },
+      {
+        "url": "https://arxiv.org/html/2408.03094v1",
+        "quality": "primary",
+        "angle": "primary/input prompt compression (academic + named methods)",
+        "claimCount": 5
+      },
+      {
+        "url": "https://arxiv.org/abs/2304.08467",
+        "quality": "primary",
+        "angle": "primary/input prompt compression (academic + named methods)",
+        "claimCount": 5
+      },
+      {
+        "url": "https://arxiv.org/pdf/2410.12388",
+        "quality": "primary",
+        "angle": "primary/input prompt compression (academic + named methods)",
+        "claimCount": 5
+      },
+      {
+        "url": "https://bdtechtalks.com/2024/04/01/llmlingua-2-prompt-compression/",
+        "quality": "secondary",
+        "angle": "primary/input prompt compression (academic + named methods)",
+        "claimCount": 5
+      },
+      {
+        "url": "https://arxiv.org/abs/2603.03306",
+        "quality": "primary",
+        "angle": "output token reduction / constrained terse decoding",
+        "claimCount": 5
+      },
+      {
+        "url": "https://aclanthology.org/2025.findings-acl.1274.pdf",
+        "quality": "primary",
+        "angle": "output token reduction / constrained terse decoding",
+        "claimCount": 5
+      },
+      {
+        "url": "https://arxiv.org/pdf/2603.03305",
+        "quality": "primary",
+        "angle": "output token reduction / constrained terse decoding",
+        "claimCount": 4
+      },
+      {
+        "url": "https://github.com/toon-format/toon",
+        "quality": "primary",
+        "angle": "output token reduction / constrained terse decoding",
+        "claimCount": 5
+      },
+      {
+        "url": "https://arxiv.org/pdf/1709.07104",
+        "quality": "primary",
+        "angle": "Vietnamese diacritics + BPE tokenization efficiency",
+        "claimCount": 5
+      },
+      {
+        "url": "https://www.researchgate.net/publication/358260438_Correcting_diacritics_and_typos_with_ByT5_transformer_model/fulltext/61f8a72a1e98d168d7e25c5c/Correcting-diacritics-and-typos-with-ByT5-transformer-model.pdf",
+        "quality": "primary",
+        "angle": "Vietnamese diacritics + BPE tokenization efficiency",
+        "claimCount": 5
+      },
+      {
+        "url": "https://github.com/duongntbk/restore_vietnamese_diacritics",
+        "quality": "blog",
+        "angle": "Vietnamese diacritics + BPE tokenization efficiency",
+        "claimCount": 5
+      },
+      {
+        "url": "https://ieeexplore.ieee.org/document/9530818/",
+        "quality": "primary",
+        "angle": "Vietnamese diacritics + BPE tokenization efficiency",
+        "claimCount": 4
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+        "quality": "primary",
+        "angle": "token economics / prompt caching break-even",
+        "claimCount": 5
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "quality": "primary",
+        "angle": "token economics / prompt caching break-even",
+        "claimCount": 5
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+        "quality": "primary",
+        "angle": "offline Claude token counting",
+        "claimCount": 5
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/api/messages/count_tokens",
+        "quality": "primary",
+        "angle": "offline Claude token counting",
+        "claimCount": 5
+      },
+      {
+        "url": "https://blog.gopenai.com/counting-claude-tokens-without-a-tokenizer-e767f2b6e632",
+        "quality": "unreliable",
+        "angle": "offline Claude token counting",
+        "claimCount": 0
+      },
+      {
+        "url": "https://www.propelcode.ai/blog/token-counting-tiktoken-anthropic-gemini-guide-2025",
+        "quality": "blog",
+        "angle": "offline Claude token counting",
+        "claimCount": 3
+      },
+      {
+        "url": "https://aws.amazon.com/about-aws/whats-new/2025/08/count-tokens-api-anthropics-claude-models-bedrock",
+        "quality": "primary",
+        "angle": "offline Claude token counting",
+        "claimCount": 3
+      },
+      {
+        "url": "https://www.runcell.dev/tool/token-counter",
+        "quality": "unreliable",
+        "angle": "offline Claude token counting",
+        "claimCount": 3
+      },
+      {
+        "url": "https://arxiv.org/html/2503.19114v2",
+        "quality": "primary",
+        "angle": "legal-domain entity/number fidelity under compression",
+        "claimCount": 5
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/research/blog/llmlingua-innovating-llm-efficiency-with-prompt-compression/",
+        "quality": "primary",
+        "angle": "legal-domain entity/number fidelity under compression",
+        "claimCount": 5
+      },
+      {
+        "url": "https://arxiv.org/pdf/2505.00019",
+        "quality": "primary",
+        "angle": "legal-domain entity/number fidelity under compression",
+        "claimCount": 5
+      }
+    ],
+    "stats": {
+      "angles": 6,
+      "sourcesFetched": 25,
+      "claimsExtracted": 112,
+      "claimsVerified": 25,
+      "confirmed": 23,
+      "killed": 2,
+      "afterSynthesis": 7,
+      "urlDupes": 1,
+      "budgetDropped": 10,
+      "agentCalls": 108
+    }
+  }
+}

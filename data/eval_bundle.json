@@ -1,0 +1,209 @@
+{
+  "primer": {
+    "text": "Input is compressed Vietnamese (SIGIL v2). Decode and respond in natural Vietnamese. Preserve exact article/clause numbers.\n\nNon-obvious acronyms: LDN=Luật DN, LDT=Luật ĐT, ND=Nghị định, TT=Thông tư, QD=Quyết định, FDI_Ent=DN có vốn ĐTNN, LegalRep=người đại diện pháp luật, Charter=Điều lệ, ProvPC=UBND tỉnh. Common acronyms (ERC/IRC/LLC/JSC/FDI/VAT/CIT/BoD/SH) are standard.\n\nper(LDN.Art12.2)=Khoản 2 Điều 12 Luật DN. Logic: if/then, =>, ==, &&, req(). Sigils: ! command, ? question.\n\nSome VN function words have ASCII form (cua/tai/tren/tu/da/co/voi/mot/moi/nhung/cac) — normal Vietnamese. Core terms (cổ phần, đầu tư, doanh nghiệp, điều lệ, luật, điều, khoản) keep diacritics.\n",
+    "tokens": {
+      "cl100k": 267,
+      "o200k": 230
+    }
+  },
+  "samples": [
+    {
+      "id": "legal-numbers",
+      "domain": "legal (đầu tư)",
+      "use_ldsl": true,
+      "task": "Quy định này yêu cầu nhà đầu tư nước ngoài phải làm gì, và căn cứ pháp lý là điều khoản nào?",
+      "natural": "Theo quy định tại Khoản 1 Điều 23 Luật Đầu tư, nhà đầu tư nước ngoài phải đáp ứng điều kiện tiếp cận thị trường trước khi thực hiện thủ tục xin cấp Giấy chứng nhận đăng ký đầu tư tại cơ quan đăng ký kinh doanh.",
+      "aggressive": "per(LDT.Art23.1), FDI must đáp ứng điều kiện tiếp cận thị trường truoc when exec Procedure xin Issue IRC tai BR.",
+      "conservative": "per(LDT.Art23.1), FDI phải đáp ứng điều kiện tiếp cận thị trường trước khi exec Procedure xin cấp IRC tại BR.",
+      "minimal": "per(LDT.Art23.1), FDI phải đáp ứng điều kiện tiếp cận thị trường trước khi thực hiện thủ tục xin cấp IRC tại cơ quan đăng ký kinh doanh.",
+      "tokens": {
+        "natural": {
+          "cl100k": 109,
+          "o200k": 56
+        },
+        "aggressive": {
+          "cl100k": 44,
+          "o200k": 31
+        },
+        "conservative": {
+          "cl100k": 48,
+          "o200k": 30
+        },
+        "minimal": {
+          "cl100k": 66,
+          "o200k": 37
+        }
+      },
+      "ratio_cl100k": {
+        "aggressive": 2.477,
+        "conservative": 2.271,
+        "minimal": 1.652
+      }
+    },
+    {
+      "id": "business-fdi",
+      "domain": "business (FDI)",
+      "use_ldsl": false,
+      "task": "Liệt kê đầy đủ các thủ tục và giấy tờ được nhắc đến trong đoạn văn.",
+      "natural": "Doanh nghiệp có vốn đầu tư nước ngoài khi thành lập tại Việt Nam phải thực hiện thủ tục xin cấp Giấy chứng nhận đăng ký đầu tư và Giấy chứng nhận đăng ký doanh nghiệp theo quy định, sau đó nộp hồ sơ tại Phòng đăng ký kinh doanh thuộc Sở Kế hoạch và Đầu tư.",
+      "aggressive": "FDI_Ent when Establish tai Việt Nam must exec Procedure xin Issue IRC và ERC per, sau do Submit tai BR thuộc Sở Kế hoạch và Đầu tư.",
+      "conservative": "FDI_Ent khi Establish tại Việt Nam phải exec Procedure xin cấp IRC và ERC per, sau đó Submit tại BR thuộc Sở Kế hoạch và Đầu tư.",
+      "minimal": "FDI_Ent khi thành lập tại Việt Nam phải thực hiện thủ tục xin cấp IRC và ERC per, sau đó nộp hồ sơ tại Phòng đăng ký kinh doanh thuộc Sở Kế hoạch và Đầu tư.",
+      "tokens": {
+        "natural": {
+          "cl100k": 125,
+          "o200k": 68
+        },
+        "aggressive": {
+          "cl100k": 42,
+          "o200k": 35
+        },
+        "conservative": {
+          "cl100k": 48,
+          "o200k": 35
+        },
+        "minimal": {
+          "cl100k": 72,
+          "o200k": 47
+        }
+      },
+      "ratio_cl100k": {
+        "aggressive": 2.976,
+        "conservative": 2.604,
+        "minimal": 1.736
+      }
+    },
+    {
+      "id": "corp-governance",
+      "domain": "corporate governance",
+      "use_ldsl": false,
+      "task": "Ai có thể kiêm nhiệm chức danh nào, và trong điều kiện gì thì không được kiêm nhiệm?",
+      "natural": "Công ty cổ phần có Hội đồng quản trị và Giám đốc hoặc Tổng giám đốc. Chủ tịch Hội đồng quản trị có thể kiêm Giám đốc, trừ trường hợp Điều lệ công ty và pháp luật về chứng khoán có quy định khác. Cổ đông sở hữu cổ phần phổ thông có quyền biểu quyết tại Đại hội đồng cổ đông.",
+      "aggressive": "JSC có BoD và Director or GenDirector. BoardChair can kiêm Director, trừ trường hợp Charter và pháp luật ve chứng khoán Provide khác. SH sở hữu CommonShare có Right biểu quyết tai Đại hội đồng SH.",
+      "conservative": "JSC có BoD và Director hoặc GenDirector. BoardChair can kiêm Director, trừ trường hợp Charter và pháp luật về chứng khoán Provide khác. SH sở hữu CommonShare có quyền biểu quyết tại Đại hội đồng SH.",
+      "minimal": "JSC có BoD và Giám đốc hoặc Tổng giám đốc. Chủ tịch BoD có thể kiêm Giám đốc, trừ trường hợp Charter và pháp luật về chứng khoán có quy định khác. SH sở hữu cổ phần phổ thông có quyền biểu quyết tại Đại hội đồng SH.",
+      "tokens": {
+        "natural": {
+          "cl100k": 141,
+          "o200k": 78
+        },
+        "aggressive": {
+          "cl100k": 70,
+          "o200k": 48
+        },
+        "conservative": {
+          "cl100k": 76,
+          "o200k": 48
+        },
+        "minimal": {
+          "cl100k": 107,
+          "o200k": 65
+        }
+      },
+      "ratio_cl100k": {
+        "aggressive": 2.014,
+        "conservative": 1.855,
+        "minimal": 1.318
+      }
+    },
+    {
+      "id": "tax-incentive",
+      "domain": "tax",
+      "use_ldsl": false,
+      "task": "Tóm tắt chính xác các ưu đãi thuế và các mốc thời gian được nêu.",
+      "natural": "Doanh nghiệp thành lập mới từ dự án đầu tư tại địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn được áp dụng thuế suất thuế thu nhập doanh nghiệp 10% trong thời hạn 15 năm, được miễn thuế 4 năm và giảm 50% số thuế phải nộp trong 9 năm tiếp theo.",
+      "aggressive": "ent Establish mới tu dự án đầu tư tai địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn is_allowed Apply thuế suất CIT 10% trong thời hạn 15 năm, is_allowed TaxExempt 4 năm và giảm 50% số thuế must Submit trong 9 năm tiếp theo.",
+      "conservative": "ent Establish mới từ dự án đầu tư tại địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn được Apply thuế suất CIT 10% trong thời hạn 15 năm, được TaxExempt 4 năm và giảm 50% số thuế phải nộp trong 9 năm tiếp theo.",
+      "minimal": "Doanh nghiệp thành lập mới từ dự án đầu tư tại địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn được áp dụng thuế suất CIT 10% trong thời hạn 15 năm, được miễn thuế 4 năm và giảm 50% số thuế phải nộp trong 9 năm tiếp theo.",
+      "tokens": {
+        "natural": {
+          "cl100k": 124,
+          "o200k": 74
+        },
+        "aggressive": {
+          "cl100k": 99,
+          "o200k": 65
+        },
+        "conservative": {
+          "cl100k": 101,
+          "o200k": 65
+        },
+        "minimal": {
+          "cl100k": 115,
+          "o200k": 69
+        }
+      },
+      "ratio_cl100k": {
+        "aggressive": 1.253,
+        "conservative": 1.228,
+        "minimal": 1.078
+      }
+    },
+    {
+      "id": "news-prose",
+      "domain": "news",
+      "use_ldsl": false,
+      "task": "Tóm tắt tin trên bằng 2 câu tiếng Việt. Cảnh báo cốt lõi cho doanh nghiệp là gì?",
+      "natural": "Lời xin lỗi muộn màng của công ty có thể đã cứu vãn được tài khoản của khách hàng lúc này, nhưng sự cố trên đã nhắc nhở mọi doanh nghiệp rằng quyền khai tử hệ thống của họ đôi khi chỉ nằm gọn trong một thuật toán nhận diện nhầm của một đối tác bên thứ ba.",
+      "aggressive": "apol muộn màng cua công ty can da sv is_allowed acct cua cust lúc này, but incident tren da rem moi ent rang Right khai tử sys cua ho đôi when chi nằm gọn trong mot algo rcg nham cua mot prt bên thứ ba.",
+      "conservative": "apol muộn màng của công ty can đã sv được acct của cust lúc này, nhưng incident trên đã rem mọi ent rằng quyền khai tử sys của họ đôi khi chỉ nằm gọn trong một algo rcg nhầm của một prt bên thứ ba.",
+      "minimal": "Lời xin lỗi muộn màng của công ty có thể đã cứu vãn được tài khoản của khách hàng lúc này, nhưng sự cố trên đã nhắc nhở mọi doanh nghiệp rằng quyền khai tử hệ thống của họ đôi khi chỉ nằm gọn trong một thuật toán nhận diện nhầm của một đối tác bên thứ ba.",
+      "tokens": {
+        "natural": {
+          "cl100k": 119,
+          "o200k": 68
+        },
+        "aggressive": {
+          "cl100k": 69,
+          "o200k": 55
+        },
+        "conservative": {
+          "cl100k": 78,
+          "o200k": 54
+        },
+        "minimal": {
+          "cl100k": 119,
+          "o200k": 68
+        }
+      },
+      "ratio_cl100k": {
+        "aggressive": 1.725,
+        "conservative": 1.526,
+        "minimal": 1.0
+      }
+    },
+    {
+      "id": "casual-tech",
+      "domain": "casual technical",
+      "use_ldsl": false,
+      "task": "Theo đoạn văn, nguyên nhân khả dĩ khiến tài khoản bị khóa là gì, và nên làm gì trước?",
+      "natural": "Khi hệ thống báo lỗi, bạn nên kiểm tra lại mã nguồn của hàm xử lý đăng nhập, vì rất có thể tài khoản người dùng bị khóa do nhập sai mật khẩu quá nhiều lần. Nếu vẫn không khắc phục được thì hãy đọc kỹ tài liệu.",
+      "aggressive": "? when sys báo err, ban should chk lại code cua fn xử lý đăng nhập, because rất can acct user bị khóa because nhập sai mật khẩu quá nhiều lần. if vẫn không fix is_allowed then hãy read kỹ doc.",
+      "conservative": "Khi sys báo lỗi, bạn nên chk lại code của hàm xử lý đăng nhập, vì rất can acct user bị khóa do nhập sai mật khẩu quá nhiều lần. Nếu vẫn không fix được thì hãy đọc kỹ doc.",
+      "minimal": "Khi hệ thống báo lỗi, bạn nên kiểm tra lại mã nguồn của hàm xử lý đăng nhập, vì rất có thể tài khoản người dùng bị khóa do nhập sai mật khẩu quá nhiều lần. Nếu vẫn không khắc phục được thì hãy đọc kỹ tài liệu.",
+      "tokens": {
+        "natural": {
+          "cl100k": 96,
+          "o200k": 55
+        },
+        "aggressive": {
+          "cl100k": 67,
+          "o200k": 46
+        },
+        "conservative": {
+          "cl100k": 73,
+          "o200k": 46
+        },
+        "minimal": {
+          "cl100k": 96,
+          "o200k": 55
+        }
+      },
+      "ratio_cl100k": {
+        "aggressive": 1.433,
+        "conservative": 1.315,
+        "minimal": 1.0
+      }
+    }
+  ]
+}

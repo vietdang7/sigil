@@ -1,0 +1,1 @@
+{"hop": "list_sources.json", "tool": "headroom", "raw_tok": 4415, "comp_tok": 2693, "saved_tok": 1722, "saved_pct": 39.0, "transforms": ["router:smart_crusher:0.22"]}

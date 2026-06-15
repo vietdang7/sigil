@@ -1,0 +1,4117 @@
+DICT (decode codes both ways; keep numbers/names literal):
+LDN=Luật Doanh nghiệp; LDT=Luật Đầu tư; LCK=Luật Chứng khoán; LLD=Bộ luật Lao động; LTM=Luật Thương mại; LDD=Luật Đất đai; LSHTT=Luật Sở hữu trí tuệ; ND=Nghị định; TT=Thông tư; QD=Quyết định; CV=Công văn; IRC=Giấy chứng nhận đăng ký đầu tư; ERC=Giấy chứng nhận đăng ký doanh nghiệp; BRC=Giấy chứng nhận đăng ký kinh doanh; FDIE=doanh nghiệp có vốn đầu tư nước ngoài; FNI=nhà đầu tư nước ngoài; LLC=công ty trách nhiệm hữu hạn; JSC=công ty cổ phần; SME=doanh nghiệp nhỏ và vừa; SOE=doanh nghiệp nhà nước; ProvPC=Ủy ban nhân dân cấp tỉnh; DistPC=Ủy ban nhân dân cấp huyện; BRO=Phòng đăng ký kinh doanh; MPI=Bộ Kế hoạch và Đầu tư; DPI=Sở Kế hoạch và Đầu tư; MOF=Bộ Tài chính; NA=Quốc hội; Gov=Chính phủ; LegalRep=người đại diện theo pháp luật; GenDir=Tổng giám đốc; Dir=Giám đốc; BoChair=Chủ tịch Hội đồng quản trị; BoD=Hội đồng quản trị; BoM=Hội đồng thành viên; GMS=Đại hội đồng cổ đông; SHs=cổ đông; Inv=nhà đầu tư; Charter=Điều lệ công ty; CharCap=vốn điều lệ; InvCap=vốn đầu tư; OwnCap=vốn chủ sở hữu; ComShare=cổ phần phổ thông; PrefShare=cổ phần ưu đãi; Shares=cổ phần; Dividend=cổ tức; MktAccess=điều kiện tiếp cận thị trường; CIT=thuế thu nhập doanh nghiệp; PIT=thuế thu nhập cá nhân; VAT=thuế giá trị gia tăng; SCT=thuế tiêu thụ đặc biệt; TaxCode=mã số thuế; TaxExempt=miễn thuế; TaxRed=giảm thuế; TaxRate=thuế suất; InvIncent=ưu đãi đầu tư; TaxIncent=ưu đãi thuế; Dossier=hồ sơ; Procedure=thủ tục; License=giấy phép; Resolution=nghị quyết; Contract=hợp đồng; Establish=thành lập; Dissolve=giải thể; Merge=sáp nhập; TransferSh=chuyển nhượng cổ phần; Contribute=góp vốn; Issue=cấp; Submit=nộp; Comply=tuân thủ; Provide=quy định; Apply=áp dụng; Meet=đáp ứng; Perform=thực hiện; LegalEntity=pháp nhân; LtdLiab=trách nhiệm hữu hạn; RightsDuties=quyền và nghĩa vụ; SpecHardArea=địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn; HardArea=địa bàn có điều kiện kinh tế - xã hội khó khăn; InvProject=dự án đầu tư; BizLine=ngành nghề kinh doanh; BizLocation=địa điểm kinh doanh; RepOffice=văn phòng đại diện; Branch=chi nhánh; SecLaw=pháp luật về chứng khoán; LaborContract=hợp đồng lao động; SocialIns=bảo hiểm xã hội; Employee=người lao động; BizLicense=giấy phép kinh doanh; TaxPayable=số thuế phải nộp; TaxFinal=quyết toán thuế; FinStatement=báo cáo tài chính; Revenue=doanh thu; Profit=lợi nhuận; VoteRight=quyền biểu quyết; Vote=biểu quyết; Own=sở hữu; Register=đăng ký; Term=thời hạn; Bankrupt=phá sản; Consolidate=hợp nhất; Acquire=mua lại; Amend=sửa đổi, bổ sung; Effective=có hiệu lực; Expire=hết hiệu lực; Annul=thu hồi; Suspend=tạm ngừng; Notify=thông báo; Approve=phê duyệt; Adopt=thông qua; exc=trừ trường hợp; wrt=đối với; othw=quy định khác; Co=doanh nghiệp; Cut=giảm; Member=thành viên; State=Nhà nước
+Refs: per(LAW.A<art>.K<clause>) = Khoản<clause> Điều<art> <LAW>. Laws: LDN=Luật Doanh nghiệp, LDT=Luật Đầu tư, LCK=Luật Chứng khoán, LLD=Bộ luật Lao động, LTM=Luật Thương mại, LDD=Luật Đất đai.
+[NGUỒN 1 - ĐÃ NÉN SIGIL]
+Muc Cut tru gia canh 2026 cho ban than va nguoi phu thuoc
+
+[X] Dong lai
+
+https://ketoanthienung.net/cac-khoan-giam-tru-gia-canh-moi-nhat.htm
+
+ 
+
+https://ketoanthienung.net/PopupDetail.aspx
+
+Loading...
+
+Trang chu
+
+https://ketoanthienung.net/
+
+Khoa hoc
+
+http://ketoanthienung.net/cac-khoa-hoc-ke-toan.htm
+
+Luat thue moi
+
+http://ketoanthienung.net/nhung-luat-ke-toan-thue-moi-nhat.htm
+
+Lien he
+
+https://ketoanthienung.net/lien-he.htm
+
+DICH VU KE TOAN
+
+https://ketoanthienung.net/cong-ty-lam-dich-vu-ke-toan-thue-tron-goi-uy-tin-tai-ha-noi.htm
+
+KE TOAN THIEN UNG chuyen day hoc thuc hanh ke toan thue tong hop tren chung tu thuc te va phan mem HTKK, Excel, Misa. La mot dia chi hoc ke toan tot nhat tai Ha Noi va TP HCM
+
+DAO TAO KE TOAN
+
+https://ketoanthienung.net/dao-tao-ke-toan.htm
+
+Cac khoa hoc ke toan thuc te
+
+https://ketoanthienung.net/cac-khoa-hoc-ke-toan.htm
+
+Hoc phi - Khuyen mai
+
+https://ketoanthienung.net/hoc-phi-hoc-ke-toan-thuc-hanh.htm
+
+HOA DON DIEN TU
+
+https://ketoanthienung.net/quy-dinh-moi-nhat-ve-hoa-don-dien-tu.htm
+
+Provide ve Hoa Don Dien Tu
+
+https://ketoanthienung.net/hoa-don-dien-tu.htm
+
+Cach Lap va Xu Ly Hoa Don Dien Tu
+
+https://ketoanthienung.net/cach-lap-cac-loai-hoa-don-dien-tu.htm
+
+Mau Hoa Don Dien Tu
+
+https://ketoanthienung.net/mau-hoa-don.htm
+
+LAO DONG - TIEN LUONG
+
+https://ketoanthienung.net/lao-dong-tien-luong.htm
+
+LLD
+
+https://ketoanthienung.net/luat-lao-dong-moi-nhat-hien-nay.htm
+
+Ke toan tien luong
+
+https://ketoanthienung.net/ke-toan-tien-luong-va-cac-khoan-trich-theo-luong.htm
+
+Contract Thu Viec
+
+https://ketoanthienung.net/quy-dinh-ve-lao-dong-thu-viec-theo-bo-luat-lao-dong-moi-nhat.htm
+
+LaborContract
+
+https://ketoanthienung.net/quy-dinh-ve-hop-dong-lao-dong-moi-nhat-hien-nay.htm
+
+Mau chung tu Tien luong
+
+https://ketoanthienung.net/mau-chung-tu-ke-toan-tien-luong.htm
+
+BAO HIEM - CONG DOAN
+
+https://ketoanthienung.net/quy-dinh-ve-bao-hiem-cong-doan-va-luat-lao-dong-moi-nhat-hien-nay.htm
+
+SocialIns
+
+https://ketoanthienung.net/bao-hiem-xa-hoi.htm
+
+Bao Hiem Y Te
+
+https://ketoanthienung.net/bao-hiem-y-te.htm
+
+Bao Hiem That Nghiep
+
+https://ketoanthienung.net/bao-hiem-that-nghiep.htm
+
+Kinh Phi Cong Doan
+
+https://ketoanthienung.net/kinh-phi-cong-doan.htm
+
+Che do om dau BHXH
+
+https://ketoanthienung.net/che-do-om-dau-bhxh.htm
+
+Che Do Thai San
+
+https://ketoanthienung.net/che-do-thai-san-moi-nhat-bhxh.htm
+
+Tro Issue Huu Tri Xa Hoi
+
+https://ketoanthienung.net/tro-cap-huu-tri-xa-hoi.htm
+
+Mau bieu Dossier, to khai bao hiem
+
+https://ketoanthienung.net/mau-bieu-ho-so-to-khai-bao-hiem.htm
+
+PIT
+
+https://ketoanthienung.net/luat-thue-thu-nhap-ca-nhan-moi-nhat.htm
+
+Provide ve thue TNCN
+
+https://ketoanthienung.net/thue-thu-nhap-ca-nhan.htm
+
+Cach tinh thue TNCN
+
+https://ketoanthienung.net/cach-tinh-thue-tncn.htm
+
+Ke khai thue TNCN
+
+https://ketoanthienung.net/ke-khai-thue-tncn.htm
+
+Mau bieu to khai thue TNCN
+
+https://ketoanthienung.net/mau-bieu-to-khai-thue-tncn.htm
+
+VAT
+
+https://ketoanthienung.net/luat-thue-gia-tri-gia-tang-moi-nhat.htm
+
+Provide ve thue GTGT
+
+https://ketoanthienung.net/thue-gia-tri-gia-tang.htm
+
+Ke Khai thue GTGT
+
+https://ketoanthienung.net/huong-dan-cach-ke-khai-thue-gtgt-theo-thong-tu-80-2021-tt-btc.htm
+
+Mau bieu to khai thue GTGT
+
+https://ketoanthienung.net/mau-bieu-to-khai-thue-gtgt.htm
+
+THU NHAP Co
+
+https://ketoanthienung.net/thue-tndn.htm
+
+Ke khai thue TNDN
+
+https://ketoanthienung.net/thue-thu-nhap-doanh-nghiep.htm
+
+Chi Phi Thue TNDN
+
+https://ketoanthienung.net/chi-phi-thue-thu-nhap-doanh-nghiep.htm
+
+Revenue Tinh Thue TNDN
+
+https://ketoanthienung.net/doanh-thu-thue-thu-nhap-doanh-nghiep.htm
+
+Mau to khai thue TNDN
+
+https://ketoanthienung.net/mau-to-khai-thue-thu-nhap-doanh-nghiep.htm
+
+Che Do Ke Toan TT 99
+
+https://ketoanthienung.net/che-do-ke-toan-theo-thong-tu-99-2025-tt-btc.htm
+
+Cach Hach Toan Theo TT 99
+
+https://ketoanthienung.net/cach-hach-toan-theo-thong-tu-99-2025-tt-btc.htm
+
+FinStatement theo TT 99
+
+https://ketoanthienung.net/bao-cao-tai-chinh-theo-thong-tu-99.htm
+
+Chung tu ke toan theo TT 99
+
+https://ketoanthienung.net/chung-tu-ke-toan-theo-thong-tu-99.htm
+
+So Sach Ke Toan theo TT 99
+
+https://ketoanthienung.net/so-sach-ke-toan-theo-thong-tu-99.htm
+
+Nguyen Tac Ke Toan Theo TT 99
+
+https://ketoanthienung.net/nguyen-tac-ke-toan-theo-thong-tu-99-2025-tt-btc.htm
+
+KE TOAN THUE
+
+https://ketoanthienung.net/tai-lieu-tu-hoc-lam-ke-toan-thue-thuc-te-qua-mang.htm
+
+Thue - Le Phi Mon Bai
+
+https://ketoanthienung.net/thue-mon-bai-va-cac-sac-thue-khac.htm
+
+Register Thue
+
+https://ketoanthienung.net/quy-dinh-ve-dang-ky-thue.htm
+
+Hoa don giay
+
+https://ketoanthienung.net/hoa-don-chung-tu-ke-toan.htm
+
+Thue nha thau
+
+https://ketoanthienung.net/thue-nha-thau-nuoc-ngoai-nha-thau-phu-nuoc-ngoai.htm
+
+Phan mem HTKK moi nhat
+
+https://ketoanthienung.net/phan-mem-htkk-moi-nhat.htm
+
+Cac muc xu phat vi pham Thue
+
+https://ketoanthienung.net/cac-muc-xu-phat-vi-pham-thue.htm
+
+Ke toan thue can luu y
+
+https://ketoanthienung.net/ke-toan-thue-can-luu-y.htm
+
+Ho kinh doanh, ca nhan kinh doanh
+
+https://ketoanthienung.net/cach-tinh-thue-ho-ca-nhan-kinh-doanh-ca-the.htm
+
+KE TOAN TONG HOP
+
+https://ketoanthienung.net/ke-toan-tong-hop.htm
+
+Tu hoc Ke toan tren Excel
+
+https://ketoanthienung.net/tu-hoc-ke-toan-tren-excel.htm
+
+Tu hoc Phan mem ke toan Misa
+
+https://ketoanthienung.net/tu-hoc-phan-mem-ke-toan-misa.htm
+
+Tu hoc phan mem ke toan Fast
+
+https://ketoanthienung.net/tu-hoc-phan-mem-ke-toan-fast.htm
+
+Tai san co dinh - CCDC
+
+https://ketoanthienung.net/ke-toan-tai-san-co-dinh-cong-cu-dung-cu.htm
+
+Ke toan kho
+
+https://ketoanthienung.net/nghiep-vu-ke-toan-kho.htm
+
+Ke toan ban hang
+
+https://ketoanthienung.net/nghiep-vu-ke-toan-ban-hang.htm
+
+Ke toan Xuat - Nhap khau
+
+https://ketoanthienung.net/ke-toan-xuat-nhap-khau-tu-hoc-ke-toan-xuat-nhap-khau.htm
+
+Ke toan Xay dung
+
+https://ketoanthienung.net/ke-toan-xay-dung-cong-viec-cua-ke-toan-xay-dung.htm
+
+Dinh khoan - Hach toan
+
+https://ketoanthienung.net/cach-dinh-khoan-hach-toan-cac-nghiep-vu-ke-toan.htm
+
+Kien thuc ke toan tong hop
+
+https://ketoanthienung.net/ky-nang-kinh-nghem-lam-ke-toan-tong-hop.htm
+
+Mau chung tu tien te
+
+https://ketoanthienung.net/mau-chung-tu-ke-toan-tien-te.htm
+
+Cac loai mau bieu khac
+
+https://ketoanthienung.net/cac-loai-mau-bieu-khac.htm
+
+CHE DO KE TOAN
+
+https://ketoanthienung.net/che-do-ke-toan-doanh-nghiep.htm
+
+Che do ke toan theo TT 133
+
+https://ketoanthienung.net/che-do-ke-toan-doanh-nghiep-theo-thong-tu-133.htm
+
+Che do ke toan theo TT 200
+
+https://ketoanthienung.net/che-do-ke-toan-doanh-nghiep-theo-thong-tu-200.htm
+
+He thong tai khoan ke toan
+
+https://ketoanthienung.net/he-thong-tai-khoan-ke-toan-moi-nhat.htm
+
+He thong So sach ke toan
+
+https://ketoanthienung.net/he-thong-so-sach-chung-tu-bao-cao-ke-toan-moi-nhat.htm
+
+He thong Bao cao ke toan
+
+https://ketoanthienung.net/he-thong-bao-cao-ke-toan-doanh-nghiep.htm
+
+He thong chuan muc ke toan
+
+https://ketoanthienung.net/chuan-muc-ke-toan.htm
+
+VAN BAN PHAP LUAT MOI
+
+https://ketoanthienung.net/van-ban-phap-luat-ke-toan-moi-nhat.htm
+
+Nhung luat Thue - Ke toan moi
+
+https://ketoanthienung.net/nhung-luat-ke-toan-thue-moi-nhat.htm
+
+Tin tuc ke toan moi
+
+https://ketoanthienung.net/tin-tuc-ke-toan-moi-nhat.htm
+
+NGHE NGHIEP - VIEC LAM
+
+https://ketoanthienung.net/nghe-nghiep-viec-lam-ke-toan.htm
+
+Bieu Mau Register Co
+
+https://ketoanthienung.net/bieu-mau-dang-ky-doanh-nghiep-moi-nhat-hien-nay.htm
+
+Cong viec cua Ke toan
+
+https://ketoanthienung.net/cong-viec-cua-nhan-vien-ke-toan-trong-doanh-nghiep.htm
+
+Hoi dap ke toan - Thue
+
+https://ketoanthienung.net/hoi-dap-ke-toan-thue-tong-hop-truc-tuyen.htm
+
+Kinh nghiem xin viec Ke toan
+
+https://ketoanthienung.net/kinh-nghiem-xin-viec-ke-toan-cho-sinh-vien-moi-ra-truong.htm
+
+Mau don xin viec ke toan
+
+https://ketoanthienung.net/mau-don-xin-viec-viet-tay-hay-nhat.htm
+
+Mau bao cao thuc tap ke toan
+
+https://ketoanthienung.net/mau-bao-cao-thuc-tap-tot-nghiep-ke-toan.htm
+
+Bai tap ke toan co loi giai
+
+https://ketoanthienung.net/bai-tap-ke-toan-co-loi-giai-va-dap-an.htm
+
+CONG TY KE TOAN THIEN UNG
+
+https://ketoanthienung.net/cac-khoan-giam-tru-gia-canh-moi-nhat.htm
+
+CONG TY KE TOAN THIEN UNG day hoc ke toan thuc hanh thuc te
+
+Provide ve thue TNCN
+
+Muc Cut tru gia canh moi nhat nam 2026
+
+Muc Cut tru gia canh 2026 moi nhat la bao nhieu? Cach tinh Cut tru gia canh cho ban than va nguoi phu thuoc? Cut tru gia canh toi da bao nhieu nguoi? Cac khoan Cut tru gia canh gom nhung khoan nao? 
+
+Ke toan Thien Ung
+
+http://ketoanthienung.net/
+
+ xin trich cac van ban Provide ve cac van de tren:
+
+Can cu vao Resolution 110/2025/UBTVQH15 ve dieu chinh muc Cut tru gia canh cua PIT thi:
+
+Dieu 1. Muc Cut tru gia canh cua PIT
+
+Dieu chinh muc Cut tru gia canh Provide tai khoan 1 Dieu 19 cua Luat PIT nhu sau:
+
+a) Muc Cut tru wrt doi tuong Submit thue la 15,5 trieu dong/thang (186 trieu dong/nam);
+
+b) Muc Cut tru wrt moi nguoi phu thuoc la 6,2 trieu dong/thang.
+
+Dieu 2. Hieu luc thi hanh
+
+Resolution nay Effective thi hanh tu ngay 01 thang 01 nam 2026 va Apply tu ky tinh thue nam 2026.
+
+Can cu vao Luat PIT so 109/2025/QH15 ngay 10/12/2025 thi:
+
+Dieu 10. Cut tru gia canh
+
+Cut tru gia canh la so tien duoc tru vao thu nhap chiu thue truoc khi tinh thue wrt thu nhap tu tien luong, tien cong cua nguoi Submit thue la ca nhan cu tru. Cut tru gia canh gom:
+
+a) Muc Cut tru wrt nguoi Submit thue la 15,5 trieu dong/thang (186 trieu dong/nam);
+
+b) Muc Cut tru wrt moi nguoi phu thuoc la 6,2 trieu dong/thang.
+
+Can cu bien dong cua gia ca, thu nhap, Gov trinh Uy ban Thuong vu NA Provide muc Cut tru gia canh Provide tai khoan 1 Dieu nay phu hop voi tinh hinh kinh te - xa hoi trong tung thoi ky.
+
+Viec xac dinh muc Cut tru gia canh wrt nguoi phu thuoc Perform theo nguyen tac moi nguoi phu thuoc chi duoc tinh Cut tru mot lan vao mot nguoi Submit thue.
+
+Nguoi phu thuoc la nguoi ma nguoi Submit thue co trach nhiem nuoi duong, bao gom:
+
+a) Con chua thanh nien; con la nguoi mat nang luc hanh vi dan su, nguoi khuyet tat, khong co kha nang lao dong;
+
+b) Cac ca nhan khong co thu nhap hoac co thu nhap khong vuot qua muc do Bo truong MOF Provide, bao gom con thanh nien dang hoc dai hoc, cao dang, trung hoc chuyen nghiep hoac hoc nghe; vo hoac chong khong co kha nang lao dong; bo, me da het tuoi lao dong hoac khong co kha nang lao dong; nhung nguoi khac khong noi nuong tua ma nguoi Submit thue phai truc tiep nuoi duong.
+
+Dieu 29. Dieu khoan thi hanh
+
+Luat nay Effective thi hanh tu ngay 01 thang 7 nam 2026, tru Provide tai khoan 2 Dieu nay.
+
+Cac Provide lien quan den thu nhap tu kinh doanh, tu tien luong, tien cong cua ca nhan cu tru Apply tu ky tinh thue nam 2026.
+
+Can cu vao CV 1296/CT-NVT Ngay 04/03/2026 cua Cuc Thue ve viec huong dan quyet toan PIT wrt thu nhap tu tien luong va tien cong thi:
+
+Muc Cut tru gia canh
+
+wrt ky quyet toan nam 2025, muc Cut tru gia canh duoc xac dinh theo Provide tai Resolution so 954/2020/UBTVQH14 ngay 02/6/2020 cua Uy ban Thuong vu NA, cu the nhu sau:
+
+Muc Cut tru wrt doi tuong Submit thue la 11 trieu dong/thang (132 trieu dong/nam);
+
+Muc Cut tru wrt moi nguoi phu thuoc la 4,4 trieu dong/thang.
+
+- Ke tu ky tinh thue nam 2026 (tu ngay 01/01/2026), muc Cut tru gia canh duoc dieu chinh theo Resolution so 110/2025/UBTVQH15 cua Uy ban Thuong vu NA, thay the Provide hien hanh tai Resolution so 954/2020/UBTVQH14. Theo do, muc Cut tru gia canh moi duoc Provide nhu sau:
+
++ Muc Cut tru wrt nguoi Submit thue la 15,5 trieu dong/thang (tuong duong 186 trieu dong/nam).
+
++ Muc Cut tru wrt moi nguoi phu thuoc la 6,2 trieu dong/thang.
+
+Viec dieu chinh muc Cut tru gia canh nay Effective tu ngay 01/01/2026 va duoc Apply cho ky tinh thue nam 2026, giup tang nguong thu nhap duoc TaxExempt va Cut bot nghia vu thue cua nguoi Submit thue trong boi canh chi phi sinh hoat va thu nhap binh quan tang len.
+
+Vay la: Bat dau tu ngay 01/01/2026 (bat dau ke tu ky tinh thue nam 2026) thi muc Cut tru gia canh khi tinh thue TNCN se Apply nhu sau:
+
++ Muc Cut tru wrt nguoi Submit thue la 15,5 trieu dong/thang (tuong duong 186 trieu dong/nam).
+
++ Muc Cut tru wrt moi nguoi phu thuoc la 6,2 trieu dong/thang.
+
+**
+
+ 
+
+=====================**
+
+Con truoc ngay 01/01/2026 thi cac khoan Cut tru gia canh khi tinh thue TNCN duoc Perform theo Provide tai
+
+ 
+
+Dieu 9 TT 111/2013/TT-BTC; Dieu 15 TT 92/2015/TT-BTC cua MOF, CV 801/TCT-TNCN va Resolution so 954/2020/UBTVQH14 Provide ve viec Cut tru gia canh nhu sau:
+
+1. Cut tru gia canh:
+
+a) Cut tru gia canh
+
+ la so tien duoc tru vao thu nhap chiu thue truoc khi tinh thue wrt thu nhap tu tien luong, tien cong cua nguoi Submit thue la ca nhan cu tru.
+
+b) Muc Cut tru gia canh cho ban than va nguoi phu thuoc:
+
+Doi tuong
+
+Muc Cut tru gia canh
+
+- Muc Cut tru ban than nguoi Submit thue.
+
+11 trieu dong/thang (132 trieu dong/nam).
+
+- Muc Cut tru nguoi phu thuoc.
+
+4,4 trieu dong/nguoi/thang.
+
+Tang muc Cut tru gia canh len gan 41% tu nam 2026
+
+Tiep tuc Phien hop thu 50, sang 17/10, Uy ban Thuong vu NA thao luan, Adopt Resolution ve dieu chinh muc Cut tru gia canh cua PIT Apply tu ky tinh thue 2026, cu the:
+
++ Muc Cut tru wrt nguoi Submit thue la 15,5 trieu dong/thang (186 trieu dong/nam).
+
++ Muc Cut tru wrt moi nguoi phu thuoc la 6,2 trieu dong/thang.
+
+================================
+
+c) Cach tinh Cut tru gia canh cho ban than va nguoi phu thuoc:
+
+c.1) Muc Cut tru gia canh
+
+ 
+
+cho ban than
+
+ 
+
+nguoi Submit thue:
+
+Nguoi Submit thue co nhieu nguon thu nhap tu tien luong, tien cong thi tai mot thoi diem ( 
+
+tinh du theo thang
+
+) nguoi Submit thue lua chon tinh Cut tru gia canh cho ban than tai mot noi.
+
+Vi du
+
+: Ban ky LaborContract voi 2 cong ty 
+
+(deu la LaborContract tu 3 thang tro len)
+
+ -> Thi ban duoc chon tinh Cut tru gia canh cho ban than tai 1 Cty -> Cong ty con lai se khong duoc Cut tru ban than nua.
+
+Chi tiet xem them:
+
+ 
+
+Cach tinh PIT 2 noi
+
+Truong hop trong nam tinh thue ca nhan chua Cut tru cho ban than hoac Cut tru cho ban than chua du 12 thang thi duoc Cut tru du 12 thang khi Perform TaxFinal.
+
+Vi du 1
+
+: 
+
+Trong nam 2025, anh Thanh co phat sinh thu nhap va noi lam viec nhu sau:
+
+Tu thang 1- 4 /2025: Khong di lam o dau ca => Chua duoc tinh Cut tru ban than
+
+Thang 5/2025: Ky Contract thu viec 1 thang voi Cong ty Ke Toan Thien Ung => Tinh thue TNCN theo ty le 10% => Chua duoc tinh Cut tru ban than
+
+(Thu viec dat yeu cau)
+
+Tu thang 6/2025: Ky LaborContract 36 thang => Duoc tinh thue TNCN theo bieu luy tien tung phan => Duoc tinh Cut tru ban than
+
+=> Anh Thanh thuoc vao truong hop: Trong nam tinh thue 2025, tinh Cut tru cho ban than chua du 12 thang => Moi duoc tinh tu thang 6/2025 - 12/2025 la 7 thang (Tu thang 1- 5/2025: chua duoc tinh)
+
+Den khi quyet toan thi xac dinh muc Cut tru ban than cua anh Thanh nhu sau:
+
++ Truong hop 1
+
+: Neu anh Thanh tu lam TaxFinal TNCN truc tiep voi co quan thue: duoc Cut du 12 thang = 132 trieu
+
++ Truong hop 2
+
+: Neu anh Thanh uy quyen cho cong ty Thien Ung Perform TaxFinal TNCN thay: duoc Cut du 12 thang = 132 trieu
+
++ Truong hop 3
+
+: Neu anh Thanh khong uy quyen cho cong ty Thien Ung Perform TaxFinal TNCN thay: thi khi cong ty Thien Ung lam to da khai quyet toan se tinh muc Cut tru cho anh Thanh = muc da tinh trong nam = 7 thang x 11 trieu/thang = 77.000.000d
+
+Vi du 2
+
+: 
+
+Trong nam 2025, chi Yen co phat sinh noi lam viec nhu sau:
+
+Tu thang 1/2025: Ky Contract thu viec 1 thang voi Cong ty Ke Toan Thien Ung => Tinh thue TNCN theo ty le 10% => Chua duoc tinh Cut tru ban than
+
+(Thu viec khong dat yeu cau)
+
+Thang 2/2025: Ky LaborContract 5 thang voi cong ty Hoang Long => Duoc tinh thue TNCN theo bieu luy tien tung phan => Duoc tinh Cut tru ban than
+
+Thang 7/2025: Ky LaborContract Vo Term voi Cong Ty Bao Thanh => Duoc tinh thue TNCN theo bieu luy tien tung phan => Duoc tinh Cut tru ban than
+
+=> Chi Yen thuoc vao truong hop: Trong nam tinh thue 2025, tinh Cut tru cho ban than chua du 12 thang => Moi duoc tinh tu thang 2/2025 - 12/2025 la 11 thang (Con thang 1/2025: chua duoc tinh)
+
+Den khi quyet toan thi xac dinh muc Cut tru ban than cua anh Thanh nhu sau:
+
+Neu chi Yen tu lam TaxFinal TNCN truc tiep voi co quan thue: duoc Cut du 12 thang = 132 trieu
+
+Vi chi Yen thuoc truong hop khong du dieu kien de uy quyen cho cong ty nao quyet toan thay nen
+
+Khi lam quyet toan:
+
++ C
+
+ ong ty Hoang Long khi lam to da khai quyet toan se tinh muc Cut tru cho Chi Yen = muc da tinh trong nam = 5 thang x 11 trieu/thang = 55.000.000d
+
++ C
+
+ ong ty Bao Thanh khi lam to da khai quyet toan se tinh muc Cut tru cho Chi Yen = muc da tinh trong nam = 6 thang x 11 trieu/thang = 66.000.000d
+
+Xem them
+
+: 
+
+Dieu kien uy quyen TaxFinal TNCN
+
+wrt nguoi nuoc ngoai la ca nhan cu tru tai Viet Nam duoc tinh Cut tru gia canh cho ban than tu thang 01 hoac tu thang den Viet Nam trong truong hop ca nhan lan dau tien co mat tai Viet Nam den thang ket thuc LaborContract va roi Viet Nam trong nam tinh thue (duoc tinh du theo thang).
+
+Vi du
+
+: Ong E la nguoi nuoc ngoai den Viet Nam lam viec lien tuc tu ngay 01/3/2025.
+
+Den ngay 15/11/2025, ong E ket thuc LaborContract va ve nuoc.
+
+Tu ngay 01/3/2025 den khi ve nuoc ong E co mat tai Viet Nam tren 183 ngay.
+
+-> Nhu vay
+
+, nam 2025, ong E la ca nhan cu tru va duoc Cut tru gia canh cho ban than tu thang 01 den het thang 11 nam 2025.
+
+Vi du:
+
+ Ba G la nguoi nuoc ngoai den Viet Nam lan dau tien vao ngay 21/9/2024.
+
+Ngay 15/6/2025, Ba G ket thuc LaborContract va roi Viet Nam.
+
+Trong khoang thoi gian tu ngay 21/9/2024 den ngay 15/6/2025 Ba G co mat tai Viet Nam 187 ngay.
+
+-> Nhu vay
+
+ trong nam tinh thue dau tien (tu ngay 21/9/20234 den ngay 20/9/2025), Ba G duoc xac dinh la ca nhan cu tru cua Viet Nam va duoc Cut tru gia canh cho ban than tu thang 9/2024 den het thang 6/2025.
+
+Xem them
+
+: 
+
+Cach xac dinh ca nhan cu tru
+
+c.2) Muc Cut tru gia canh
+
+ 
+
+cho nguoi phu thuoc:
+
+Nguoi Submit thue duoc tinh Cut tru gia canh cho nguoi phu thuoc neu nguoi Submit thue da Register thue va duoc Issue TaxCode nguoi phu thuoc.
+
+Khi nguoi Submit thue Register Cut tru gia canh cho nguoi phu thuoc se duoc co quan thue Issue TaxCode cho nguoi phu thuoc va duoc tam tinh Cut tru gia canh trong nam ke tu khi Register.
+
+Truong hop nguoi Submit thue chua tinh Cut tru gia canh cho nguoi phu thuoc trong nam tinh thue thi duoc tinh Cut tru cho nguoi phu thuoc ke tu thang phat sinh nghia vu nuoi duong khi nguoi Submit thue Perform TaxFinal va co Register Cut tru gia canh cho nguoi phu thuoc.
+
+Rieng wrt nguoi phu thuoc khac theo huong dan tai tiet d.4, diem d, khoan 1, Dieu nay Term Register Cut tru gia canh cham nhat la
+
+ 
+
+ngay 31 thang 12 cua nam tinh thue
+
+*, qua Term neu tren thi khong duoc tinh Cut tru gia canh cho nam tinh thue do.*
+
+Vi du 1:
+
+ Ba A sinh con vao thang 3/2025.
+
+Thang 8/2025 Cong ty Thien Ung Register Cut tru gia canh cho nguoi phu thuoc cho Ba A -> Thi ba A se duoc Cong ty Thien Ung tinh Cut tru tu thang 8/2025.
+
+-> 
+
+Cuoi nam khi quyet toan
+
+ ba A duoc tinh Cut tru gia canh cho nguoi phu thuoc tu thang 3/2025 den het thang 12/2025
+
+Vi du 2
+
+: Chi Hang ky HDLD 36 thang voi cong ty Ke Toan Thien Ung
+
+Chi Hang sinh con tu thang 1/2025 nhung do nghi thai san nen den thang 6/2025 moi di lam tro lai => Tai thang 6/2025, chi Hang moi lam Dossier Register NPT cho con da sinh vao thang 1/2025 nay (Da Register thoi diem bat dau tinh Cut tru la tu thang 01/2025)
+
+Tai cac thang trong nam 2025:
+
+Tu thang 1 – 5/2025: mac du da phat sinh nguoi phu thuoc (da phat sinh trach nhiem nuoi duong con nho) nhung do chua lam Procedure Register NPT nen chua duoc tinh Cut tru
+
+Tu thang 6/2025 tro di: da lam Procedure Register NPT roi nen se duoc tinh Cut tru khi tinh thue TNCN
+
+Den khi TaxFinal TNCN nam 2025 thi:
+
++
+
+ 
+
+Truong hop 1
+
+: Neu tu lam to khai QTT TNCN truc tiep voi CQT: duoc tinh Cut tru NPT la con nho nay tu khi phat sinh nghia vu nuoi duong (Tu thang 1/2025)
+
++ Truong hop 2
+
+: Neu lam giay uy quyen cho Co (cong ty Thien Ung) Perform quyet toan thay (khi du dieu kien) thi cung duoc tinh Cut tru NPT la con nho nay tu khi phat sinh nghia vu nuoi duong (Tu thang 1/2025)
+
++ Truong hop 3
+
+: Neu khong tu lam to khai QTT TNCN truc tiep voi CQT va cung khong lam giay uy quyen cho Co Perform quyet toan thay thi Co chi tra thu nhap (cong ty Ke Toan Thien Ung) chi tinh Cut tru tu thang da Register NPT (thang 6/2025).
+
+Moi nguoi phu thuoc chi duoc tinh Cut tru 
+
+mot lan
+
+ vao 
+
+mot nguoi Submit thue
+
+ trong nam tinh thue.
+
+Truong hop nhieu nguoi Submit thue co chung nguoi phu thuoc phai nuoi duong thi nguoi Submit thue tu thoa thuan de Register Cut tru gia canh vao mot nguoi Submit thue.
+
+Chi tiet
+
+ ve viec Register nguoi phu thuoc qua mang, thay doi nguoi phu thuoc (tang, Cut), Term Submit Dossier Register nguoi phu thuoc, noi Submit Dossier Register ...
+
+Cac ban xem tai day nhe:
+
+ 
+
+Cach Register nguoi phu thuoc
+
+Chu y:
+
+Nguoi phu thuoc gom nhung ai nhu: 
+
+(Con, Vo, Chong, Cha de, me de; cha vo, me vo (hoac cha chong, me chong); cha duong, me ke; cha nuoi, me nuoi, Anh ruot, chi ruot, em ruot, Ong noi, ba noi; ong ngoai, ba ngoai; co ruot, di ruot, cau ruot, chu ruot, bac ruot, Chau ruot...)
+
+ -> Dieu kien de duoc Cut tru gia canh nguoi phu thuoc; Dossier chung minh nguoi phu thuoc ...
+
+Chi tiet cac ban xem tai day nhe
+
+: 
+
+Nguoi phu thuoc gom nhung ai
+
+Ca nhan Register nguoi phu thuoc se Submit Dossier chung minh nguoi phu thuoc tai Co Register nhe (DN co trach nhiem luu giu va xuat trinh khi co quan thue thanh kiem tra)
+
+Term Submit Dossier chung minh nguoi phu thuoc: trong vong ba (03) thang ke tu ngay Submit to khai Register nguoi phu thuoc (bao gom ca truong hop Register thay doi nguoi phu thuoc).
+
+Qua Term Submit Dossier neu tren, neu nguoi Submit thue khong Submit Dossier chung minh nguoi phu thuoc se khong duoc Cut tru cho nguoi phu thuoc va phai dieu chinh lai TaxPayable.
+
+Nguoi Submit thue co thu nhap tu tien luong, tien cong tu 11 trieu dong/thang tro xuong khong can phai Register nguoi phu thuoc 
+
+(Vi Cut tru ban than la 11tr/thang -> Nen chua den muc phai Submit thue TNCN)
+
+Nguoi Submit thue chi phai Register va Submit Dossier chung minh cho moi mot nguoi phu thuoc mot lan trong suot thoi gian duoc tinh Cut tru gia canh.
+
+Truong hop nguoi Submit thue thay doi noi lam viec thi Perform Register va Submit Dossier chung minh nguoi phu thuoc nhu truong hop Register nguoi phu thuoc lan dau.
+
+Ke toan Thien Ung chuc cac ban thanh cong!
+
+Cung chu de:
+
+https://ketoanthienung.net/cac-khoan-giam-tru-gia-canh-moi-nhat.htm
+
+ 
+
+Thue TNCN
+
+https://ketoanthienung.net/thue-tncn.htm
+
+ 
+
+javascript:AddtoSocialMedia('Facebook','http://www.facebook.com/share.php?u=','');
+
+ 
+
+javascript:AddtoSocialMedia('Facebook','http://www.facebook.com/share.php?u=','');
+
+Email
+
+https://ketoanthienung.net/cac-khoan-giam-tru-gia-canh-moi-nhat.htm
+
+ 
+
+https://ketoanthienung.net/lien-he.htm
+
+ 
+
+javascript:ScrollTo()
+
+Binh luan bai viet
+
+Ho va ten *
+
+Noi dung binh luan *
+
+Ma capcha *
+
+ 
+
+ 
+
+javascript:void(0);
+
+Luu y: Nhung o dau (*) la bat buoc !
+
+Gui
+
+javascript:void(0);
+
+ 
+
+javascript:void(0);
+
+ 
+
+javascript:void(0);
+
+Ho va ten *
+
+Noi dung binh luan *
+
+Ma capcha *
+
+ 
+
+ 
+
+javascript:void(0);
+
+Luu y: Nhung o dau (*) la bat buoc !
+
+Gui
+
+javascript:void(0);
+
+Xem them
+
+Bang quy doi thu nhap khong bao gom thue ra thu nhap tinh thue
+
+https://ketoanthienung.net/bang-quy-doi-thu-nhap-khong-bao-gom-thue-ra-thu-nhap-tinh-thue.htm
+
+Bang TaxRate thue TNCN theo bieu luy tien 2026 moi nhat
+
+https://ketoanthienung.net/bang-thue-suat-thue-tncn-theo-bieu-luy-tien-tung-phan.htm
+
+Cach quyet toan PIT 2025 moi nhat
+
+https://ketoanthienung.net/huong-dan-quyet-toan-thue-thu-nhap-ca-nhan.htm
+
+Dieu kien de xac dinh ca nhan la cu tru nam 2026
+
+https://ketoanthienung.net/cach-xac-dinh-ca-nhan-cu-tru-va-khong-cu-tru.htm
+
+Provide ve chung tu khau tru thue TNCN dien tu 2026
+
+https://ketoanthienung.net/chung-tu-khau-tru-thue-thu-nhap-ca-nhan-dien-tu.htm
+
+Cac truong hop duoc uy quyen TaxFinal TNCN 2026
+
+https://ketoanthienung.net/cac-truong-hop-duoc-uy-quyen-quyet-toan-thue-tncn.htm
+
+Hach toan thue TNCN phai Submit, thua thieu sau quyet toan
+
+https://ketoanthienung.net/ha-ch-toa-n-thue-tncn-pha-i-no-p-thu-a-thie-u-sau-quye-t-toa-n.htm
+
+Cach xu ly chung tu khau tru thue TNCN dien tu theo ND 70/2025 bi sai
+
+https://ketoanthienung.net/cach-xu-ly-chung-tu-khau-tru-thue-tncn-dien-tu-bi-sai.htm
+
+Dossier chung minh nguoi phu thuoc Cut tru gia canh 2026
+
+https://ketoanthienung.net/ho-so-chung-minh-nguoi-phu-thuoc-giam-tru-gia-canh.htm
+
+Cac khoan thu nhap chiu thue TNCN nam 2026
+
+https://ketoanthienung.net/cac-khoan-thu-nhap-chiu-thue-thu-nhap-ca-nhan.htm
+
+Cac khoan duoc TaxExempt TNCN (Khong phai chiu thue TNCN)
+
+https://ketoanthienung.net/cac-khoan-thu-nhap-duoc-mien-giam-thue-thu-nhap-ca-nhan.htm
+
+Provide ve Nguoi phu thuoc Cut tru gia canh 2026
+
+https://ketoanthienung.net/nguoi-phu-thuoc-gom-nhung-ai.htm
+
+Muc Cut tru gia canh moi nhat nam 2026
+
+https://ketoanthienung.net/cac-khoan-giam-tru-gia-canh-moi-nhat.htm
+
+Cach hoan PIT online moi nhat 2026
+
+https://ketoanthienung.net/thu-tu-c-hoa-n-thue-thu-nha-p-ca-nhan-theo-thong-tu-156.htm
+
+Cac khoan duoc Cut tru khi tinh thue TNCN 2026 moi nhat
+
+https://ketoanthienung.net/cac-khoan-duoc-giam-tru-khi-tinh-thue-tncn.htm
+
+Tu khoa tim kiem
+
+Tu van lop hoc ke toan
+
+https://ketoanthienung.net/cac-khoan-giam-tru-gia-canh-moi-nhat.htm
+
+0987 026 515
+
+HOTLINE: 
+
+https://www.facebook.com/daotaoketoanthienung
+
+0987.026.515
+
+Tin tuc noi bat
+
+https://ketoanthienung.net/cap-nhat-nhung-luat-chinh-sach-thue-moi-nhat.htm
+
+ 
+
+Bang danh muc he thong tai khoan ke toan theo TT 99/2025/TT-BTC
+
+https://ketoanthienung.net/he-thong-tai-khoan-ke-toan-theo-thong-tu-99-2025-tt-btc.htm
+
+Huong dan ca nhan tu TaxFinal TNCN online nam 2026
+
+https://ketoanthienung.net/huong-dan-ca-nhan-tu-quyet-toan-thue-tncn-online.htm
+
+ 
+
+BHXH wrt Employee lam viec 2 noi hoac nhieu noi nam 2026
+
+https://ketoanthienung.net/bhxh-doi-voi-nguoi-lao-dong-lam-viec-2-noi-hoac-nhieu-noi.htm
+
+ 
+
+Cach ke khai hoa don dieu chinh tang Revenue, tien thue GTGT
+
+https://ketoanthienung.net/cach-ke-khai-hoa-don-dieu-chinh-tang-doanh-thu-thue-gtgt.htm
+
+ 
+
+Cach ke khai hoa don hang ban bi tra lai theo ND 70
+
+https://ketoanthienung.net/cach-ke-khai-thue-hang-ban-tra-lai.htm
+
+ 
+
+Cach ke khai hoa don dieu chinh Cut theo ND 70
+
+https://ketoanthienung.net/cach-ke-khai-hoa-don-gtgt-dieu-chinh-giam-doan-thu-thue.htm
+
+ 
+
+Huong dan ke khai bo sung dieu chinh thue GTGT moi nhat 2026
+
+https://ketoanthienung.net/huong-dan-cach-ke-khai-bo-sung-dieu-chinh-thue-gtgt.htm
+
+ 
+
+Cach ke khai hoa don thay the khac ky, cung ky theo ND 70
+
+https://ketoanthienung.net/cach-ke-khai-hoa-don-thay-the-khac-ky-cung-ky-theo-thong-tu-78.htm
+
+ 
+
+Cach lam bang tinh luong tren Excel hang thang nam 2026
+
+https://ketoanthienung.net/cach-lam-bang-tinh-luong-tren-excel.htm
+
+ 
+
+Chi phi tien luong duoc tru va khong duoc tru khi tinh thue TNDN
+
+https://ketoanthienung.net/chi-phi-tien-luong-hop-ly-thi-phai-gom-nhung-giay-to-gi.htm
+
+ 
+
+Cach lam cam ket thu nhap 08/CK-TNCN khong bi khau tru thue
+
+https://ketoanthienung.net/cach-lam-ket-thu-nhap-08-ck-tncn-khong-bi-khau-tru-thue-tncn.htm
+
+ 
+
+Mau LaborContract 2026 moi nhat
+
+https://ketoanthienung.net/mau-hop-dong-lao-dong-moi-nhat-theo-thong-tu-21.htm
+
+ 
+
+Cach tinh PIT nam 2026 moi nhat
+
+https://ketoanthienung.net/cach-tinh-thue-thu-nhap-ca-nhan-nam-moi-nhat.htm
+
+Tin moi nhat
+
+https://ketoanthienung.net/cac-khoan-giam-tru-gia-canh-moi-nhat.htm
+
+ 
+
+Cac loai thue phai Submit khi ca nhan cho thue nha 2026
+
+https://ketoanthienung.net/cach-tinh-thue-gtgt-tncn-cho-thue-nha-moi-nhat.htm
+
+Huong dan ke khai bo sung dieu chinh thue GTGT moi nhat 2026
+
+https://ketoanthienung.net/huong-dan-cach-ke-khai-bo-sung-dieu-chinh-thue-gtgt.htm
+
+ 
+
+Mau thoa uoc lao dong tap the 2026 moi nhat cua Co
+
+https://ketoanthienung.net/mau-thoa-uoc-lao-dong-tap-the.htm
+
+ 
+
+Muc luong dong SocialIns nam 2026 moi nhat hien nay
+
+https://ketoanthienung.net/ty-le-dong-bao-hiem-xh-bhyt-bh-that-nghiep-moi-nhat.htm
+
+ 
+
+Bang danh muc he thong tai khoan ke toan theo TT 99/2025/TT-BTC
+
+https://ketoanthienung.net/he-thong-tai-khoan-ke-toan-theo-thong-tu-99-2025-tt-btc.htm
+
+Tim chung toi tren facebook 
+
+javascript:NewWindow_('cms/display/Common/DangKyHoc.aspx','ImageList','664','488','yes','yes')
+
+Thong ke truy cap
+
+Dang online
+
+341
+
+Tong so truy cap
+
+278912758
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Gioi thieu
+
+http://ketoanthienung.net/cong-ty-ke-toan-thien-ung.htm
+
+ 
+
+|
+
+https://ketoanthienung.net/cac-khoan-giam-tru-gia-canh-moi-nhat.htm
+
+ 
+
+Lien he
+
+http://ketoanthienung.net/lien-he.htm
+
+KE TOAN THIEN UNG
+
+http://ketoanthienung.net/
+
+Chuyen day thuc hanh lam ke toan tren hoa don va chung tu thuc te
+
+Hotline:
+
+ 
+
+0987. 026. 515
+
+Dia chi hoc: Ban se hoc online tai nha
+
+ (Ke Toan Thien Ung day online toan quoc)
+
+Email: ketoanthienung@gmail.com
+
+Website: ketoanthienung.net
+
+Ban quyen thuoc ve: Ke toan Thien Ung
+
+ke toan Thien Ung
+[NGUỒN 2 - ĐÃ NÉN SIGIL]
+Luat PIT 2025, so 109/2025/QH15
+
+Danh muc
+
+|
+
+Tong dai truc tuyen 
+
+19006192
+
+|
+
+Goi dich vu & Gia
+
+https://luatvietnam.vn/dich-vu.html
+
+Tra cuu van ban
+
+https://luatvietnam.vn/dich-vu.html
+
+Phan tich van ban
+
+https://luatvietnam.vn/dich-vu/phan-tich-van-ban.html
+
+Dich vu dich thuat
+
+https://luatvietnam.vn/dich-vu-dich-thuat.html
+
+Dich vu noi dung
+
+https://luatvietnam.vn/dich-vu-noi-dung.html
+
+Tong dai tu van
+
+https://luatvietnam.vn/dich-vu-tong-dai-tu-van.html
+
+|
+
+English
+
+https://english.luatvietnam.vn/
+
+Register / Dang nhap
+
+Van ban moi
+
+https://luatvietnam.vn/van-ban-moi.html
+
+Tra cuu van ban
+
+https://luatvietnam.vn/van-ban/tim-van-ban.html
+
+Van ban moi
+
+https://luatvietnam.vn/van-ban-moi.html
+
+Van ban luat Viet Nam
+
+https://luatvietnam.vn/van-ban-luat-viet-nam.html
+
+Van ban tieng AnhVan ban tieng Anh
+
+https://english.luatvietnam.vn/
+
+Van ban UBND
+
+https://luatvietnam.vn/van-ban-uy-ban-nhan-dan.html
+
+CV
+
+https://luatvietnam.vn/cong-van.html
+
+Van ban Consolidate
+
+https://luatvietnam.vn/van-ban-hop-nhat.html
+
+Quy chuan Viet Nam
+
+https://luatvietnam.vn/quy-chuan-viet-nam.html
+
+Tieu chuan Viet Nam
+
+https://luatvietnam.vn/tieu-chuan-viet-nam.html
+
+Cong uoc
+
+https://luatvietnam.vn/cong-uoc-t2.html
+
+Hiep dinh
+
+https://luatvietnam.vn/hiep-dinh-t8.html
+
+Hiep uoc
+
+https://luatvietnam.vn/hiep-uoc-t9.html
+
+Du thao
+
+https://luatvietnam.vn/du-thao.html
+
+Tin van ban moi
+
+https://luatvietnam.vn/tin-van-ban-moi-c186-article.html
+
+Tin phap luat
+
+https://luatvietnam.vn/tin-phap-luat.html
+
+Hanh chinh
+
+https://luatvietnam.vn/tin-phap-luat/quy-dinh-moi-nhat-ve-hanh-chinh-c570-article.html
+
+Thue - Phi
+
+https://luatvietnam.vn/tin-phap-luat/thue-phi-le-phi-c565-article.html
+
+Dat dai - Nha o
+
+https://luatvietnam.vn/tin-phap-luat/dat-dai-nha-o-c567-article.html
+
+Bao hiem
+
+https://luatvietnam.vn/tin-phap-luat/quy-dinh-ve-bao-hiem-c563-article.html
+
+Can bo - Cong chuc
+
+https://luatvietnam.vn/tin-phap-luat/quy-dinh-moi-nhat-ve-can-bo-cong-chuc-c566-article.html
+
+Lao dong
+
+https://luatvietnam.vn/tin-phap-luat/lao-dong-tien-luong-c562-article.html
+
+Dan su
+
+https://luatvietnam.vn/tin-phap-luat/quy-dinh-moi-nhat-ve-dan-su-c568-article.html
+
+Giao thong
+
+https://luatvietnam.vn/tin-phap-luat/giao-thong-c863-article.html
+
+Bieu mau
+
+https://luatvietnam.vn/tin-phap-luat/bieu-mau-c571-article.html
+
+Media Luat
+
+https://luatvietnam.vn/tin-phap-luat/media-luat-c627-article.html
+
+Linh vuc khac
+
+https://luatvietnam.vn/tin-phap-luat/linh-vuc-khac-c883-article.html
+
+Ban tin luat
+
+https://luatvietnam.vn/ban-tin-luatvietnam-c531-article.html
+
+Diem tin van ban moi
+
+https://luatvietnam.vn/ban-tin-luatvietnam/diem-tin-van-ban-moi-c220-article.html
+
+Chinh sach moi hang thang
+
+https://luatvietnam.vn/ban-tin-luatvietnam/diem-tin-chinh-sach-moi-c559-article.html
+
+Van ban hang tuan
+
+https://luatvietnam.vn/ban-tin-luatvietnam/van-ban-cap-nhat-hang-tuan-c219-article.html
+
+Ban tin hieu luc
+
+https://luatvietnam.vn/ban-tin-luatvietnam/ban-tin-hieu-luc-c221-article.html
+
+Luat su tu van
+
+https://luatvietnam.vn/luat-su-tu-van.html
+
+AI Luat
+
+https://ailuat.luatvietnam.vn/
+
+Tien ich
+
+https://luatvietnam.vn/dich-vu/tien-ich.html
+
+Tra cuu gia dat
+
+https://luatvietnam.vn/bang-gia-dat.html
+
+Tinh PIT
+
+https://luatvietnam.vn/tinh-thue-thu-nhap-ca-nhan.html
+
+Tinh SocialIns 1 lan
+
+https://luatvietnam.vn/tinh-bao-hiem-xa-hoi-1-lan.html
+
+Tinh luong Gross - Net
+
+https://luatvietnam.vn/tinh-luong-gross-net.html
+
+Tinh bao hiem that nghiep
+
+https://luatvietnam.vn/tinh-muc-huong-bao-hiem-that-nghiep.html
+
+Gia xang hom nay
+
+https://luatvietnam.vn/bang-gia-xang-dau-hom-nay.html
+
+Tat ca chuyen muc Dong
+
+Van ban
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh15-422733-d1.html
+
+Van ban moi
+
+https://luatvietnam.vn/van-ban-moi.html
+
+Van ban luat Viet Nam
+
+https://luatvietnam.vn/van-ban-luat-viet-nam.html
+
+Van ban tieng AnhVan ban tieng Anh
+
+https://english.luatvietnam.vn/
+
+Van ban UBND
+
+https://luatvietnam.vn/van-ban-uy-ban-nhan-dan.html
+
+CV
+
+https://luatvietnam.vn/cong-van.html
+
+Van ban Consolidate
+
+https://luatvietnam.vn/van-ban-hop-nhat.html
+
+Tieu chuan Viet Nam
+
+https://luatvietnam.vn/tieu-chuan-viet-nam.html
+
+Quy chuan Viet Nam
+
+https://luatvietnam.vn/quy-chuan-viet-nam.html
+
+Cong uoc
+
+https://luatvietnam.vn/cong-uoc-t2.html
+
+Hiep dinh
+
+https://luatvietnam.vn/hiep-dinh-t8.html
+
+Hiep uoc
+
+https://luatvietnam.vn/hiep-uoc-t9.html
+
+Du thao
+
+https://luatvietnam.vn/du-thao.html
+
+Linh vuc tra cuu van ban
+
+An ninh quoc gia
+
+https://luatvietnam.vn/an-ninh-quoc-gia-46-f1.html
+
+An ninh trat tu
+
+https://luatvietnam.vn/an-ninh-trat-tu-11-f1.html
+
+Bao chi-Truyen hinh
+
+https://luatvietnam.vn/bao-chi-truyen-hinh-58-f1.html
+
+Bao hiem
+
+https://luatvietnam.vn/bao-hiem-57-f1.html
+
+Can bo-Cong chuc-Vien chuc
+
+https://luatvietnam.vn/can-bo-cong-chuc-vien-chuc-45-f1.html
+
+Chinh sach
+
+https://luatvietnam.vn/chinh-sach-25-f1.html
+
+Chung khoan
+
+https://luatvietnam.vn/chung-khoan-35-f1.html
+
+Co cau to chuc
+
+https://luatvietnam.vn/co-cau-to-chuc-23-f1.html
+
+Shares-Shares hoa
+
+https://luatvietnam.vn/co-phan-co-phan-hoa-52-f1.html
+
+Cong nghiep
+
+https://luatvietnam.vn/cong-nghiep-15-f1.html
+
+COVID-19
+
+https://luatvietnam.vn/covid-19-194-f1.html
+
+Cu tru-Ho khau
+
+https://luatvietnam.vn/cu-tru-ho-khau-43-f1.html
+
+Dan su
+
+https://luatvietnam.vn/dan-su-65-f1.html
+
+Dat dai-Nha o
+
+https://luatvietnam.vn/dat-dai-nha-o-3-f1.html
+
+Dau thau-Canh tranh
+
+https://luatvietnam.vn/dau-thau-canh-tranh-61-f1.html
+
+Dau tu
+
+https://luatvietnam.vn/dau-tu-1-f1.html
+
+Dia gioi hanh chinh
+
+https://luatvietnam.vn/dia-gioi-hanh-chinh-54-f1.html
+
+Dien luc
+
+https://luatvietnam.vn/dien-luc-62-f1.html
+
+Co
+
+https://luatvietnam.vn/doanh-nghiep-24-f1.html
+
+Giao duc-Dao tao-Day nghe
+
+https://luatvietnam.vn/giao-duc-dao-tao-day-nghe-5-f1.html
+
+Giao thong
+
+https://luatvietnam.vn/giao-thong-28-f1.html
+
+Hai quan
+
+https://luatvietnam.vn/hai-quan-21-f1.html
+
+Hang hai
+
+https://luatvietnam.vn/hang-hai-34-f1.html
+
+Hang khong
+
+https://luatvietnam.vn/hang-khong-193-f1.html
+
+Hanh chinh
+
+https://luatvietnam.vn/hanh-chinh-27-f1.html
+
+Hinh su
+
+https://luatvietnam.vn/hinh-su-66-f1.html
+
+Hoa chat
+
+https://luatvietnam.vn/hoa-chat-189-f1.html
+
+Hon nhan gia dinh
+
+https://luatvietnam.vn/hon-nhan-gia-dinh-64-f1.html
+
+Ke toan-Kiem toan
+
+https://luatvietnam.vn/ke-toan-kiem-toan-40-f1.html
+
+Khieu nai-To cao
+
+https://luatvietnam.vn/khieu-nai-to-cao-59-f1.html
+
+Khoa hoc-Cong nghe
+
+https://luatvietnam.vn/khoa-hoc-cong-nghe-18-f1.html
+
+Lao dong-Tien luong
+
+https://luatvietnam.vn/lao-dong-tien-luong-7-f1.html
+
+Linh vuc khac
+
+https://luatvietnam.vn/linh-vuc-khac-22-f1.html
+
+Ngoai giao
+
+https://luatvietnam.vn/ngoai-giao-13-f1.html
+
+Nong nghiep-Lam nghiep
+
+https://luatvietnam.vn/nong-nghiep-lam-nghiep-87-f1.html
+
+Quoc phong
+
+https://luatvietnam.vn/quoc-phong-31-f1.html
+
+Own tri tue
+
+https://luatvietnam.vn/so-huu-tri-tue-29-f1.html
+
+Tai chinh-Ngan hang
+
+https://luatvietnam.vn/tai-chinh-ngan-hang-2-f1.html
+
+Tai nguyen-Moi truong
+
+https://luatvietnam.vn/tai-nguyen-moi-truong-86-f1.html
+
+Thi dua-Khen thuong-Ky luat
+
+https://luatvietnam.vn/thi-dua-khen-thuong-ky-luat-55-f1.html
+
+Thong tin-Truyen thong
+
+https://luatvietnam.vn/thong-tin-truyen-thong-88-f1.html
+
+Thuc pham-Duoc pham
+
+https://luatvietnam.vn/thuc-pham-duoc-pham-49-f1.html
+
+Thue-Phi-Le phi
+
+https://luatvietnam.vn/thue-phi-le-phi-4-f1.html
+
+Thuong mai-Quang cao
+
+https://luatvietnam.vn/thuong-mai-quang-cao-51-f1.html
+
+Thuy hai san
+
+https://luatvietnam.vn/thuy-hai-san-32-f1.html
+
+Tiet kiem-Phong, chong tham nhung, lang phi
+
+https://luatvietnam.vn/tiet-kiem-phong-chong-tham-nhung-lang-phi-48-f1.html
+
+Toa an
+
+https://luatvietnam.vn/toa-an-10-f1.html
+
+Tu phap-Ho tich
+
+https://luatvietnam.vn/tu-phap-ho-tich-85-f1.html
+
+Van hoa-The thao-Du lich
+
+https://luatvietnam.vn/van-hoa-the-thao-du-lich-89-f1.html
+
+Vi pham hanh chinh
+
+https://luatvietnam.vn/vi-pham-hanh-chinh-26-f1.html
+
+Xay dung
+
+https://luatvietnam.vn/xay-dung-19-f1.html
+
+Xuat nhap canh
+
+https://luatvietnam.vn/xuat-nhap-canh-42-f1.html
+
+Xuat nhap khau
+
+https://luatvietnam.vn/xuat-nhap-khau-6-f1.html
+
+Y te-Suc khoe
+
+https://luatvietnam.vn/y-te-suc-khoe-12-f1.html
+
+Xem them
+
+Tin tuc phap luat
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh15-422733-d1.html
+
+Tin van ban moi
+
+https://luatvietnam.vn/tin-van-ban-moi-c186-article.html
+
+Tin phap luat
+
+https://luatvietnam.vn/tin-phap-luat.html
+
+Hanh chinh
+
+https://luatvietnam.vn/tin-phap-luat/quy-dinh-moi-nhat-ve-hanh-chinh-c570-article.html
+
+Thue - Phi
+
+https://luatvietnam.vn/tin-phap-luat/thue-phi-le-phi-c565-article.html
+
+Dat dai - Nha o
+
+https://luatvietnam.vn/tin-phap-luat/dat-dai-nha-o-c567-article.html
+
+Bao hiem
+
+https://luatvietnam.vn/tin-phap-luat/quy-dinh-ve-bao-hiem-c563-article.html
+
+Can bo - cong chuc
+
+https://luatvietnam.vn/tin-phap-luat/quy-dinh-moi-nhat-ve-can-bo-cong-chuc-c566-article.html
+
+Lao dong
+
+https://luatvietnam.vn/tin-phap-luat/lao-dong-tien-luong-c562-article.html
+
+Dan su
+
+https://luatvietnam.vn/tin-phap-luat/quy-dinh-moi-nhat-ve-dan-su-c568-article.html
+
+Giao thong
+
+https://luatvietnam.vn/tin-phap-luat/giao-thong-c863-article.html
+
+Bieu mau
+
+https://luatvietnam.vn/tin-phap-luat/bieu-mau-c571-article.html
+
+Media Luat
+
+https://luatvietnam.vn/tin-phap-luat/media-luat-c627-article.html
+
+Linh vuc khac
+
+https://luatvietnam.vn/tin-phap-luat/linh-vuc-khac-c883-article.html
+
+Xem them
+
+Tien ich
+
+https://luatvietnam.vn/dich-vu/tien-ich.html
+
+Thuat ngu phap ly
+
+https://luatvietnam.vn/thuat-ngu-phap-ly.html
+
+Tra cuu gia dat
+
+https://luatvietnam.vn/bang-gia-dat.html
+
+Tra cuu dien tich tach thua
+
+https://luatvietnam.vn/tra-cuu-dien-tich-tach-thua.html
+
+Tinh PIT
+
+https://luatvietnam.vn/tinh-thue-thu-nhap-ca-nhan.html
+
+Tinh bao hiem that nghiep
+
+https://luatvietnam.vn/tinh-muc-huong-bao-hiem-that-nghiep.html
+
+Tinh SocialIns 1 lan
+
+https://luatvietnam.vn/tinh-bao-hiem-xa-hoi-1-lan.html
+
+Tinh luong Gross - Net
+
+https://luatvietnam.vn/tinh-luong-gross-net.html
+
+Tra cuu muc luong toi thieu
+
+https://luatvietnam.vn/muc-luong-toi-thieu-vung.html
+
+Tinh lai suat vay ngan hang
+
+https://luatvietnam.vn/cong-cu-tinh-lai-suat-vay-ngan-hang.html
+
+Tinh lai suat tiet kiem ngan hang
+
+https://luatvietnam.vn/cong-cu-tinh-lai-suat-tiet-kiem-ngan-hang.html
+
+Tinh VAT online
+
+https://luatvietnam.vn/tinh-thue-gtgt-online.html
+
+Gia xang hom nay
+
+https://luatvietnam.vn/bang-gia-xang-dau-hom-nay.html
+
+Tinh tien che do thai san
+
+https://luatvietnam.vn/tinh-tien-che-do-thai-san.html
+
+Tra cuu mat hang khong TaxRed
+
+https://luatvietnam.vn/tra-cuu-mat-hang-khong-duoc-giam-thue.html
+
+Bieu thue nhap khau WTO
+
+https://luatvietnam.vn/tra-cuu-bieu-thue-wto.html
+
+Bieu thue ASEAN
+
+https://luatvietnam.vn/tra-cuu-bieu-thue-asean.html
+
+Tra cuu ma BizLine
+
+https://luatvietnam.vn/tra-cuu-ma-nganh-nghe-kinh-doanh.html
+
+Thong tin ve dich Covid-19
+
+https://luatvietnam.vn/covid-19.html
+
+Xem them
+
+Ban tin luat
+
+https://luatvietnam.vn/ban-tin-luatvietnam-c531-article.html
+
+Diem tin van ban moi
+
+https://luatvietnam.vn/ban-tin-luatvietnam/diem-tin-van-ban-moi-c220-article.html
+
+Van ban hang tuan
+
+https://luatvietnam.vn/ban-tin-luatvietnam/van-ban-cap-nhat-hang-tuan-c219-article.html
+
+Ban tin hieu luc
+
+https://luatvietnam.vn/ban-tin-luatvietnam/ban-tin-hieu-luc-c221-article.html
+
+Chinh sach moi hang thang
+
+https://luatvietnam.vn/ban-tin-luatvietnam/diem-tin-chinh-sach-moi-c559-article.html
+
+Luat su tu van
+
+https://luatvietnam.vn/luat-su-tu-van.html
+
+Hoi dap cung chuyen gia
+
+https://luatvietnam.vn/dat-cau-hoi-tu-van.html
+
+Danh sach Luat su/ VP Luat
+
+https://luatvietnam.vn/danh-ba-luat-su.html
+
+Phap ly Co
+
+https://luatvietnam.vn/phap-ly-doanh-nghiep.html
+
+Procedure Co
+
+https://luatvietnam.vn/pldn/thu-tuc-phap-ly-doanh-nghiep.html
+
+Bieu mau
+
+https://luatvietnam.vn/pldn/bieu-mau.html
+
+Lich phap ly
+
+https://luatvietnam.vn/pldn/lich-phap-ly.html
+
+Phien ban tieng AnhPhien ban tieng Anh
+
+https://english.luatvietnam.vn/
+
+He thong Ban an - An leHe thong Ban an - An le
+
+https://luatvietnam.vn/ban-an/
+
+AI Luat - Tro ly phap ly thong minhAI Luat - Tro ly phap ly thong minh
+
+https://ailuat.luatvietnam.vn/
+
+Phap ly Co
+
+https://luatvietnam.vn/dich-vu-phap-ly-doanh-nghiep.html
+
+Dich vu
+
+https://luatvietnam.vn/dich-vu.html
+
+Tra cuu van ban
+
+https://luatvietnam.vn/dich-vu.html
+
+Phan tich van ban
+
+https://luatvietnam.vn/dich-vu/phan-tich-van-ban.html
+
+Dich vu dich thuat
+
+https://luatvietnam.vn/dich-vu-dich-thuat.html
+
+Dich vu noi dung
+
+https://luatvietnam.vn/dich-vu-noi-dung.html
+
+Tong dai tu van
+
+https://luatvietnam.vn/dich-vu-tong-dai-tu-van.html
+
+Gioi thieu
+
+https://luatvietnam.vn/gioi-thieu.html
+
+Huong dan su dung
+
+https://luatvietnam.vn/huong-dan.html
+
+Lien he
+
+Ho tro: 
+
+0938 36 1919
+
+Giai dap PL: 
+
+1900 6192
+
+LH quang cao: 
+
+thuybt@incom.vn
+
+mailto:thuybt@incom.vn
+
+Tai ung dung
+
+Android: 
+
+IOS: 
+
+Theo doi chung toi tren:
+
+https://www.facebook.com/Luatvietnam.vn
+
+ 
+
+https://twitter.com/LuatVietNam_VN
+
+ 
+
+https://www.youtube.com/channel/UCJS4-HA9bdP8ZJ9o_mFRIFA/videos
+
+ 
+
+https://www.tiktok.com/@luatvietnam
+
+ 
+
+javascript:void(0)
+
+ 
+
+https://luatvietnam.vn/
+
+Van ban phap luat
+
+https://luatvietnam.vn/van-ban-moi.html
+
+ 
+
+Thue-Phi-Le phi
+
+https://luatvietnam.vn/thue-phi-le-phi-4-f1.html
+
+Tim kiem
+
+Tim nang cao
+
+https://luatvietnam.vn/van-ban/tim-van-ban.html?AdvancedSearch=1
+
+Van ban
+
+javascript:void(0)
+
+ 
+
+Tin tuc
+
+javascript:void(0)
+
+ 
+
+Hoi dap
+
+javascript:void(0)
+
+ 
+
+Ban an
+
+javascript:void(0)
+
+👉 Trai nghiem: Tim kiem van ban thong minh (Beta) NEW
+
+https://luatvietnam.vn/van-ban/tim-kiem.html
+
+ 
+
+Xem huong dan
+
+https://luatvietnam.vn/tin-phap-luat/luatvietnam-ra-mat-tinh-nang-tim-kiem-van-ban-thong-minh-230-108786-article.html?gidzl=lI8BCIIV43EzD0ip9OOOCRir0p4wY1qsepaFDsgEGpdmRbjgPzf6F_jhNZrXtqHkhJbURZUlXIet89SHDW
+
+Muc luc
+
+Tong quan
+
+Noi dung
+
+VB goc
+
+Tieng Anh
+
+Hieu luc
+
+VB lien quan
+
+Luoc do
+
+Noi dung Consolidate Tinh nang nay chi co tai LuatVietnam.vn. Noi dung Consolidate tong hop lai tat ca cac Provide con hieu luc cua van ban goc va cac van ban Amend, dinh chinh... tren mot trang. Viec Consolidate van ban goc va nhung van ban, TT, ND huong dan khac khong lam thay doi thu tu dieu khoan, noi dung. Khach hang chi can xem Noi dung Consolidate la co the nam bat toan bo Provide hien hanh dang Apply, cho du van ban goc da qua nhieu lan chinh sua, bo sung. 
+
+=>> Xem huong dan chi tiet cach su dung Noi dung Consolidate
+
+https://www.youtube.com/watch?v=xQfPxq-Fkms
+
+Tai ve
+
+Muc luc
+
+So sanh VB
+
+Day la tien ich danh cho tai khoan 
+
+Tieu chuan
+
+https://luatvietnam.vn/dich-vu.html
+
+ hoac 
+
+Nang cao
+
+https://luatvietnam.vn/dich-vu.html
+
+ . Vui long 
+
+Dang nhap
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh15-422733-d1.html
+
+ tai khoan de xem chi tiet.
+
+VB song ngu
+
+Day la tien ich danh cho tai khoan 
+
+Tieng Anh
+
+https://luatvietnam.vn/dich-vu.html
+
+ hoac 
+
+Nang cao
+
+https://luatvietnam.vn/dich-vu.html
+
+ . Vui long 
+
+Dang nhap
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh15-422733-d1.html
+
+ tai khoan de xem chi tiet.
+
+Luu
+
+Day la tien ich danh cho tai khoan 
+
+Tieu chuan
+
+https://luatvietnam.vn/dich-vu.html
+
+ hoac 
+
+Nang cao
+
+https://luatvietnam.vn/dich-vu.html
+
+ . Vui long 
+
+Dang nhap
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh15-422733-d1.html
+
+ tai khoan de xem chi tiet.
+
+Theo doi VB
+
+Day la tien ich danh cho tai khoan 
+
+Tieu chuan
+
+https://luatvietnam.vn/dich-vu.html
+
+ hoac 
+
+Nang cao
+
+https://luatvietnam.vn/dich-vu.html
+
+ . Vui long 
+
+Dang nhap
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh15-422733-d1.html
+
+ tai khoan de xem chi tiet.
+
+Ghi chu
+
+Bao loi
+
+In
+
+Noi dung Consolidate
+
+So sanh VB
+
+VB song ngu
+
+Bao loi
+
+Gui lien ket toi Email
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh15-422733-d1.html
+
+Chia se:
+
+Luat PIT 2025, so 109/2025/QH15
+
+Ngay cap nhat: Thu Ba, 30/12/2025 13:51 (GMT+7)
+
+Co quan ban hanh:
+
+NA
+
+So cong bao:
+
+ So cong bao la ma so an pham duoc dang chinh thuc tren an pham thong tin cua State. Ma so nay do Gov thong nhat quan ly.
+
+Da biet Tien ich danh cho tai khoan 
+
+Tieu chuan
+
+https://luatvietnam.vn/dich-vu.html
+
+ hoac 
+
+Nang cao
+
+https://luatvietnam.vn/dich-vu.html
+
+. Vui long 
+
+Dang nhap
+
+javascript:void(0)
+
+ tai khoan de xem chi tiet.
+
+So hieu:
+
+109/2025/QH15
+
+Ngay dang cong bao:
+
+Da biet Tien ich danh cho tai khoan 
+
+Tieu chuan
+
+https://luatvietnam.vn/dich-vu.html
+
+ hoac 
+
+Nang cao
+
+https://luatvietnam.vn/dich-vu.html
+
+. Vui long 
+
+Dang nhap
+
+javascript:void(0)
+
+ tai khoan de xem chi tiet.
+
+Loai van ban:
+
+Luat
+
+Nguoi ky:
+
+Tran Thanh Man
+
+Trich yeu:
+
+PIT
+
+Ngay ban hanh:
+
+ Ngay ban hanh la ngay, thang, nam van ban duoc Adopt hoac ky ban hanh.
+
+10/12/2025
+
+Ngay Expire:
+
+ Ngay Expire la ngay, thang, nam van ban chinh thuc khong con hieu luc (Apply).
+
+Dang cap nhat
+
+Apply:
+
+ Ngay Apply la ngay, thang, nam van ban chinh thuc Effective (Apply).
+
+Da biet Tien ich danh cho tai khoan 
+
+Tieu chuan
+
+https://luatvietnam.vn/dich-vu.html
+
+ hoac 
+
+Nang cao
+
+https://luatvietnam.vn/dich-vu.html
+
+. Vui long 
+
+Dang nhap
+
+javascript:void(0)
+
+ tai khoan de xem chi tiet.
+
+Tinh trang hieu luc:
+
+ Cho biet trang thai hieu luc cua van ban dang tra cuu: Chua Apply, Con hieu luc, Expire, Expire 1 phan; Da sua doi, Dinh chinh hay Khong con phu hop,...
+
+Da biet Tien ich danh cho tai khoan 
+
+Tieu chuan
+
+https://luatvietnam.vn/dich-vu.html
+
+ hoac 
+
+Nang cao
+
+https://luatvietnam.vn/dich-vu.html
+
+. Vui long 
+
+Dang nhap
+
+javascript:void(0)
+
+ tai khoan de xem chi tiet.
+
+Linh vuc:
+
+Thue-Phi-Le phi
+
+https://luatvietnam.vn/thue-phi-le-phi-4-f1.html
+
+TOM TAT LUAT PIT 2025
+
+CAN CU BAN HANH LUAT PIT 2025
+
+Viec ban hanh Luat PIT huong toi muc tieu cong bang, minh bach va phu hop voi boi canh kinh te - xa hoi moi:
+
+Mo rong co so thue va dieu chinh TaxRate
+
+Perform mo rong co so thue; ra soat Amend cac Provide ve nguoi Submit thue va thu nhap chiu thue.
+
+Nghien cuu dieu chinh nguong cung nhu muc TaxRate thue TNCN wrt mot so loai thu nhap de dam bao phu hop voi ban chat cua tung loai thu nhap va muc tieu dieu tiet.
+
+Cai cach muc Cut tru va bieu thue luy tien
+
+Cut tru gia canh: Nghien cuu dieu chinh muc Cut tru wrt nguoi Submit thue va nguoi phu thuoc; bo sung cac khoan Cut tru dac thu cho phu hop voi boi canh moi.
+
+Don gian hoa bieu thue: Cut so bac thue cua Bieu TaxRate luy tien tung phan Apply cho thu nhap tu tien luong, tien cong.
+
+Chinh sach mien, TaxRed muc tieu
+
+Dieu chinh Provide mien, TaxRed de thu hut nhan luc cong nghe cao.
+
+Perform cac muc tieu ve tang truong xanh va phat trien ben vung theo chu truong cua Dang va State, phu hop voi thong le quoc te.
+
+Nang cao hieu qua quan ly va tinh minh bach
+
+Don gian hoa cac Procedure Perform chinh sach thue cho ca nguoi Submit thue va co quan quan ly.
+
+Ngan chan hieu qua cac hanh vi tron, tranh thue.
+
+Khac phuc triet de cac bat cap, vuong mac tu Luat hien hanh, dam bao tinh minh bach, de hieu va de Perform.
+
+BO CUC CUA LUAT PIT 2025
+
+Chuong I. Nhung Provide chung
+
+(Tu Dieu 1 den Dieu 6)
+
+Chuong II. Can cu tinh thue wrt ca nhan cu tru
+
+(Tu Dieu 7 den Dieu 19)
+
+Chuong III. Can cu tinh thue wrt ca nhan khong cu tru
+
+(Tu Dieu 20 den Dieu 28)
+
+Chuong IV. Dieu khoan thi hanh
+
+(Tu Dieu 29 den Dieu 30)
+
+MOT SO NOI DUNG QUAN TRONG, DANG CHU Y CUA LUAT PIT 2025
+
+1. Bo sung thu nhap chiu thue tu chuyen nhuong vang mieng, tai san so
+
+So voi Provide tai 
+
+Luat PIT 2007
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2007-so-04-2007-qh12-33914-d1.html
+
+, Dieu 3 Luat PIT 2025 da bo sung quy cac loai thu nhap chiu PIT bao gom:
+
+Thu nhap tu hoat dong dai ly, moi gioi, hop tac kinh doanh voi to chuc;
+
+Thu nhap tu hoat dong kinh doanh thuong mai dien tu, kinh doanh dua tren nen tang so.
+
+Tien thu lao, cac khoan loi ich bang tien hoac khong bang tien duoi moi hinh thuc;
+
+Thu nhap khac, bao gom:
+
+Thu nhap tu chuyen nhuong ten mien internet quoc gia Viet Nam “.vn”;
+
+Thu nhap tu chuyen nhuong ket qua Cut phat thai khi nha kinh, tin chi cac bon;
+
+Thu nhap tu chuyen nhuong bien so xe trung dau gia theo Provide cua phap luat;
+
+Thu nhap tu chuyen nhuong tai san so;
+
+Thu nhap tu chuyen nhuong vang mieng.
+
+Gov Provide nguong gia tri vang mieng chiu thue, thoi diem Apply thu va dieu chinh TaxRate PIT wrt chuyen nhuong vang mieng phu hop voi lo trinh quan ly thi truong vang.
+
+2. Bo sung thu nhap duoc mien, TaxRed
+
+Dieu 4 Luat PIT 2025 bo sung cac khoan thu nhap duoc TaxExempt bao gom:
+
+Thu nhap tu loi tuc Shares cua Member hop tac xa, lien hiep hop tac xa nong nghiep, ca nhan la nong dan ky ket Contract voi Co tham gia “Canh dong lon”, trong rung san xuat, nuoi trong thuy san.
+
+Thu nhap tu tien luong, tien cong cua chuyen gia nuoc ngoai lam viec tai chuong trinh, du an tai tro bang nguon von ODA khong hoan lai, chuong trinh, du an phi Gov nuoc ngoai tai Viet Nam…
+
+Ngoai ra, Dieu 5 Luat PIT cung bo sung nhieu truong hop TaxExempt, TaxRed khac nhu:
+
+Mien PIT trong Term 05 nam wrt thu nhap tu tien luong, tien cong cua ca nhan la nhan luc cong nghiep cong nghe so chat luong cao.
+
+Mien PIT wrt chuyen nhuong chung chi quy mo Establish theo Provide cua SecLaw duoc nam giu tu 02 nam tro len ke tu ngay mua.
+
+Cut 50% PIT wrt loi tuc cua Inv ca nhan duoc chia tu quy dau tu chung khoan, quy dau tu bat dong san Establish theo Provide cua LCK trong Term do Gov Provide…
+
+3. Thay doi ve PIT wrt thu nhap tu kinh doanh
+
+Dieu 7 Luat PIT sua doi nhieu Provide dang chu y ve PIT wrt thu nhap tu kinh doanh, Apply tu ky tinh thue 2026 nhu sau:
+
+Nang nguong Revenue khong chiu PIT len 500 trieu dong/nam.
+
+Ho, ca nhan kinh doanh duoc tru di chi phi de tinh thue nhu Co.
+
+Ap thue 5% wrt ca nhan cho thue bat dong san.
+
+4. Thay doi Bieu thue luy tien tung phan wrt thu nhap tu tien cong, tien luong
+
+So voi Provide hien hanh, Provide da Cut tu 7 bac thue xuong con 5 bac, TaxRate 15% o bac 2 duoc Cut xuong 10%, TaxRate 25% o bac 3 duoc Cut xuong con 20%.
+
+Xem chi tiet: Diem moi cua Luat PIT 2025
+
+CAC VAN BAN LIEN QUAN DEN LUAT PIT 2025
+
+Luat PIT 2007
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2007-so-04-2007-qh12-33914-d1.html
+
+ da duoc Amend mot so dieu theo 
+
+Luat so 26/2012/QH13
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-sua-doi-2012-so-26-2012-qh13-75403-d1.html
+
+, 
+
+Luat so 71/2014/QH13
+
+https://luatvietnam.vn/thue/luat-sua-doi-ve-thue-2014-91242-d1.html
+
+, 
+
+Luat so 31/2024/QH15
+
+https://luatvietnam.vn/dat-dai/luat-dat-dai-2024-so-31-2024-qh15-296638-d1.html
+
+, 
+
+Luat so 48/2024/QH15
+
+https://luatvietnam.vn/thue/luat-thue-gia-tri-gia-tang-2024-so-48-2024-qh15-379409-d1.html
+
+, 
+
+Luat so 56/2025/QH15
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-cua-quoc-hoi-2025-so-109-2025-qh15-422733-d1.html
+
+, 
+
+Luat so 71/2025/QH15
+
+https://luatvietnam.vn/cong-nghiep/luat-cong-nghiep-cong-nghe-so-2025-so-71-2025-qh15-405695-d1.html
+
+, 
+
+Luat so 93/2025/QH15
+
+https://luatvietnam.vn/khoa-hoc/luat-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-2025-so-93-2025-qh15-405696-d1.html
+
+ Expire ke tu ngay 01/7/2026.
+
+Van ban nay duoc Amend boi 
+
+09/2026/QH16
+
+https://luatvietnam.vn/thue/luat-thue-sua-doi-2026-so-09-2026-qh16-434729-d1.html
+
+Xem chi tiet 
+
+Luat PIT 2025
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh15-422733-d1.html
+
+ Effective ke tu ngay 01/07/2026
+
+Tai Luat PIT 2025
+
+Luat 109/2025/QH15 PDF (Ban co dau do)
+
+Day la tien ich danh cho tai khoan Member. Vui long 
+
+Dang nhap
+
+javascript:void(0)
+
+ de xem chi tiet. Neu chua co tai khoan, 
+
+Register
+
+javascript:void(0)
+
+ tai day!
+
+ 
+
+Luat 109/2025/QH15 DOC (Ban Word)
+
+Day la tien ich danh cho tai khoan Member. Vui long 
+
+Dang nhap
+
+javascript:void(0)
+
+ de xem chi tiet. Neu chua co tai khoan, 
+
+Register
+
+javascript:void(0)
+
+ tai day!
+
+Tinh trang hieu luc: 
+
+Da biet
+
+Hieu luc: Da biet
+
+Tinh trang hieu luc: Da biet
+
+NA
+
+ 
+
+_______
+
+Luat so: 109/2025/QH15
+
+CONG HOA XA HOI CHU NGHIA VIET NAM
+
+Doc lap - Tu do - Hanh phuc
+
+ 
+
+_______________________
+
+LUAT
+
+PIT
+
+Can cu Hien phap nuoc Cong hoa xa hoi chu nghia Viet Nam da duoc Amend mot so dieu theo Resolution so 203/2025/QH15;
+
+NA ban hanh Luat PIT.
+
+Chuong I
+
+NHUNG Provide CHUNG
+
+Dang theo doi
+
+Dieu 1. Pham vi dieu chinh
+
+Luat nay Provide ve nguoi Submit thue, thu nhap chiu thue, thu nhap duoc TaxExempt, TaxRed va can cu tinh PIT.
+
+Dang theo doi
+
+Dieu 2. Nguoi Submit thue
+
+Dang theo doi
+
+Nguoi Submit PIT la ca nhan cu tru co thu nhap chiu thue Provide tai Dieu 3 cua Luat nay phat sinh trong va ngoai lanh tho Viet Nam va ca nhan khong cu tru co thu nhap chiu thue Provide tai Dieu 3 cua Luat nay phat sinh trong lanh tho Viet Nam.
+
+Dang theo doi
+
+Ca nhan cu tru la nguoi Meet mot trong cac dieu kien sau day:
+
+Dang theo doi
+
+a) Co mat tai Viet Nam tu 183 ngay tro len tinh trong 01 nam duong lich hoac tinh theo 12 thang lien tuc ke tu ngay dau tien co mat tai Viet Nam;
+
+Dang theo doi
+
+b) Co noi o thuong xuyen tai Viet Nam, bao gom co noi o Register thuong tru hoac co nha thue de o tai Viet Nam theo Contract thue co Term.
+
+Dang theo doi
+
+Ca nhan khong cu tru la nguoi khong Meet dieu kien Provide tai khoan 2 Dieu nay.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 3. Thu nhap chiu thue
+
+Thu nhap chiu PIT gom cac loai thu nhap sau day, tru thu nhap duoc TaxExempt Provide tai Dieu 4 cua Luat nay:
+
+Dang theo doi
+
+Thu nhap tu kinh doanh, bao gom:
+
+Dang theo doi
+
+a) Thu nhap tu hoat dong san xuat, kinh doanh hang hoa, dich vu;
+
+Dang theo doi
+
+b) Thu nhap tu hoat dong hanh nghe doc lap cua ca nhan co License hoac chung chi hanh nghe theo Provide cua phap luat;
+
+Dang theo doi
+
+c) Thu nhap tu hoat dong dai ly, moi gioi, hop tac kinh doanh voi to chuc;
+
+Dang theo doi
+
+d) Thu nhap tu hoat dong kinh doanh thuong mai dien tu, kinh doanh dua tren nen tang so.
+
+Dang theo doi
+
+Thu nhap tu tien luong, tien cong, bao gom:
+
+Dang theo doi
+
+a) Tien luong, tien cong va cac khoan co tinh chat tien luong, tien cong;
+
+Dang theo doi
+
+b) Tien thu lao, cac khoan loi ich bang tien hoac khong bang tien duoi moi hinh thuc;
+
+Dang theo doi
+
+c) Cac khoan phu Issue, tro Issue, thu nhap khac tru cac khoan: phu Issue, tro Issue theo Provide cua phap luat ve uu dai nguoi co cong; phu Issue quoc phong, an ninh; phu Issue doc hai, nguy hiem wrt nganh, nghe hoac cong viec o noi lam viec co yeu to doc hai, nguy hiem; phu Issue thu hut, phu Issue khu vuc theo Provide cua phap luat; phu Issue, tro Issue, sinh hoat phi do co quan Viet Nam o nuoc ngoai chi tra; tro Issue kho khan dot xuat, tro Issue tai nan lao dong, benh nghe nghiep, tro Issue mot lan khi sinh con hoac nhan nuoi con nuoi, tro Issue do suy Cut kha nang lao dong, tro Issue huu tri mot lan, tro Issue tuat hang thang va cac khoan tro Issue khac theo Provide cua phap luat ve SocialIns; tro Issue thoi viec, tro Issue mat viec lam; tro Issue mang tinh chat bao tro xa hoi va cac khoan phu Issue, tro Issue, thu nhap khac khong mang tinh chat tien luong, tien cong do Gov Provide.
+
+Dang theo doi
+
+Thu nhap tu dau tu von, bao gom:
+
+Dang theo doi
+
+a) Tien lai cho vay;
+
+Dang theo doi
+
+b) Loi tuc Shares;
+
+Dang theo doi
+
+c) Thu nhap tu dau tu von duoi cac hinh thuc khac.
+
+Dang theo doi
+
+Thu nhap tu chuyen nhuong von, bao gom:
+
+Dang theo doi
+
+a) Thu nhap tu chuyen nhuong phan von trong cac to chuc kinh te;
+
+Dang theo doi
+
+b) Thu nhap tu chuyen nhuong chung khoan;
+
+Dang theo doi
+
+c) Thu nhap tu chuyen nhuong von duoi cac hinh thuc khac.
+
+Dang theo doi
+
+Thu nhap tu chuyen nhuong bat dong san, bao gom:
+
+Dang theo doi
+
+a) Thu nhap tu chuyen nhuong quyen su dung dat va tai san gan lien voi dat;
+
+Dang theo doi
+
+b) Thu nhap tu chuyen nhuong quyen Own hoac su dung nha o;
+
+Dang theo doi
+
+c) Thu nhap tu chuyen nhuong quyen thue dat, quyen thue mat nuoc;
+
+Dang theo doi
+
+d) Cac khoan thu nhap khac nhan duoc tu chuyen nhuong bat dong san duoi moi hinh thuc.
+
+Dang theo doi
+
+Thu nhap tu trung thuong, bao gom:
+
+Dang theo doi
+
+a) Trung thuong xo so;
+
+Dang theo doi
+
+b) Trung thuong trong cac hinh thuc khuyen mai;
+
+Dang theo doi
+
+c) Trung thuong trong cac hinh thuc dat cuoc;
+
+Dang theo doi
+
+d) Trung thuong trong cac tro choi, cuoc thi co thuong va cac hinh thuc trung thuong khac, tru trung thuong trong ca-si-no.
+
+Dang theo doi
+
+Thu nhap tu tien ban quyen, bao gom:
+
+Dang theo doi
+
+a) Thu nhap tu chuyen giao, chuyen quyen su dung cac doi tuong cua quyen Own tri tue;
+
+Dang theo doi
+
+b) Thu nhap tu chuyen giao cong nghe.
+
+Dang theo doi
+
+Thu nhap tu nhuong quyen thuong mai.
+
+Dang theo doi
+
+Thu nhap tu nhan thua ke, qua tang la chung khoan, phan von trong cac to chuc kinh te, co so kinh doanh, bat dong san va cac tai san phai Register Own hoac Register su dung.
+
+Dang theo doi
+
+Thu nhap khac, bao gom:
+
+Dang theo doi
+
+a) Thu nhap tu chuyen nhuong ten mien quoc gia Viet Nam “.vn”;
+
+Dang theo doi
+
+b) Thu nhap tu chuyen nhuong ket qua Cut phat thai khi nha kinh, tin chi cac-bon;
+
+Dang theo doi
+
+c) Thu nhap tu chuyen nhuong bien so xe trung dau gia theo Provide cua phap luat;
+
+Dang theo doi
+
+d) Thu nhap tu chuyen nhuong tai san so;
+
+Dang theo doi
+
+d) Thu nhap tu chuyen nhuong vang mieng.
+
+Gov Provide nguong gia tri vang mieng chiu thue, thoi diem Apply thu va dieu chinh TaxRate PIT wrt chuyen nhuong vang mieng phu hop voi lo trinh quan ly thi truong vang.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay va viec quy doi thu nhap chiu thue nhan duoc khong bang tien, khong bang Dong Viet Nam.
+
+Dang theo doi
+
+Dieu 4. Thu nhap duoc TaxExempt
+
+Dang theo doi
+
+Thu nhap tu chuyen nhuong, nhan thua ke, qua tang la bat dong san giua vo voi chong; cha de, me de voi con de; cha nuoi, me nuoi voi con nuoi; cha chong, me chong voi con dau; cha vo, me vo voi con re; ong noi, ba noi voi chau noi; ong ngoai, ba ngoai voi chau ngoai; anh, chi, em ruot voi nhau.
+
+Dang theo doi
+
+Thu nhap tu chuyen nhuong nha o, quyen su dung dat o va tai san gan lien voi dat o cua ca nhan trong truong hop ca nhan chi co mot nha o, dat o duy nhat tai Viet Nam.
+
+Dang theo doi
+
+Thu nhap tu gia tri quyen su dung dat cua ca nhan duoc State giao dat.
+
+Dang theo doi
+
+Thu nhap cua ho gia dinh, ca nhan truc tiep san xuat san pham cay trong, rung trong, chan nuoi, thuy san nuoi trong, danh bat chua qua che bien thanh cac san pham khac hoac chi qua so che thong thuong; san xuat muoi; thu nhap tu loi tuc Shares cua Member hop tac xa, lien hiep hop tac xa nong nghiep, ca nhan la nong dan ky ket Contract voi Co tham gia “Canh dong lon”, trong rung san xuat, nuoi trong thuy san.
+
+Dang theo doi
+
+Thu nhap tu chuyen doi dat nong nghiep cua ho gia dinh, ca nhan duoc State giao de san xuat.
+
+Dang theo doi
+
+Thu nhap tu lai trai phieu Gov, lai trai phieu chinh quyen dia phuong, lai tien gui tai to chuc tin dung, lai tu Contract bao hiem nhan tho.
+
+Dang theo doi
+
+Thu nhap tu kieu hoi.
+
+Dang theo doi
+
+Tien luong lam viec ban dem, lam them gio, tien luong, tien cong tra cho nhung ngay khong nghi phep theo Provide cua phap luat.
+
+Dang theo doi
+
+Tien luong huu do Quy SocialIns chi tra; thu nhap do quy bao hiem huu tri bo sung, quy huu tri tu nguyen chi tra.
+
+Dang theo doi
+
+Thu nhap tu hoc bong, bao gom:
+
+Dang theo doi
+
+a) Hoc bong nhan duoc tu ngan sach State;
+
+Dang theo doi
+
+b) Hoc bong nhan duoc tu to chuc trong nuoc va ngoai nuoc theo chuong trinh ho tro khuyen hoc cua to chuc do.
+
+Dang theo doi
+
+Thu nhap tu boi thuong Contract bao hiem nhan tho, phi nhan tho, tien boi thuong tai nan lao dong, khoan boi thuong State va cac khoan boi thuong khac theo Provide cua phap luat.
+
+Dang theo doi
+
+Thu nhap nhan duoc tu cac to chuc va quy tu thien duoc co quan State co tham quyen cho phep Establish hoac cong nhan, hoat dong vi muc dich tu thien, nhan dao, khong vi muc tieu Profit.
+
+Dang theo doi
+
+Thu nhap nhan duoc tu nguon vien tro nuoc ngoai vi muc dich tu thien, nhan dao duoi hinh thuc Gov va phi Gov duoc co quan State co tham quyen Approve.
+
+Dang theo doi
+
+Thu nhap tu tien luong, tien cong cua thuyen vien la nguoi Viet Nam lam viec cho cac hang tau nuoc ngoai hoac cac hang tau Viet Nam van tai quoc te.
+
+Dang theo doi
+
+Thu nhap cua ca nhan la chu tau, ca nhan co quyen su dung tau va ca nhan lam viec tren tau tu hoat dong cung Issue hang hoa, dich vu truc tiep phuc vu hoat dong khai thac, danh bat thuy san xa bo.
+
+Dang theo doi
+
+Thu nhap tu chuyen nhuong lan dau ket qua Cut phat thai khi nha kinh cua ca nhan duoc cong nhan ket qua Cut phat thai khi nha kinh, tin chi cac-bon cua ca nhan duoc Issue tin chi cac-bon; thu nhap tu tien lai trai phieu xanh; thu nhap tu chuyen nhuong lan dau trai phieu xanh sau khi phat hanh.
+
+Dang theo doi
+
+Thu nhap tu tien luong, tien cong tu Perform nhiem vu khoa hoc, cong nghe va doi moi sang tao.
+
+Dang theo doi
+
+Thu nhap tu quyen tac gia cua nhiem vu khoa hoc, cong nghe va doi moi sang tao khi ket qua nhiem vu duoc thuong mai hoa theo Provide cua phap luat ve khoa hoc, cong nghe va doi moi sang tao, phap luat ve Own tri tue.
+
+Dang theo doi
+
+Thu nhap cua Inv ca nhan, chuyen gia tu du an khoi nghiep sang tao, sang lap vien cho Co khoi nghiep sang tao, Inv ca nhan Contribute vao quy dau tu mao hiem.
+
+Dang theo doi
+
+Thu nhap tu tien luong, tien cong cua chuyen gia nuoc ngoai lam viec tai chuong trinh, du an tai tro bang nguon von ODA khong hoan lai, chuong trinh, du an phi Gov nuoc ngoai tai Viet Nam; ca nhan la nguoi Viet Nam lam viec tai co quan dai dien cua to chuc quoc te thuoc He thong Lien hop quoc tai Viet Nam; ca nhan tham gia luc luong gin giu hoa binh cua Lien hop quoc.
+
+Dang theo doi
+
+Thu nhap sau khi da Submit CIT cua ca nhan la chu Co tu nhan, ca nhan la chu LLC mot Member.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 5. Cac truong hop TaxExempt, TaxRed khac
+
+Dang theo doi
+
+Nguoi Submit thue gap kho khan do thien tai, dich benh, hoa hoan, tai nan, benh hiem ngheo anh huong den kha nang Submit thue thi duoc TaxRed tuong ung voi muc do thiet hai nhung khong vuot qua TaxPayable.
+
+Dang theo doi
+
+Mien PIT trong Term 05 nam wrt thu nhap tu tien luong, tien cong cua ca nhan la nhan luc cong nghiep cong nghe so chat luong cao thuoc cac truong hop sau:
+
+Dang theo doi
+
+a) Thu nhap tu du an hoat dong cong nghiep cong nghe so trong khu cong nghe so tap trung;
+
+Dang theo doi
+
+b) Thu nhap tu du an nghien cuu va phat trien, san xuat san pham cong nghe so trong diem, chip ban dan, he thong tri tue nhan tao;
+
+Dang theo doi
+
+c) Thu nhap tu cac hoat dong dao tao nhan luc cong nghiep cong nghe so.
+
+Dang theo doi
+
+Mien PIT trong Term 05 nam wrt thu nhap tu tien luong, tien cong cua ca nhan la nhan luc cong nghe cao Perform hoat dong nghien cuu va phat trien cong nghe cao hoac cong nghe chien luoc thuoc Danh muc cong nghe cao duoc uu tien dau tu phat trien hoac Danh muc cong nghe chien luoc, Danh muc san pham cong nghe chien luoc theo Provide cua phap luat ve cong nghe cao.
+
+Dang theo doi
+
+Mien PIT wrt chuyen nhuong chung chi quy mo Establish theo Provide cua SecLaw duoc nam giu tu 02 nam tro len ke tu ngay mua.
+
+Dang theo doi
+
+Cut 50% PIT wrt loi tuc cua Inv ca nhan duoc chia tu quy dau tu chung khoan, quy dau tu bat dong san Establish theo Provide cua 
+
+LCK
+
+https://luatvietnam.vn/chung-khoan/luat-chung-khoan-2019-so-54-2019-qh14-179050-d1.html
+
+ trong Term do Gov Provide.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 6. Quan ly thue wrt PIT
+
+Can cu Provide cua Luat nay, Gov Provide ve ky tinh thue theo nam wrt thu nhap tu kinh doanh, thu nhap tu tien luong, tien cong cua ca nhan cu tru; ky tinh thue theo tung lan phat sinh wrt cac khoan thu nhap khac cua ca nhan cu tru va ca nhan khong cu tru; thoi diem xac dinh thu nhap tinh thue; TaxFinal; hoan thue wrt truong hop ca nhan co so thue da Submit lon hon TaxPayable hoac chua den muc phai Submit; trach nhiem khau tru, khai thay, Submit thay cho nguoi Submit thue phu hop voi Provide cua 
+
+Luat Quan ly thue
+
+https://luatvietnam.vn/thue/luat-quan-ly-thue-2025-so-108-2025-qh15-421539-d1.html
+
+.
+
+Dang theo doi
+
+Chuong II
+
+CAN CU TINH THUE wrt CA NHAN CU TRU
+
+Dang theo doi
+
+Dieu 7. PIT wrt thu nhap tu kinh doanh
+
+Dang theo doi
+
+Ca nhan cu tru co hoat dong san xuat, kinh doanh co muc Revenue nam tu 500 trieu dong tro xuong khong phai Submit PIT. Gov trinh Uy ban Thuong vu NA dieu chinh muc Revenue khong phai Submit PIT phu hop voi tinh hinh kinh te - xa hoi trong tung thoi ky.
+
+Dang theo doi
+
+PIT wrt thu nhap tu kinh doanh cua ca nhan cu tru co Revenue nam tren muc Provide tai khoan 1 Dieu nay duoc xac dinh bang thu nhap tinh thue nhan (x) voi TaxRate. Trong do:
+
+Dang theo doi
+
+a) Thu nhap tinh thue duoc xac dinh bang Revenue cua hang hoa, dich vu ban ra tru (-) di chi phi lien quan den hoat dong san xuat, kinh doanh trong ky tinh thue;
+
+Dang theo doi
+
+b) Ca nhan kinh doanh co Revenue nam tren muc Provide tai khoan 1 Dieu nay den 03 ty dong: TaxRate 15%;
+
+Dang theo doi
+
+c) Ca nhan kinh doanh co Revenue nam tren 03 ty dong den 50 ty dong: TaxRate 17%;
+
+Dang theo doi
+
+d) Ca nhan kinh doanh co Revenue nam tren 50 ty dong: TaxRate 20%.
+
+Thu nhap tu cho thue bat dong san Provide tai khoan 4 Dieu nay khong Apply cach tinh thue Provide tai khoan nay.
+
+Dang theo doi
+
+Ca nhan kinh doanh co Revenue nam tren muc Provide tai khoan 1 Dieu nay den 03 ty dong duoc lua chon Submit thue theo Provide tai diem a va diem b khoan 2 Dieu nay hoac Submit thue theo TaxRate nhan (x) voi Revenue tinh thue. Revenue tinh thue va TaxRate duoc xac dinh nhu sau:
+
+Dang theo doi
+
+a) Revenue tinh thue duoc xac dinh bang phan Revenue vuot tren muc Provide tai khoan 1 Dieu nay;
+
+Dang theo doi
+
+b) Phan phoi, cung Issue hang hoa: TaxRate 0,5%;
+
+Dang theo doi
+
+c) Dich vu, xay dung khong bao thau nguyen vat lieu: TaxRate 2%. Rieng hoat dong cho thue tai san, dai ly bao hiem, dai ly xo so, dai ly ban hang da Issue: TaxRate 5%;
+
+Dang theo doi
+
+d) San xuat, van tai, dich vu co gan voi hang hoa, xay dung co bao thau nguyen vat lieu: TaxRate 1,5%;
+
+Dang theo doi
+
+d) Hoat dong cung Issue san pham va dich vu noi dung thong tin so ve giai tri, tro choi dien tu, phim so, anh so, nhac so, quang cao so: TaxRate 5%;
+
+Dang theo doi
+
+e) Hoat dong kinh doanh khac: TaxRate 1%.
+
+Dang theo doi
+
+Ca nhan cho thue bat dong san, tru hoat dong kinh doanh luu tru, Submit PIT duoc xac dinh bang phan Revenue vuot tren muc Provide tai khoan 1 Dieu nay nhan (x) voi TaxRate 5%.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 8. PIT wrt thu nhap tu tien luong, tien cong
+
+Dang theo doi
+
+PIT wrt thu nhap tu tien luong, tien cong cua ca nhan cu tru duoc xac dinh bang thu nhap tinh thue Provide tai khoan 2 Dieu nay, khong phan biet noi tra thu nhap, nhan (x) voi TaxRate tai Bieu thue luy tien tung phan Provide tai Dieu 9 cua Luat nay.
+
+Dang theo doi
+
+Thu nhap tinh thue wrt thu nhap tu tien luong, tien cong la tong thu nhap chiu thue Provide tai khoan 2 Dieu 3 cua Luat nay ma nguoi Submit thue nhan duoc trong ky tinh thue, tru (-) di cac khoan dong gop SocialIns, bao hiem y te, bao hiem that nghiep, bao hiem trach nhiem nghe nghiep wrt mot so nganh, nghe phai tham gia bao hiem bat buoc, khoan dong gop tham gia bao hiem huu tri bo sung theo Provide cua 
+
+Luat SocialIns
+
+https://luatvietnam.vn/lao-dong/luat-bao-hiem-xa-hoi-2024-so-41-2024-qh15-360809-d1.html
+
+, mua bao hiem huu tri tu nguyen, bao hiem nhan tho khong vuot qua muc do Gov Provide va cac khoan Cut tru Provide tai Dieu 10 va Dieu 11 cua Luat nay.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue tu tien luong, tien cong la thoi diem to chuc, ca nhan tra thu nhap cho nguoi Submit thue hoac thoi diem nguoi Submit thue nhan duoc thu nhap.
+
+Dang theo doi
+
+Dieu 9. Bieu thue luy tien tung phan
+
+Dang theo doi
+
+Bieu thue luy tien tung phan Apply wrt thu nhap tinh thue Provide tai khoan 2 Dieu 8 cua Luat nay.
+
+Dang theo doi
+
+Bieu thue luy tien tung phan duoc Provide nhu sau:
+
+Bac thue
+
+Phan thu nhap tinh thue/nam (trieu dong)
+
+Phan thu nhap tinh thue/thang (trieu dong)
+
+TaxRate (%)
+
+1
+
+Den 120
+
+Den 10
+
+5
+
+2
+
+Tren 120 den 360
+
+Tren 10 den 30
+
+10
+
+3
+
+Tren 360 den 720
+
+Tren 30 den 60
+
+20
+
+4
+
+Tren 720 den 1.200
+
+Tren 60 den 100
+
+30
+
+5
+
+Tren 1.200
+
+Tren 100
+
+35
+
+Dang theo doi
+
+Dieu 10. Cut tru gia canh
+
+Dang theo doi
+
+Cut tru gia canh la so tien duoc tru vao thu nhap chiu thue truoc khi tinh thue wrt thu nhap tu tien luong, tien cong cua nguoi Submit thue la ca nhan cu tru. Cut tru gia canh gom:
+
+Dang theo doi
+
+a) Muc Cut tru wrt nguoi Submit thue la 15,5 trieu dong/thang (186 trieu dong/nam);
+
+Dang theo doi
+
+b) Muc Cut tru wrt moi nguoi phu thuoc la 6,2 trieu dong/thang.
+
+Dang theo doi
+
+Can cu bien dong cua gia ca, thu nhap, Gov trinh Uy ban Thuong vu NA Provide muc Cut tru gia canh Provide tai khoan 1 Dieu nay phu hop voi tinh hinh kinh te - xa hoi trong tung thoi ky.
+
+Dang theo doi
+
+Viec xac dinh muc Cut tru gia canh wrt nguoi phu thuoc Perform theo nguyen tac moi nguoi phu thuoc chi duoc tinh Cut tru mot lan vao mot nguoi Submit thue.
+
+Dang theo doi
+
+Nguoi phu thuoc la nguoi ma nguoi Submit thue co trach nhiem nuoi duong, bao gom:
+
+Dang theo doi
+
+a) Con chua thanh nien; con la nguoi mat nang luc hanh vi dan su, nguoi khuyet tat, khong co kha nang lao dong;
+
+Dang theo doi
+
+b) Cac ca nhan khong co thu nhap hoac co thu nhap khong vuot qua muc do Bo truong MOF Provide, bao gom con thanh nien dang hoc dai hoc, cao dang, trung hoc chuyen nghiep hoac hoc nghe; vo hoac chong khong co kha nang lao dong; bo, me da het tuoi lao dong hoac khong co kha nang lao dong; nhung nguoi khac khong noi nuong tua ma nguoi Submit thue phai truc tiep nuoi duong.
+
+Dang theo doi
+
+Dieu 11. Cut tru wrt cac khoan dong gop tu thien, nhan dao va cac khoan Cut tru khac
+
+Ca nhan cu tru duoc Cut tru vao thu nhap chiu thue truoc khi tinh thue wrt thu nhap tu tien luong, tien cong cac khoan sau day:
+
+Dang theo doi
+
+Khoan dong gop tu thien, nhan dao, bao gom:
+
+Dang theo doi
+
+a) Khoan dong gop vao to chuc, co so cham soc, nuoi duong tre em co hoan canh dac biet kho khan, nguoi khuyet tat, nguoi gia khong noi nuong tua;
+
+Dang theo doi
+
+b) Khoan dong gop vao quy tu thien, quy nhan dao, quy khuyen hoc;
+
+Dang theo doi
+
+c) Khoan dong gop vao cac to chuc co chuc nang huy dong tai tro duoc Establish va hoat dong theo Provide cua phap luat.
+
+To chuc, co so va cac quy Provide tai khoan nay phai duoc co quan State co tham quyen cho phep Establish hoac cong nhan, hoat dong vi muc dich tu thien, nhan dao, khuyen hoc, khong vi muc tieu Profit.
+
+Dang theo doi
+
+Khoan chi cho y te, giao duc - dao tao cua nguoi Submit thue, nguoi phu thuoc cua nguoi Submit thue duoc Cut tru vao thu nhap truoc khi tinh thue theo muc do Gov Provide.
+
+Dang theo doi
+
+Cac khoan chi Provide tai Dieu nay phai Meet cac dieu kien ve hoa don, chung tu theo Provide cua phap luat va khong duoc chi tra tu cac nguon khac.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 12. PIT wrt thu nhap tu dau tu von
+
+Dang theo doi
+
+Thue wrt thu nhap tu dau tu von cua ca nhan cu tru duoc xac dinh bang thu nhap tinh thue nhan (x) voi TaxRate 5%.
+
+Dang theo doi
+
+Thu nhap tinh thue tu dau tu von la tong so cac khoan thu nhap chiu thue tu dau tu von Provide tai khoan 3 Dieu 3 cua Luat nay ma nguoi Submit thue nhan duoc theo tung lan phat sinh.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue tu dau tu von la thoi diem to chuc, ca nhan tra thu nhap cho nguoi Submit thue hoac thoi diem nguoi Submit thue nhan duoc thu nhap.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 13. PIT wrt thu nhap tu chuyen nhuong von
+
+Dang theo doi
+
+PIT wrt thu nhap tu chuyen nhuong von cua ca nhan cu tru duoc xac dinh bang thu nhap tinh thue nhan (x) voi TaxRate 20% theo tung lan chuyen nhuong. Trong do, thu nhap tinh thue tu chuyen nhuong von duoc xac dinh bang gia chuyen nhuong tru (-) di gia mua va cac khoan chi phi hop ly lien quan den viec tao ra thu nhap tu chuyen nhuong von.
+
+Truong hop khong xac dinh gia mua va cac chi phi lien quan den viec chuyen nhuong von thi PIT duoc xac dinh bang gia chuyen nhuong nhan (x) voi TaxRate 2%.
+
+Dang theo doi
+
+PIT wrt thu nhap tu chuyen nhuong chung khoan duoc xac dinh bang gia chuyen nhuong nhan (x) voi TaxRate 0,1% theo tung lan chuyen nhuong.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue tu chuyen nhuong von la thoi diem giao dich hoan thanh theo Provide cua phap luat.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 14. PIT wrt thu nhap tu chuyen nhuong bat dong san
+
+Dang theo doi
+
+PIT wrt thu nhap tu chuyen nhuong bat dong san cua ca nhan cu tru duoc xac dinh bang gia chuyen nhuong nhan (x) voi TaxRate 2%.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue tu chuyen nhuong bat dong san la thoi diem Contract chuyen nhuong Effective theo Provide cua phap luat hoac thoi diem Register quyen su dung, quyen Own bat dong san.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 15. PIT wrt thu nhap tu trung thuong
+
+Dang theo doi
+
+PIT wrt thu nhap tu trung thuong cua ca nhan cu tru duoc xac dinh bang thu nhap tinh thue nhan (x) voi TaxRate 10%.
+
+Dang theo doi
+
+Thu nhap tinh thue tu trung thuong la phan gia tri giai thuong vuot tren 20 trieu dong ma nguoi Submit thue nhan duoc theo tung lan trung thuong.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue tu trung thuong la thoi diem to chuc, ca nhan tra thu nhap cho nguoi Submit thue.
+
+Dang theo doi
+
+Dieu 16. PIT wrt thu nhap tu tien ban quyen
+
+Dang theo doi
+
+PIT wrt thu nhap tu tien ban quyen cua ca nhan cu tru duoc tinh bang thu nhap tinh thue nhan (x) voi TaxRate 5%.
+
+Dang theo doi
+
+Thu nhap tinh thue tu tien ban quyen la phan thu nhap vuot tren 20 trieu dong ma nguoi Submit thue nhan duoc khi chuyen giao, chuyen quyen su dung cac doi tuong cua quyen Own tri tue, chuyen giao cong nghe theo tung Contract.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue tu tien ban quyen la thoi diem to chuc, ca nhan tra thu nhap cho nguoi Submit thue.
+
+Dang theo doi
+
+Dieu 17. PIT wrt thu nhap tu nhuong quyen thuong mai
+
+Dang theo doi
+
+PIT wrt thu nhap tu nhuong quyen thuong mai cua ca nhan cu tru duoc tinh bang thu nhap tinh thue nhan (x) voi TaxRate 5%.
+
+Dang theo doi
+
+Thu nhap tinh thue tu nhuong quyen thuong mai la phan thu nhap vuot tren 20 trieu dong ma nguoi Submit thue nhan duoc theo tung Contract nhuong quyen thuong mai.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue tu nhuong quyen thuong mai la thoi diem to chuc, ca nhan tra thu nhap cho nguoi Submit thue.
+
+Dang theo doi
+
+Dieu 18. PIT wrt thu nhap tu nhan thua ke, qua tang
+
+Dang theo doi
+
+PIT wrt thu nhap tu nhan thua ke, qua tang cua ca nhan cu tru duoc xac dinh bang thu nhap tinh thue nhan (x) voi TaxRate 10%.
+
+Dang theo doi
+
+Thu nhap tinh thue tu nhan thua ke, qua tang la phan gia tri tai san thua ke, qua tang vuot tren 20 trieu dong ma nguoi Submit thue nhan duoc theo tung lan phat sinh.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue duoc Provide nhu sau:
+
+Dang theo doi
+
+a) wrt thu nhap tu nhan thua ke la thoi diem nguoi Submit thue nhan duoc thua ke;
+
+Dang theo doi
+
+b) wrt thu nhap tu nhan qua tang la thoi diem to chuc, ca nhan tang cho nguoi Submit thue hoac thoi diem nguoi Submit thue nhan duoc thu nhap.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 19. PIT wrt thu nhap khac
+
+Dang theo doi
+
+PIT wrt thu nhap khac cua ca nhan cu tru Provide tai cac diem a, b va c khoan 10 Dieu 3 cua Luat nay duoc xac dinh bang thu nhap tinh thue nhan (x) voi TaxRate 5%. Trong do, thu nhap tinh thue la phan thu nhap vuot tren 20 trieu dong ma nguoi Submit thue nhan duoc theo tung lan phat sinh.
+
+Dang theo doi
+
+PIT wrt thu nhap khac cua ca nhan cu tru Provide tai diem d va diem d khoan 10 Dieu 3 cua Luat nay duoc xac dinh bang gia chuyen nhuong nhan (x) voi TaxRate 0,1%.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue la thoi diem to chuc, ca nhan chi tra thu nhap cho nguoi Submit thue hoac thoi diem nguoi Submit thue nhan duoc thu nhap.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Chuong III
+
+CAN CU TINH THUE wrt CA NHAN KHONG CU TRU
+
+Dang theo doi
+
+Dieu 20. PIT wrt thu nhap tu kinh doanh
+
+Dang theo doi
+
+PIT wrt thu nhap tu kinh doanh cua ca nhan khong cu tru duoc xac dinh bang Revenue tu hoat dong kinh doanh Provide tai khoan 2 Dieu nay nhan (x) voi TaxRate Provide tai khoan 3 Dieu nay.
+
+Dang theo doi
+
+Revenue la toan bo tien ban hang, tien gia cong, tien cung ung dich vu ke ca tro gia, phu thu, phu troi ma ca nhan duoc huong, khong phan biet da thu duoc tien hay chua thu duoc tien, bao gom ca chi phi do ben mua hang hoa, dich vu tra thay cho ca nhan khong cu tru ma khong duoc hoan tra.
+
+Truong hop thoa thuan Contract khong bao gom PIT thi Revenue tinh thue phai quy doi la toan bo so tien ma ca nhan khong cu tru nhan duoc duoi bat ky hinh thuc nao tu viec cung Issue hang hoa, dich vu tai Viet Nam khong phu thuoc vao dia diem tien hanh cac hoat dong kinh doanh.
+
+Dang theo doi
+
+TaxRate:
+
+Dang theo doi
+
+a) Phan phoi, cung Issue hang hoa: 1%;
+
+Dang theo doi
+
+b) Dich vu, xay dung khong bao thau nguyen vat lieu: 5%;
+
+Dang theo doi
+
+c) San xuat, van tai, dich vu co gan voi hang hoa, xay dung co bao thau nguyen vat lieu: 2%;
+
+Dang theo doi
+
+d) Hoat dong cung Issue san pham va dich vu noi dung thong tin so ve giai tri, tro choi dien tu, phim so, anh so, nhac so, quang cao: 5%;
+
+Dang theo doi
+
+d) Hoat dong kinh doanh khac: 2%.
+
+Dang theo doi
+
+Dieu 21. PIT wrt thu nhap tu tien luong, tien cong
+
+PIT wrt thu nhap tu tien luong, tien cong cua ca nhan khong cu tru duoc xac dinh bang tong so tien luong, tien cong ma ca nhan khong cu tru nhan duoc do Perform cong viec tai Viet Nam nhan (x) voi TaxRate 20%, khong phan biet noi tra thu nhap.
+
+Dang theo doi
+
+Dieu 22. PIT wrt thu nhap tu dau tu von
+
+PIT wrt thu nhap tu dau tu von cua ca nhan khong cu tru duoc xac dinh bang tong so thu nhap ma ca nhan khong cu tru nhan duoc tu viec dau tu von vao to chuc, ca nhan tai Viet Nam nhan (x) voi TaxRate 5%.
+
+Dang theo doi
+
+Dieu 23. PIT wrt thu nhap tu chuyen nhuong von
+
+Dang theo doi
+
+PIT wrt thu nhap tu chuyen nhuong von cua ca nhan khong cu tru duoc xac dinh bang thu nhap tinh thue nhan (x) voi TaxRate 20% theo tung lan phat sinh, khong phan biet viec chuyen nhuong duoc Perform tai Viet Nam hay tai nuoc ngoai. Trong do, thu nhap tinh thue tu chuyen nhuong von duoc xac dinh bang gia chuyen nhuong tru (-) di gia mua va cac khoan chi phi hop ly lien quan den viec tao ra thu nhap tu chuyen nhuong phan von tai to chuc, ca nhan Viet Nam.
+
+Truong hop khong xac dinh duoc gia mua va cac chi phi lien quan den viec chuyen nhuong von thi PIT duoc xac dinh bang gia chuyen nhuong phan von tai to chuc, ca nhan Viet Nam nhan (x) voi TaxRate 2%.
+
+Dang theo doi
+
+PIT wrt thu nhap tu chuyen nhuong chung khoan cua ca nhan khong cu tru duoc xac dinh bang gia chuyen nhuong nhan (x) voi TaxRate 0,1%.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 24. PIT wrt thu nhap tu chuyen nhuong bat dong san
+
+Dang theo doi
+
+PIT wrt thu nhap tu chuyen nhuong bat dong san cua ca nhan khong cu tru duoc xac dinh bang gia chuyen nhuong nhan (x) voi TaxRate 2%.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 25. PIT wrt thu nhap tu tien ban quyen, nhuong quyen thuong mai
+
+Dang theo doi
+
+PIT wrt thu nhap tu tien ban quyen cua ca nhan khong cu tru duoc xac dinh bang phan thu nhap vuot tren 20 trieu dong theo tung Contract chuyen giao, chuyen quyen su dung cac doi tuong cua quyen Own tri tue, chuyen giao cong nghe tai Viet Nam nhan (x) voi TaxRate 5%.
+
+Dang theo doi
+
+PIT wrt thu nhap tu nhuong quyen thuong mai cua ca nhan khong cu tru duoc xac dinh bang phan thu nhap vuot tren 20 trieu dong theo tung Contract nhuong quyen thuong mai tai Viet Nam nhan (x) voi TaxRate 5%.
+
+Dang theo doi
+
+Dieu 26. PIT wrt thu nhap tu trung thuong, nhan thua ke, qua tang
+
+PIT wrt thu nhap tu trung thuong, nhan thua ke, qua tang cua ca nhan khong cu tru duoc xac dinh bang phan gia tri vuot tren 20 trieu dong theo tung lan trung thuong, nhan thua ke, qua tang tai Viet Nam nhan (x) voi TaxRate 10%.
+
+Dang theo doi
+
+Dieu 27. PIT wrt thu nhap khac
+
+Dang theo doi
+
+PIT wrt thu nhap khac cua ca nhan khong cu tru Provide tai cac diem a, b va c khoan 10 Dieu 3 cua Luat nay duoc xac dinh bang thu nhap tinh thue nhan (x) voi TaxRate 5%.
+
+Thu nhap tinh thue la phan thu nhap vuot tren 20 trieu dong ma nguoi Submit thue nhan duoc theo tung lan phat sinh.
+
+Dang theo doi
+
+PIT wrt thu nhap khac cua ca nhan khong cu tru Provide tai diem d va diem d khoan 10 Dieu 3 cua Luat nay duoc xac dinh bang gia chuyen nhuong nhan (x) voi TaxRate 0,1%.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Dieu 28. Thoi diem xac dinh thu nhap tinh thue
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue wrt thu nhap Provide tai Dieu 20 cua Luat nay la thoi diem ca nhan khong cu tru nhan duoc thu nhap hoac thoi diem xuat hoa don ban hang hoa, cung Issue dich vu.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue wrt thu nhap Provide tai cac dieu 21, 22, 25, 26 va 27 cua Luat nay la thoi diem to chuc, ca nhan tai Viet Nam tra thu nhap cho ca nhan khong cu tru hoac thoi diem ca nhan khong cu tru nhan duoc thu nhap.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue wrt thu nhap Provide tai Dieu 23 cua Luat nay la thoi diem giao dich hoan thanh theo Provide cua phap luat.
+
+Dang theo doi
+
+Thoi diem xac dinh thu nhap tinh thue wrt thu nhap Provide tai Dieu 24 cua Luat nay la thoi diem Contract chuyen nhuong Effective theo Provide cua phap luat hoac thoi diem Register quyen su dung, quyen Own bat dong san.
+
+Dang theo doi
+
+Gov Provide chi tiet Dieu nay.
+
+Dang theo doi
+
+Chuong IV
+
+DIEU KHOAN THI HANH
+
+Dang theo doi
+
+Dieu 29. Hieu luc thi hanh
+
+Dang theo doi
+
+Luat nay Effective thi hanh tu ngay 01 thang 7 nam 2026, exc Provide tai khoan 2 Dieu nay.
+
+Dang theo doi
+
+Cac Provide lien quan den thu nhap tu kinh doanh, tu tien luong, tien cong cua ca nhan cu tru Apply tu ky tinh thue nam 2026.
+
+Dang theo doi
+
+Luat PIT so 
+
+04/2007/QH12
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2007-so-04-2007-qh12-33914-d1.html
+
+ da duoc Amend mot so dieu theo Luat so 
+
+26/2012/QH13
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-sua-doi-2012-so-26-2012-qh13-75403-d1.html
+
+, Luat so 
+
+71/2014/QH13
+
+https://luatvietnam.vn/thue/luat-sua-doi-ve-thue-2014-91242-d1.html
+
+, Luat so 
+
+31/2024/QH15
+
+https://luatvietnam.vn/dat-dai/luat-dat-dai-2024-so-31-2024-qh15-296638-d1.html
+
+, Luat so 43/2024/QH15, Luat so 
+
+48/2024/QH15
+
+https://luatvietnam.vn/thue/luat-thue-gia-tri-gia-tang-2024-so-48-2024-qh15-379409-d1.html
+
+, Luat so 
+
+56/2025/QH15
+
+https://luatvietnam.vn/tai-chinh/luat-sua-doi-9-luat-luat-chung-khoan-luat-ke-toan-luat-quan-ly-thue-luat-thue-thu-nhap-ca-nhan-so-56-2024-qh15-380162-d1.html
+
+, Luat so 
+
+71/2025/QH15
+
+https://luatvietnam.vn/cong-nghiep/luat-cong-nghiep-cong-nghe-so-2025-so-71-2025-qh15-405695-d1.html
+
+ va Luat so 
+
+93/2025/QH15
+
+https://luatvietnam.vn/khoa-hoc/luat-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-2025-so-93-2025-qh15-405696-d1.html
+
+ Expire ke tu ngay Luat nay Effective thi hanh; rieng cac Provide lien quan den thu nhap tu kinh doanh, tu tien luong, tien cong cua ca nhan cu tru Expire thi hanh tu ky tinh thue nam 2026.
+
+Dang theo doi
+
+Truong hop co othw nhau ve TaxIncent giua Luat nay voi 
+
+Luat Thu do
+
+https://luatvietnam.vn/hanh-chinh/luat-thu-do-2024-so-39-2024-qh15-360812-d1.html
+
+, Resolution cua NA va giai phap Provide tai diem h khoan 8 Dieu 10 cua Luat To chuc Gov thi Apply theo Provide cua 
+
+Luat Thu do
+
+https://luatvietnam.vn/hanh-chinh/luat-thu-do-2024-so-39-2024-qh15-360812-d1.html
+
+, Resolution cua NA va giai phap Provide tai diem h khoan 8 Dieu 10 cua Luat To chuc Gov. Truong hop Provide tai Luat nay uu dai hon thi nguoi Submit thue duoc lua chon Apply muc uu dai co loi nhat.
+
+Luat nay duoc NA nuoc Cong hoa xa hoi chu nghia Viet Nam khoa XV, Ky hop thu 10 Adopt ngay 10 thang 12 nam 2025.
+
+Dang theo doi
+
+CHU TICH NA
+
+Tran Thanh Man
+
+Van ban nay co phu luc dinh kem. 
+
+Tai ve
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh15-422733-d1.html
+
+ de xem toan bo noi dung.
+
+Ban chua Dang nhap Member.
+
+Day la tien ich danh cho tai khoan Member. Vui long 
+
+Dang nhap
+
+javascript:void(0)
+
+ de xem chi tiet. Neu chua co tai khoan, vui long 
+
+Register tai day
+
+javascript:void(0)
+
+!
+
+Luat PIT cua NA, so 109/2025/QH15
+
+Ban chua Dang nhap Member.
+
+Day la tien ich danh cho tai khoan Member. Vui long Dang nhap de xem chi tiet. Neu chua co tai khoan, vui long Register tai day!
+
+Luu y: De doc duoc van ban tai tren Luatvietnam.vn, ban can cai phan mem doc file DOC, DOCX va phan mem doc file PDF.
+
+La Nga
+
+https://luatvietnam.vn/author/la-nga-luatvietnam-31.html
+
+ | 
+
+Kim Anh
+
+https://luatvietnam.vn/author/kim-anh-luatvietnam-19.html
+
+Tu khoa lien quan: 
+
+Luat PIT 2007
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2007-so-04-2007-qh12-33914-d1.html
+
+ , 
+
+Luat PIT sua doi 2012
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-sua-doi-2012-so-26-2012-qh13-75403-d1.html
+
+ , 
+
+Luat sua doi cac Luat ve thue 2014
+
+https://luatvietnam.vn/thue/luat-sua-doi-ve-thue-2014-91242-d1.html
+
+ , 
+
+LDD 2024
+
+https://luatvietnam.vn/dat-dai/luat-dat-dai-2024-so-31-2024-qh15-296638-d1.html
+
+ , 
+
+Luat VAT 2024
+
+https://luatvietnam.vn/thue/luat-thue-gia-tri-gia-tang-2024-so-48-2024-qh15-379409-d1.html
+
+ , 
+
+Luat sua doi 9 Luat
+
+https://luatvietnam.vn/tai-chinh/luat-sua-doi-9-luat-luat-chung-khoan-luat-ke-toan-luat-quan-ly-thue-luat-thue-thu-nhap-ca-nhan-so-56-2024-qh15-380162-d1.html
+
+ , 
+
+Luat Cong nghiep cong nghe so 2025
+
+https://luatvietnam.vn/cong-nghiep/luat-cong-nghiep-cong-nghe-so-2025-so-71-2025-qh15-405695-d1.html
+
+ , 
+
+Luat Khoa hoc cong nghe va doi moi sang tao 2025
+
+https://luatvietnam.vn/khoa-hoc/luat-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-2025-so-93-2025-qh15-405696-d1.html
+
+ , 
+
+Resolution 110/2025/UBTVQH15
+
+https://luatvietnam.vn/thue/nghi-quyet-110-2025-ubtvqh15-dieu-chinh-muc-giam-tru-gia-canh-thue-thu-nhap-ca-nhan-418037-d1.html
+
+ , 
+
+Van ban Consolidate 30/VBHN-NHNN
+
+https://luatvietnam.vn/tai-chinh/van-ban-hop-nhat-30-vbhn-nhnn-2025-quy-dinh-hoat-dong-the-ngan-hang-422842-d5.html
+
+ , 
+
+ND 68/2026/ND-CP
+
+https://luatvietnam.vn/thue/nghi-dinh-68-2026-nd-cp-chinh-sach-va-quan-ly-thue-cho-ho-kinh-doanh-ca-nhan-427630-d1.html
+
+ , 
+
+ND 141/2026/ND-CP
+
+https://luatvietnam.vn/thue/nghi-dinh-141-2026-nd-cp-sua-doi-chinh-sach-thue-cho-ho-kinh-doanh-va-ca-nhan-kinh-doanh-433387-d1.html
+
+ , 
+
+Luat so 09/2026/QH16
+
+https://luatvietnam.vn/thue/luat-thue-sua-doi-2026-so-09-2026-qh16-434729-d1.html
+
+ , 
+
+Van ban Consolidate 112/VBHN-VPQH
+
+https://luatvietnam.vn/thue/van-ban-hop-nhat-112-vbhn-vpqh-2026-luat-thue-thu-nhap-ca-nhan-435386-d5.html
+
+Xem them
+
+Van ban lien quan Luat PIT 2025
+
+01
+
+Luat Amend mot so dieu cua Luat PIT, Luat VAT, Luat CIT va Luat SCT cua NA, so 09/2026/QH16
+
+https://luatvietnam.vn/thue/luat-thue-sua-doi-2026-so-09-2026-qh16-434729-d1.html
+
+02
+
+Van ban Consolidate 112/VBHN-VPQH nam 2026 do Van phong NA ban hanh Consolidate Luat PIT
+
+https://luatvietnam.vn/thue/van-ban-hop-nhat-112-vbhn-vpqh-2026-luat-thue-thu-nhap-ca-nhan-435386-d5.html
+
+03
+
+Van ban Consolidate 30/VBHN-NHNN nam 2025 do Ngan hang State Viet Nam ban hanh Consolidate TT Provide ve hoat dong the ngan hang
+
+https://luatvietnam.vn/tai-chinh/van-ban-hop-nhat-30-vbhn-nhnn-2025-quy-dinh-hoat-dong-the-ngan-hang-422842-d5.html
+
+04
+
+CV 3570/BKHCN-PC cua Bo Khoa hoc va Cong nghe ve viec cong khai y kien tra loi cac phan anh, kien nghi tren Cong Phap luat quoc gia (lan 2)
+
+https://luatvietnam.vn/khoa-hoc/cong-van-3570-bkhcn-pc-2026-cong-khai-y-kien-tra-loi-phan-anh-kien-nghi-tren-cong-phap-luat-quoc-gia-436138-d6.html
+
+05
+
+CV 7077/NBI-QLDN3 cua Thue tinh Ninh Binh ve PIT wrt tien luong, tien cong
+
+https://luatvietnam.vn/thue/cong-van-7077-nbi-qldn3-2026-cua-cuc-thue-tinh-ninh-binh-ve-thue-thu-nhap-ca-nhan-tien-luong-tien-cong-436052-d6.html
+
+06
+
+CV 2537/BTP-KTVB&TCTHPL cua Bo Tu phap ve viec ban hanh Danh muc van ban quy pham phap luat trong linh vuc trong tam, lien nganh nam 2026
+
+https://luatvietnam.vn/hanh-chinh/cong-van-2537-btp-ktvbtcthpl-2026-ban-hanh-danh-muc-van-ban-quy-pham-phap-luat-trong-tam-lien-nganh-433197-d6.html
+
+07
+
+CV 2353/CT-CS cua Cuc Thue ve chinh sach thue va quan ly thue voi ho kinh doanh, ca nhan kinh doanh
+
+https://luatvietnam.vn/thue/cong-van-2353-ct-cs-2026-cua-cuc-thue-ve-chinh-sach-va-quan-ly-thue-voi-ho-kinh-doanh-ca-nhan-432027-d6.html
+
+08
+
+CV 2354/CT-CS cua Cuc Thue ve chinh sach thue va quan ly thue voi ho kinh doanh, ca nhan kinh doanh
+
+https://luatvietnam.vn/thue/cong-van-2354-ct-cs-2026-cua-cuc-thue-ve-chinh-sach-va-quan-ly-thue-voi-ho-kinh-doanh-432028-d6.html
+
+09
+
+To trinh 2087/TTr-BCT cua Bo Cong Thuong ve viec ban hanh Ke hoach trien khai thi hanh LTM dien tu
+
+https://luatvietnam.vn/thuong-mai/to-trinh-2087-ttr-bct-2026-ban-hanh-ke-hoach-trien-khai-thi-hanh-luat-thuong-mai-dien-tu-430267-d6.html
+
+10
+
+CV 6089/HAN-CNTK cua Thue Thanh pho Ha Noi ve mot so luu y quyet toan PIT tu tien luong tien cong nam 2025
+
+https://luatvietnam.vn/thue/cong-van-6089-han-cntk-2026-cua-thue-ha-noi-ve-luu-y-quyet-toan-thue-tncn-tu-luong-cong-428393-d6.html
+
+van ban cung linh vuc
+
+ND 201/2026/ND-CP cua Gov Amend TaxRate thue xuat khau cua mot so mat hang tai Bieu thue xuat khau theo Danh muc mat hang chiu thue ban hanh kem theo ND 26/2023/ND-CP ve Bieu thue xuat khau, Bieu thue nhap khau uu dai, Danh muc hang hoa va muc thue tuyet doi, thue hon hop, thue nhap khau ngoai han ngach thue quan
+
+https://luatvietnam.vn/thue/nghi-dinh-201-2026-nd-cp-sua-doi-thue-suat-xuat-khau-theo-nghi-dinh-26-2023-nd-cp-436911-d1.html
+
+ND 202/2026/ND-CP cua Gov Amend mot so dieu cua ND 10/2022/ND-CP ngay 15/01/2022 cua Gov Provide ve le phi truoc ba
+
+https://luatvietnam.vn/thue/nghi-dinh-202-2026-nd-cp-sua-doi-bo-sung-le-phi-truoc-ba-hieu-luc-2027-436912-d1.html
+
+QD 806/QD-CT cua Cuc Thue ban hanh Quy che quan ly, su dung chu ky so chuyen dung cong vu, chung thu chu ky so chuyen dung cong vu, thiet bi luu khoa bi mat va dich vu chung thuc chu ky so chuyen dung cong vu trong nganh Thue
+
+https://luatvietnam.vn/thue/quyet-dinh-806-qd-ct-2026-ve-quan-ly-va-su-dung-chu-ky-so-chuyen-dung-cong-vu-trong-nganh-thue-437184-d1.html
+
+QD 948/QD-TTg cua Thu tuong Gov ve viec ban hanh Ke hoach hanh dong quoc gia Perform nghia vu cua Gov Viet Nam ve trao doi thong tin theo yeu cau vi muc dich thue
+
+https://luatvietnam.vn/thue/quyet-dinh-948-qd-ttg-2026-ban-hanh-ke-hoach-hanh-dong-quoc-gia-thuc-hien-nghia-vu-trao-doi-thong-tin-thue-435924-d1.html
+
+QD 1272/QD-BTC cua MOF ve viec cong bo Procedure hanh chinh duoc Amend trong linh vuc quan ly thue thuoc pham vi chuc nang quan ly cua MOF
+
+https://luatvietnam.vn/thue/quyet-dinh-1272-qd-btc-2026-cong-bo-thu-tuc-hanh-chinh-sua-doi-bo-sung-linh-vuc-quan-ly-thue-435613-d1.html
+
+QD 1157/QD-BCT cua Bo Cong Thuong ve luong han ngach thue quan wrt hang det may xuat khau sang Me-hi-co nam 2026 theo Hiep dinh Doi tac Toan dien va Tien bo xuyen Thai Binh Duong
+
+https://luatvietnam.vn/thue/quyet-dinh-1157-qd-bct-2026-ve-han-ngach-thue-quan-hang-det-may-xuat-khau-sang-me-hi-co-435204-d1.html
+
+QD 1184/QD-BTC cua MOF ve viec cong bo Procedure hanh chinh moi ban hanh trong linh vuc quan ly thue thuoc pham vi chuc nang quan ly cua MOF
+
+https://luatvietnam.vn/thue/quyet-dinh-1184-qd-btc-2026-cong-bo-thu-tuc-hanh-chinh-moi-trong-quan-ly-thue-435001-d1.html
+
+TT 56/2026/TT-BTC cua MOF Amend mot so dieu cua TT 52/2025/TT-BTC ngay 24/6/2025 cua Bo truong MOF Provide muc thu, mien, che do thu, Submit, quan ly va su dung phi quyen hoat dong vien thong, le phi Issue BizLicense dich vu vien thong va License nghiep vu vien thong
+
+https://luatvietnam.vn/thue/thong-tu-56-2026-tt-btc-sua-doi-thong-tu-52-2025-tt-btc-ve-phi-quyen-vien-thong-434851-d1.html
+
+ND 169/2026/ND-CP cua Gov Provide xu phat vi pham hanh chinh trong linh vuc hai quan
+
+https://luatvietnam.vn/thue/nghi-dinh-169-2026-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-trong-linh-vuc-hai-quan-435022-d1.html
+
+TT 50/2026/TT-BTC cua MOF Amend mot so dieu cua TT 18/2026/TT-BTC ngay 05/3/2026 cua Bo truong MOF Provide ve Dossier, Procedure quan ly thue wrt ho kinh doanh, ca nhan kinh doanh
+
+https://luatvietnam.vn/thue/thong-tu-50-2026-tt-btc-sua-doi-bo-sung-quy-dinh-quan-ly-thue-cho-ho-kinh-doanh-434628-d1.html
+
+Xem them
+
+https://luatvietnam.vn/thue-phi-le-phi-4-f1.html
+
+van ban moi nhat
+
+QD 1112/QD-BGDDT cua Bo Giao duc va Dao tao ban hanh Ke hoach trien khai Chuong trinh “Ho tro hoc sinh, sinh vien khoi nghiep giai doan 2026- 2035” cua nganh Giao duc
+
+https://luatvietnam.vn/giao-duc/quyet-dinh-1112-qd-bgddt-2026-trien-khai-chuong-trinh-ho-tro-hoc-sinh-sinh-vien-khoi-nghiep-2026-2035-434246-d1.html
+
+Giao duc-Dao tao-Day nghe
+
+https://luatvietnam.vn/giao-duc-dao-tao-day-nghe-5-f1.html
+
+, 
+
+Chinh sach
+
+https://luatvietnam.vn/chinh-sach-25-f1.html
+
+QD 822/QD-TTg cua Thu tuong Gov ve viec Establish Ban Chi dao Trung uong Chuong trinh muc tieu quoc gia xay dung nong thon moi, Cut ngheo ben vung va phat trien kinh te - xa hoi vung dong bao dan toc thieu so va mien nui giai doan 2026- 2030
+
+https://luatvietnam.vn/chinh-sach/quyet-dinh-822-qd-ttg-2026-thanh-lap-ban-chi-dao-trung-uong-chuong-trinh-muc-tieu-quoc-gia-xay-dung-nong-thon-moi-434289-d1.html
+
+Chinh sach
+
+https://luatvietnam.vn/chinh-sach-25-f1.html
+
+, 
+
+Hanh chinh
+
+https://luatvietnam.vn/hanh-chinh-27-f1.html
+
+QD 823/QD-TTg cua Thu tuong Gov Approve de cuong dieu chinh Quy hoach lam nghiep quoc gia thoi ky 2021- 2030, tam nhin den nam 2050
+
+https://luatvietnam.vn/nong-nghiep/quyet-dinh-823-qd-ttg-2026-phe-duyet-dieu-chinh-quy-hoach-lam-nghiep-quoc-gia-2021-2030-434291-d1.html
+
+Nong nghiep-Lam nghiep
+
+https://luatvietnam.vn/nong-nghiep-lam-nghiep-87-f1.html
+
+QD 828/QD-TTg cua Thu tuong Gov Approve Quy hoach chung Khu kinh te ven bien Quang Yen, tinh Quang Ninh den nam 2050 Ma so thong tin quy hoach: 222613065710
+
+https://luatvietnam.vn/cong-nghiep/quyet-dinh-828-qd-ttg-2026-phe-duyet-quy-hoach-khu-kinh-te-ven-bien-quang-yen-434292-d1.html
+
+Cong nghiep
+
+https://luatvietnam.vn/cong-nghiep-15-f1.html
+
+, 
+
+Xay dung
+
+https://luatvietnam.vn/xay-dung-19-f1.html
+
+QD 826/QD-TTg cua Thu tuong Gov ve viec Approve Chuong trinh De an phat trien ung dung du lieu ve dan cu, dinh danh va xac thuc dien tu phuc vu chuyen doi so quoc gia giai doan 2026- 2030, tam nhin den nam 2035
+
+https://luatvietnam.vn/khoa-hoc/quyet-dinh-826-qd-ttg-2026-phe-duyet-phat-trien-ung-dung-du-lieu-dan-cu-va-xac-thuc-dien-tu-434293-d1.html
+
+Khoa hoc-Cong nghe
+
+https://luatvietnam.vn/khoa-hoc-cong-nghe-18-f1.html
+
+, 
+
+Hanh chinh
+
+https://luatvietnam.vn/hanh-chinh-27-f1.html
+
+, 
+
+Tu phap-Ho tich
+
+https://luatvietnam.vn/tu-phap-ho-tich-85-f1.html
+
+, 
+
+Thong tin-Truyen thong
+
+https://luatvietnam.vn/thong-tin-truyen-thong-88-f1.html
+
+Xem them
+
+https://luatvietnam.vn/van-ban-moi.html
+
+Danh muc Noi dung Consolidate
+
+Dong thoi gian
+
+(Click vao ND Consolidate de xem Noi dung tai thoi diem co VB moi ban hanh tac dong den van ban dang xem)
+
+Van ban bi tac dong thay doi noi dung
+
+21/11/2007
+
+Luat PIT 2007, so 04/2007/QH12
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2007-so-04-2007-qh12-33914-d1.html#noidungmix
+
+Hieu luc: Da biet
+
+22/11/2012
+
+Luat PIT sua doi 2012, so 26/2012/QH13
+
+https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-sua-doi-2012-so-26-2012-qh13-75403-d1.html#noidungmix
+
+Hieu luc: Da biet
+
+26/11/2014
+
+Luat Amend mot so dieu cua cac Luat ve thue nam 2014
+
+https://luatvietnam.vn/thue/luat-sua-doi-ve-thue-2014-91242-d1.html#noidungmix
+
+Hieu luc: Da biet
+
+18/01/2024
+
+LDD 2024, so 31/2024/QH15
+
+https://luatvietnam.vn/dat-dai/luat-dat-dai-2024-so-31-2024-qh15-296638-d1.html#noidungmix
+
+Hieu luc: Da biet
+
+29/11/2024
+
+Luat Amend LCK, Luat Ke toan, Luat Kiem toan doc lap, Luat Ngan sach State, Luat Quan ly, su dung tai san cong, Luat Quan ly thue, Luat PIT, Luat Du tru quoc gia, Luat Xu ly vi pham hanh chinh, so 56/2024/QH15
+
+https://luatvietnam.vn/tai-chinh/luat-sua-doi-9-luat-luat-chung-khoan-luat-ke-toan-luat-quan-ly-thue-luat-thue-thu-nhap-ca-nhan-so-56-2024-qh15-380162-d1.html#noidungmix
+
+Hieu luc: Da biet
+
+26/11/2024
+
+Luat VAT 2024, so 48/2024/QH15
+
+https://luatvietnam.vn/thue/luat-thue-gia-tri-gia-tang-2024-so-48-2024-qh15-379409-d1.html#noidungmix
+
+Hieu luc: Da biet
+
+27/06/2025
+
+Luat Khoa hoc, cong nghe va doi moi sang tao 2025, so 93/2025/QH15
+
+https://luatvietnam.vn/khoa-hoc/luat-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-2025-so-93-2025-qh15-405696-d1.html#noidungmix
+
+Hieu luc: Da biet
+
+14/06/2025
+
+Luat Cong nghiep cong nghe so 2025, so 71/2025/QH15
+
+https://luatvietnam.vn/cong-nghiep/luat-cong-nghiep-cong-nghe-so-2025-so-71-2025-qh15-405695-d1.html#noidungmix
+
+Hieu luc: Da biet
+
+Van ban huong dan
+
+29/04/2026
+
+ND 141/2026/ND-CP Amend chinh sach thue cho ho kinh doanh va ca nhan kinh doanh
+
+https://luatvietnam.vn/thue/nghi-dinh-141-2026-nd-cp-sua-doi-chinh-sach-thue-cho-ho-kinh-doanh-va-ca-nhan-kinh-doanh-433387-d1.html#noidungmix
+
+Hieu luc: Da biet
+
+05/03/2026
+
+ND 68/2026/ND-CP ve chinh sach va quan ly thue cho ho kinh doanh
+
+https://luatvietnam.vn/thue/nghi-dinh-68-2026-nd-cp-chinh-sach-va-quan-ly-thue-cho-ho-kinh-doanh-ca-nhan-427630-d1.html#noidungmix
+
+Hieu luc: Da biet
+
+Tin lien quan Luat PIT 2025
+
+Danh sach 29 Luat Effective ngay 01/7/2026
+
+https://luatvietnam.vn/tin-van-ban-moi/danh-sach-29-luat-co-hieu-luc-ngay-01-7-2026-186-109423-article.html
+
+Thu nhap chiu thue la gi? Cac khoan thu nhap chiu thue TNCN 2026
+
+https://luatvietnam.vn/thue-phi-le-phi/thu-nhap-chiu-thue-thu-nhap-ca-nhan-565-34032-article.html
+
+Diem moi cua Luat so 09/2026/QH16 ve thue TNCN, GTGT, TNDN
+
+https://luatvietnam.vn/thue-phi-le-phi/diem-moi-cua-luat-so-09-2026-qh16-565-109040-article.html
+
+Tong hop van ban huong dan Luat Thue va Luat Ke toan
+
+https://luatvietnam.vn/thue-phi-le-phi/tong-hop-van-ban-huong-dan-luat-thue-va-luat-ke-toan-565-95252-article.html
+
+Ca nhan lam affiliate dong thue bao nhieu?
+
+https://luatvietnam.vn/thue-phi-le-phi/ca-nhan-lam-affiliate-dong-thue-bao-nhieu-565-108811-article.html
+
+24 khoan thu nhap duoc mien PIT
+
+https://luatvietnam.vn/tin-phap-luat/cac-khoan-thu-nhap-duoc-mien-thue-thu-nhap-ca-nhan-230-18894-article.html
+
+Revenue ban hang online bao nhieu phai Submit PIT?
+
+https://luatvietnam.vn/thue-phi-le-phi/ban-hang-online-nop-thue-thu-nhap-ca-nhan-bao-nhieu-565-97333-article.html
+
+Danh sach cac Luat duoc ban hanh nam 2026 [Cap nhat]
+
+https://luatvietnam.vn/linh-vuc-khac/danh-sach-cac-luat-duoc-ban-hanh-nam-2026-883-108702-article.html
+
+Chinh thuc: bo nguong Revenue TaxExempt 500 trieu dong/nam cua ho kinh doanh
+
+https://luatvietnam.vn/thue-phi-le-phi/bo-nguong-doanh-thu-mien-thue-500-trieu-dong-nam-cua-ho-kinh-doanh-trong-luat-565-108491-article.html
+
+CV 2354/CT-CS: Ho kinh doanh phai Submit Dossier khai thue bang phuong thuc dien tu
+
+https://luatvietnam.vn/tin-van-ban-moi/cong-van-2354-ct-cs-ho-kinh-doanh-phai-nop-ho-so-khai-thue-bang-phuong-thuc-dien-tu-186-108442-article.html
+
+Xem them
+
+https://luatvietnam.vn/bai-viet-lien-quan/luat-thue-thu-nhap-ca-nhan-2025-422733.html
+
+Hoi dap phap luat ve Thue-Phi-Le phi
+
+Term truy thu thue la bao lau?
+
+https://luatvietnam.vn/luat-su-tu-van/thoi-han-truy-thu-thue-la-bao-lau-150946-faqs.html
+
+Hoa don lap sai thoi diem co coi la chi phi hop ly duoc tru khong?
+
+https://luatvietnam.vn/luat-su-tu-van/hoa-don-lap-sai-thoi-diem-co-coi-la-chi-phi-hop-ly-duoc-tru-khong-150918-faqs.html
+
+Tien tu thien co phai chiu thue TNCN khong?
+
+https://luatvietnam.vn/luat-su-tu-van/tien-tu-thien-co-phai-chiu-thue-tncn-khong-150631-faqs.html
+
+Co phai Submit le phi mon bai trong thoi gian Suspend kinh doanh khong?
+
+https://luatvietnam.vn/luat-su-tu-van/co-phai-nop-le-phi-mon-bai-trong-thoi-gian-tam-ngung-kinh-doanh-khong-150491-faqs.html
+
+Cong ty ung ho tien lu lut thi co duoc tru khi xac dinh thue TNDN khong?
+
+https://luatvietnam.vn/luat-su-tu-van/cong-ty-ung-ho-tien-lu-lut-thi-co-duoc-tru-khi-xac-dinh-thue-tndn-khong-150489-faqs.html
+
+Xem them
+
+https://luatvietnam.vn/luat-su-tu-van/thue-phi-le-phi-4.html
+
+Tin phap luat ve Thue-Phi-Le phi
+
+Huong dan tra cuu tinh trang TaxCode can Consolidate voi so dinh danh ca nhan
+
+https://luatvietnam.vn/thue-phi-le-phi/huong-dan-tra-cuu-tinh-trang-ma-so-thue-565-109360-article.html
+
+Thu nhap chiu thue la gi? Cac khoan thu nhap chiu thue TNCN 2026
+
+https://luatvietnam.vn/thue-phi-le-phi/thu-nhap-chiu-thue-thu-nhap-ca-nhan-565-34032-article.html
+
+Chinh sach moi ve thue Effective thang 6/2026
+
+https://luatvietnam.vn/thue-phi-le-phi/chinh-sach-moi-ve-thue-co-hieu-luc-thang-6-2026-565-109216-article.html
+
+Cach tinh SCT phai Submit 2026
+
+https://luatvietnam.vn/thue-phi-le-phi/cach-tinh-thue-tieu-thu-dac-biet-phai-nop-2026-565-109075-article.html
+
+Diem moi cua Luat so 09/2026/QH16 ve thue TNCN, GTGT, TNDN
+
+https://luatvietnam.vn/thue-phi-le-phi/diem-moi-cua-luat-so-09-2026-qh16-565-109040-article.html
+
+Xem them
+
+https://luatvietnam.vn/tin-phap-luat/thue-phi-le-phi-c565-article.html
+
+Cac Provide can biet ve Thue-Phi-Le phi
+
+MOF huong dan ve thu phi, le phi truc tuyen
+
+https://luatvietnam.vn/tin-van-ban-moi/bo-tai-chinh-huong-dan-thu-phi-le-phi-truc-tuyen-186-103826-article.html
+
+Muc thu le phi Issue the Can cuoc moi nhat
+
+https://luatvietnam.vn/thue-phi-le-phi/le-phi-cap-the-can-cuoc-cong-dan-565-24516-article.html
+
+Huong dan ghi To khai le phi truoc ba nha dat
+
+https://luatvietnam.vn/bieu-mau/huong-dan-ghi-to-khai-le-phi-truoc-ba-nha-dat-571-19585-article.html
+
+Le phi lam ho chieu la bao nhieu? [Cap nhat moi nhat]
+
+https://luatvietnam.vn/thue-phi-le-phi/le-phi-lam-ho-chieu-565-24841-article.html
+
+Cach goi chinh xac la thue mon bai hay le phi mon bai?
+
+https://luatvietnam.vn/thue-phi-le-phi/thue-mon-bai-hay-le-phi-mon-bai-565-25139-article.html
+
+Xem them
+
+https://luatvietnam.vn/phi-le-phi-2905-tag.html
+
+Tin van ban moi
+
+Bo Chinh tri yeu cau dieu chuyen bien che tu noi su dung kem hieu qua sang noi thieu hut, qua tai
+
+https://luatvietnam.vn/tin-van-ban-moi/bo-chinh-tri-yeu-cau-dieu-chuyen-bien-che-tu-noi-su-dung-kem-hieu-qua-sang-noi-thieu-hut-qua-tai-186-109565-article.html
+
+Bo Khoa hoc va Cong nghe yeu cau kiem tra toan dien chat luong xang sinh hoc E10
+
+https://luatvietnam.vn/tin-van-ban-moi/bo-khoa-hoc-va-cong-nghe-yeu-cau-kiem-tra-toan-dien-chat-luong-xang-sinh-hoc-e10-186-109563-article.html
+
+Thuyen chuyen giao vien tai TPHCM: Chua du 3 nam cong tac chua duoc chuyen truong
+
+https://luatvietnam.vn/tin-van-ban-moi/tphcm-huong-dan-ve-thuyen-chuyen-giao-vien-chua-du-3-nam-cong-tac-chua-duoc-chuyen-truong-186-109557-article.html
+
+QD 423/QD-BVHTTDL: Canh bao tin gia tren mang phai gan dau gach cheo mau do
+
+https://luatvietnam.vn/tin-van-ban-moi/canh-bao-tin-gia-tren-mang-phai-gan-gach-cheo-mau-do-186-109556-article.html
+
+Tu 01/8/2026, khong tiem phong Dai cho cho, meo bi phat den 2 trieu dong
+
+https://luatvietnam.vn/tin-van-ban-moi/tu-01-8-2026-khong-tiem-phong-dai-cho-cho-meo-bi-phat-den-2-trieu-dong-186-109555-article.html
+
+Xem them
+
+https://luatvietnam.vn/tin-van-ban-moi-c186-article.html
+
+Gioi thieu
+
+Loi gioi thieu
+
+https://luatvietnam.vn/gioi-thieu.html
+
+Lich su phat trien
+
+https://luatvietnam.vn/gioi-thieu.html#lichsuphattrien
+
+Profile Tra cuu van ban
+
+https://cms.luatvietnam.vn/uploaded/others/2023/08/29/profile_luatvietnam_8.8.2023_2908150600.pdf
+
+Lien he
+
+https://luatvietnam.vn/lien-he.html
+
+Dich vu
+
+Tra cuu van ban
+
+https://luatvietnam.vn/dich-vu.html
+
+Phan tich van ban
+
+https://luatvietnam.vn/dich-vu/phan-tich-van-ban.html
+
+Phap ly Co
+
+https://luatvietnam.vn/dich-vu-phap-ly-doanh-nghiep.html
+
+Dich vu dich thuat
+
+https://luatvietnam.vn/dich-vu-dich-thuat.html
+
+Dich vu noi dung
+
+https://luatvietnam.vn/dich-vu-noi-dung.html
+
+Tong dai tu van
+
+https://luatvietnam.vn/dich-vu-tong-dai-tu-van.html
+
+Chinh sach
+
+Bang gia phan mem
+
+https://luatvietnam.vn/chinh-sach/bang-gia-dich-vu-519-12076-article.html
+
+Hinh thuc thanh toan
+
+https://luatvietnam.vn/huong-dan/thue-bao-thanh-toan.html
+
+Quy uoc su dung
+
+https://luatvietnam.vn/quy-uoc-chung-su-dung-website-luat-viet-nam-519-12078-article.html
+
+Chinh sach bao mat
+
+https://luatvietnam.vn/chinh-sach/chinh-sach-bao-mat-519-12079-article.html
+
+Chinh sach bao ve du lieu ca nhan
+
+https://luatvietnam.vn/chinh-sach/chinh-sach-bao-ve-du-lieu-ca-nhan-519-98584-article.html
+
+Notify hop tac
+
+https://luatvietnam.vn/chinh-sach/thong-bao-ve-viec-hop-tac-kinh-doanh-giua-incom-va-luatvietnam-519-23137-article.html
+
+Ban quyen © 2000-2026 boi LuatVietnam - Member INCOM Communications ., JSC
+
+License thiet lap trang Thong tin dien tu tong hop so: 692/GP-TTDT Issue ngay 29/10/2010 boi
+
+So TT-TT Ha Noi, thay the License so: 322/GP - BC, ngay 26/07/2007, Issue boi Bo Thong tin va Truyen thong
+
+Chung nhan ban quyen tac gia so 280/2009/QTG ngay 16/02/2009, Issue boi Bo Van hoa - The thao - Du lich
+
+Co quan chu quan: JSC Truyen thong Luat Viet Nam. Chiu trach nhiem: Ong Tran Van Tri
+
+Ho tro ve dich vu:
+
+ 
+
+0938 36 1919
+
+Ho tro giai dap phap luat:
+
+ 
+
+1900 6192
+
+tel:19006192
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Tai ung dung luatvietnam
+
+ 
+
+ 
+
+ 
+
+Quet ma QR code de cai dat
+
+Tru so: Tang 3, Toa nha IC, 82 Duy Tan, P.Cau Giay, TP.Ha Noi
+
+VPDD: 648 Nguyen Kiem, Phuong Duc Nhuan, TP. Ho Chi Minh
+
+Dien thoai: 0938 36 1919 - Email: cskh@luatvietnam.vn
+
+Lien he quang cao; quyen tac gia va cac quyen lien quan: thuybt@incom.vn
+
+Van Ban Phap Luat
+
+https://luatvietnam.vn/
+
+ | 
+
+LDN
+
+https://luatvietnam.vn/doanh-nghiep/luat-68-2014-qh13-quoc-hoi-91359-d1.html
+
+ | 
+
+LDD
+
+https://luatvietnam.vn/dat-dai/luat-45-2013-qh13-quoc-hoi-83386-d1.html
+
+ | 
+
+Luat Hinh su 2015
+
+https://luatvietnam.vn/hinh-su/luat-100-2015-qh13-quoc-hoi-101324-d1.html
+
+ 
+
+Trang chu
+
+https://luatvietnam.vn/ban-an/
+
+Ve LuatVietnam
+
+https://luatvietnam.vn/
+
+CHINH SACH BAO VE DU LIEU CA NHAN
+
+ 
+
+Yeu cau ho tro
+
+Chu thich mau chi dan
+
+Chu thich mau chi dan:
+
+Cac noi dung cua VB nay duoc VB khac thay doi, huong dan se duoc lam noi bat bang cac mau sac:
+
+Amend, dinh chinh
+
+Thay the
+
+Huong dan
+
+Bai bo
+
+Bai bo cum tu
+
+Binh luan
+
+Click vao noi dung duoc boi mau de xem chi tiet.
+
+×

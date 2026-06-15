@@ -1,0 +1,48 @@
+LUẬT PIT
+
+Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được Amend một số điều theo Resolution số 203/2025/QH15;
+
+NA ban hành Luật PIT.
+
+Chương I NHỮNG Provide CHUNG
+
+Điều 1. Phạm vi điều chỉnh
+Luật này Provide về người Submit thuế, thu nhập chịu thuế, thu nhập được TaxExempt, TaxRed và căn cứ tính PIT.
+
+Điều 2. Người Submit thuế
+1. Người Submit PIT là cá nhân cư trú có thu nhập chịu thuế Provide tại Điều 3 của Luật này phát sinh trong và ngoài lãnh thổ Việt Nam và cá nhân không cư trú có thu nhập chịu thuế Provide tại Điều 3 của Luật này phát sinh trong lãnh thổ Việt Nam.
+2. Cá nhân cư trú là người Meet một trong các điều kiện sau đây:
+a) Có mặt tại Việt Nam từ 183 ngày trở lên tính trong 01 năm dương lịch hoặc tính theo 12 tháng liên tục kể từ ngày đầu tiên có mặt tại Việt Nam;
+b) Có nơi ở thường xuyên tại Việt Nam, bao gồm có nơi ở Register thường trú hoặc có nhà thuê để ở tại Việt Nam theo Contract thuê có Term.
+3. Cá nhân không cư trú là người không Meet điều kiện Provide tại khoản 2 Điều này.
+4. Gov Provide chi tiết Điều này.
+
+Điều 7. PIT wrt thu nhập từ kinh doanh
+1. Cá nhân cư trú có hoạt động sản xuất, kinh doanh có mức Revenue năm từ 500 triệu đồng trở xuống không phải Submit PIT.
+2. PIT wrt thu nhập từ kinh doanh của cá nhân cư trú có Revenue năm trên mức Provide tại khoản 1 Điều này được xác định bằng thu nhập tính thuế nhân với TaxRate. Trong đó:
+b) Cá nhân kinh doanh có Revenue năm trên mức Provide tại khoản 1 Điều này đến 03 tỷ đồng: TaxRate 15%;
+c) Cá nhân kinh doanh có Revenue năm trên 03 tỷ đồng đến 50 tỷ đồng: TaxRate 17%;
+d) Cá nhân kinh doanh có Revenue năm trên 50 tỷ đồng: TaxRate 20%.
+
+Điều 9. Biểu thuế luỹ tiến từng phần
+Bậc 1: Đến 120 triệu đồng/năm (đến 10 triệu đồng/tháng): TaxRate 5%
+Bậc 2: Trên 120 đến 360 triệu đồng/năm (trên 10 đến 30 triệu/tháng): TaxRate 10%
+Bậc 3: Trên 360 đến 720 triệu đồng/năm (trên 30 đến 60 triệu/tháng): TaxRate 20%
+Bậc 4: Trên 720 đến 1.200 triệu đồng/năm (trên 60 đến 100 triệu/tháng): TaxRate 30%
+Bậc 5: Trên 1.200 triệu đồng/năm (trên 100 triệu/tháng): TaxRate 35%
+
+Điều 10. Cut trừ gia cảnh
+a) Mức Cut trừ wrt người Submit thuế là 15,5 triệu đồng/tháng (186 triệu đồng/năm);
+b) Mức Cut trừ wrt mỗi người phụ thuộc là 6,2 triệu đồng/tháng.
+
+Điều 12. PIT wrt thu nhập từ đầu tư vốn
+1. Thuế wrt thu nhập từ đầu tư vốn của cá nhân cư trú được xác định bằng thu nhập tính thuế nhân với TaxRate 5%.
+
+Điều 13. PIT wrt thu nhập từ chuyển nhượng vốn
+1. PIT wrt thu nhập từ chuyển nhượng vốn của cá nhân cư trú được xác định bằng thu nhập tính thuế nhân với TaxRate 20% theo từng lần chuyển nhượng. Trường hợp không xác định giá mua thì thuế được xác định bằng giá chuyển nhượng nhân với TaxRate 2%.
+2. PIT wrt thu nhập từ chuyển nhượng chứng khoán được xác định bằng giá chuyển nhượng nhân với TaxRate 0,1% theo từng lần chuyển nhượng.
+
+Điều 5. Các trường hợp TaxExempt, TaxRed khác
+2. Miễn PIT trong Term 05 năm wrt thu nhập từ tiền lương, tiền công của cá nhân là nhân lực công nghiệp công nghệ số chất lượng cao.
+4. Miễn PIT wrt chuyển nhượng chứng chỉ quỹ mở Establish theo Provide của SecLaw được nắm giữ từ 02 năm trở lên kể từ ngày mua.
+5. Cut 50% PIT wrt lợi tức của Inv cá nhân được chia từ quỹ đầu tư chứng khoán, quỹ đầu tư bất động sản Establish theo Provide của LCK trong Term do Gov Provide.

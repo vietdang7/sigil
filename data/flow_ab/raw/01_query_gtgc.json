@@ -1,0 +1,150 @@
+{
+  "answer": "**Đối với bản thân người nộp thuế:** Mức giảm trừ gia cảnh năm 2026 là **15,5 triệu đồng/tháng** (tương đương **186 triệu đồng/năm**) [1-3].\n\n**Đối với mỗi người phụ thuộc:** Mức giảm trừ gia cảnh năm 2026 là **6,2 triệu đồng/tháng** (tương đương **74,4 triệu đồng/năm**) [1-3].\n\n**Căn cứ pháp lý:**\n*   **Điều 1 Nghị quyết số 110/2025/UBTVQH15** của Ủy ban Thường vụ Quốc hội về điều chỉnh mức giảm trừ gia cảnh của thuế thu nhập cá nhân [2, 4].\n*   **Khoản 1 Điều 10 Luật Thuế thu nhập cá nhân số 109/2025/QH15** (do Quốc hội thông qua ngày 10/12/2025) [5-7].\n\n**Thời điểm áp dụng:**\n*   Mức giảm trừ gia cảnh mới này chính thức có hiệu lực từ **ngày 01/01/2026** và **áp dụng từ kỳ tính thuế năm 2026** [3, 4, 8].\n*   *Lưu ý thêm về hiệu lực của Luật:* Theo **Khoản 1 và Khoản 2 Điều 29 (Điều khoản thi hành) Luật Thuế thu nhập cá nhân số 109/2025/QH15**, Luật này có hiệu lực thi hành chung từ ngày 01/07/2026, tuy nhiên, **các quy định liên quan đến thu nhập từ kinh doanh, từ tiền lương, tiền công của cá nhân cư trú sẽ được áp dụng ngay từ kỳ tính thuế năm 2026** [9-12]. Do đó, người lao động sẽ được hưởng mức giảm trừ mới ngay từ đầu năm 2026. \n\n**Ý nghĩa của việc điều chỉnh:**\n*   Mức giảm trừ mới này **tăng khoảng 40%** so với quy định cũ áp dụng trong năm 2025 (11 triệu đồng/tháng cho bản thân và 4,4 triệu đồng/tháng cho người phụ thuộc) [2, 3]. \n*   Việc điều chỉnh mức giảm trừ nhằm phản ánh đúng sự biến động của giá cả, lạm phát và chi phí sinh hoạt, giúp giảm bớt gánh nặng thuế cho người lao động [8, 13, 14]. \n*   **Ngưỡng thu nhập chưa phải nộp thuế (sau khi trừ các khoản bảo hiểm bắt buộc) được nâng lên đáng kể:** Cá nhân không có người phụ thuộc thì thu nhập trên **15,5 triệu đồng/tháng** mới phải nộp thuế. Nếu có 1 người phụ thuộc, ngưỡng chịu thuế tăng lên **21,7 triệu đồng/tháng**; và nếu có 2 người phụ thuộc là **27,9 triệu đồng/tháng** [15, 16].",
+  "conversation_id": "e737e4d5-ea4d-48db-ab9b-15fba44adf2e",
+  "sources_used": [
+    "14ba7325-a0b8-45ec-be6d-6c5909b73c3f",
+    "8d634e89-4cf1-4382-9e58-64ff646e1b4c",
+    "b0ab1a9a-73ba-491e-8897-83305838c901",
+    "2c70eb7b-886b-4c49-b84a-a1f7d41ea707",
+    "c693ed43-716e-407b-a855-9716ee6f31ea",
+    "528e38b0-ac25-4bdc-a495-fcf923578cc2",
+    "385e1d04-afda-45ac-bf53-6299ea2e2c0f",
+    "ec84071b-4c41-4f36-9d0f-e1358e308bc7",
+    "c1bbe508-f7a9-4ab1-856c-4e083f548353"
+  ],
+  "citations": {
+    "1": "14ba7325-a0b8-45ec-be6d-6c5909b73c3f",
+    "2": "8d634e89-4cf1-4382-9e58-64ff646e1b4c",
+    "3": "b0ab1a9a-73ba-491e-8897-83305838c901",
+    "4": "2c70eb7b-886b-4c49-b84a-a1f7d41ea707",
+    "5": "c693ed43-716e-407b-a855-9716ee6f31ea",
+    "6": "2c70eb7b-886b-4c49-b84a-a1f7d41ea707",
+    "7": "528e38b0-ac25-4bdc-a495-fcf923578cc2",
+    "8": "2c70eb7b-886b-4c49-b84a-a1f7d41ea707",
+    "9": "8d634e89-4cf1-4382-9e58-64ff646e1b4c",
+    "10": "c693ed43-716e-407b-a855-9716ee6f31ea",
+    "11": "385e1d04-afda-45ac-bf53-6299ea2e2c0f",
+    "12": "2c70eb7b-886b-4c49-b84a-a1f7d41ea707",
+    "13": "385e1d04-afda-45ac-bf53-6299ea2e2c0f",
+    "14": "ec84071b-4c41-4f36-9d0f-e1358e308bc7",
+    "15": "8d634e89-4cf1-4382-9e58-64ff646e1b4c",
+    "16": "c1bbe508-f7a9-4ab1-856c-4e083f548353"
+  },
+  "references": [
+    {
+      "source_id": "14ba7325-a0b8-45ec-be6d-6c5909b73c3f",
+      "citation_number": 1,
+      "cited_text": "1. Mức giảm trừ gia cảnh 2026 ** là bao nhiêu?** Giảm trừ gia cảnh là số tiền được trừ vào thu nhập chịu thuế thu nhập cá nhân trước khi tính thuế đối với thu nhập từ tiền lương, tiền công của người nộp thuế là cá nhân cư trú Mức giảm trừ gia cảnh từ ngày 01/01/2026 áp dụng theo Nghị quyết 110/2025/UBTVQH15 như sau: - Mức giảm trừ đối với đối tượng nộp thuế là 15,5 triệu đồng/tháng (186 triệu đồng/năm); - Mức giảm trừ đối với mỗi người phụ thuộc là 6,2 triệu đồng/tháng. Lưu ý: Người nộp thuế chỉ được tính giảm trừ cho người phụ thuộc nếu người nộp thuế đã đăng ký thuế và được cấp mã số thuế. Nói cách khác, ngay cả khi có đối tượng người phụ thuộc nhưng không đăng ký thì không được giảm trừ."
+    },
+    {
+      "source_id": "8d634e89-4cf1-4382-9e58-64ff646e1b4c",
+      "citation_number": 2,
+      "cited_text": "Theo Điều 1, Nghị quyết số 110/2025/UBTVQH15 , kể từ kỳ tính thuế năm 2026, mức giảm trừ gia cảnh khi tính thuế thu nhập cá nhân được điều chỉnh tăng đáng kể so với trước đây: Đối với bản thân người nộp thuế, mức giảm trừ gia cảnh tăng từ 11 triệu đồng/tháng lên 15,5 triệu đồng/tháng, tương đương 186 triệu đồng/năm. Đối với mỗi người phụ thuộc, mức giảm trừ tăng từ 4,4 triệu đồng/tháng lên 6,2 triệu đồng/tháng/người. Như vậy, mức giảm trừ gia cảnh mới tăng khoảng 40%, giúp giảm đáng kể số thuế TNCN phải nộp của người lao động từ năm 2026."
+    },
+    {
+      "source_id": "b0ab1a9a-73ba-491e-8897-83305838c901",
+      "citation_number": 3,
+      "cited_text": "Mức giảm trừ gia cảnh 2026 Bắt đầu từ ngày 01/01/2026, mức giảm trừ gia cảnh mới chính thức được áp dụng theo Nghị quyết 110/2025/UBTVQH15. Đây là sự điều chỉnh quan trọng nhằm phù hợp với biến động giá cả và mức sống hiện nay. Theo đó, mức giảm trừ gia cảnh hiện nay (áp dụng cho thu nhập từ 2026) được quy định như sau: Mức giảm trừ đối với đối tượng nộp thuế: 15,5 triệu đồng/tháng (186 triệu đồng/năm). Mức giảm trừ đối với mỗi người phụ thuộc: 6,2 triệu đồng/tháng (74,4 triệu đồng/năm). Như vậy, so với năm 2025, mức giảm trừ cho bản thân đã tăng 4,5 triệu đồng/tháng và mức giảm trừ gia cảnh người phụ thuộc tăng 1,8 triệu đồng/tháng. Điều này đồng nghĩa với việc người lao động sẽ phải đóng thuế ít hơn hoặc không phải đóng thuế nếu thu nhập chưa vượt qua ngưỡng giảm trừ mới."
+    },
+    {
+      "source_id": "2c70eb7b-886b-4c49-b84a-a1f7d41ea707",
+      "citation_number": 4,
+      "cited_text": "Căn cứ vào Nghị quyết 110/2025/UBTVQH15 về điều chỉnh mức giảm trừ gia cảnh của thuế thu nhập cá nhân thì: Điều 1. Mức giảm trừ gia cảnh của thuế thu nhập cá nhân Điều chỉnh mức giảm trừ gia cảnh quy định tại khoản 1 Điều 19 của Luật Thuế thu nhập cá nhân như sau: a) Mức giảm trừ đối với đối tượng nộp thuế là 15,5 triệu đồng/tháng (186 triệu đồng/năm); b) Mức giảm trừ đối với mỗi người phụ thuộc là 6,2 triệu đồng/tháng. Điều 2. Hiệu lực thi hành Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026 và áp dụng từ kỳ tính thuế năm 2026."
+    },
+    {
+      "source_id": "c693ed43-716e-407b-a855-9716ee6f31ea",
+      "citation_number": 5,
+      "cited_text": "Đang theo dõi Điều 10. Giảm trừ gia cảnh Đang theo dõi Giảm trừ gia cảnh là số tiền được trừ vào thu nhập chịu thuế trước khi tính thuế đối với thu nhập từ tiền lương, tiền công của người nộp thuế là cá nhân cư trú. Giảm trừ gia cảnh gồm: Đang theo dõi a) Mức giảm trừ đối với người nộp thuế là 15,5 triệu đồng/tháng (186 triệu đồng/năm); Đang theo dõi b) Mức giảm trừ đối với mỗi người phụ thuộc là 6,2 triệu đồng/tháng. Đang theo dõi Căn cứ biến động của giá cả, thu nhập, Chính phủ trình Ủy ban Thường vụ Quốc hội quy định mức giảm trừ gia cảnh quy định tại khoản 1 Điều này phù hợp với tình hình kinh tế - xã hội trong từng thời kỳ."
+    },
+    {
+      "source_id": "2c70eb7b-886b-4c49-b84a-a1f7d41ea707",
+      "citation_number": 6,
+      "cited_text": "Căn cứ vào Luật Thuế thu nhập cá nhân số 109/2025/QH15 ngày 10/12/2025 thì: Điều 10. Giảm trừ gia cảnh Giảm trừ gia cảnh là số tiền được trừ vào thu nhập chịu thuế trước khi tính thuế đối với thu nhập từ tiền lương, tiền công của người nộp thuế là cá nhân cư trú. Giảm trừ gia cảnh gồm: a) Mức giảm trừ đối với người nộp thuế là 15,5 triệu đồng/tháng (186 triệu đồng/năm); b) Mức giảm trừ đối với mỗi người phụ thuộc là 6,2 triệu đồng/tháng. Căn cứ biến động của giá cả, thu nhập, Chính phủ trình Ủy ban Thường vụ Quốc hội quy định mức giảm trừ gia cảnh quy định tại khoản 1 Điều này phù hợp với tình hình kinh tế - xã hội trong từng thời kỳ. Việc xác định mức giảm trừ gia cảnh đối với người phụ thuộc thực hiện theo nguyên tắc mỗi người phụ thuộc chỉ được tính giảm trừ một lần vào một người nộp thuế. Người phụ thuộc là người mà người nộp thuế có trách nhiệm nuôi dưỡng, bao gồm:"
+    },
+    {
+      "source_id": "528e38b0-ac25-4bdc-a495-fcf923578cc2",
+      "citation_number": 7,
+      "cited_text": "Quy định giảm trừ gia cảnh trong thuế thu nhập cá nhân 31/03/2026 07:29 Chia sẻ (Chinhphu.vn) - Luật Thuế thu nhập cá nhân số 109/2025/QH15 trong đó quy định giảm trừ gia cảnh. Giảm trừ gia cảnh (Điều 10) được quy định như sau: Giảm trừ gia cảnh là số tiền được trừ vào thu nhập chịu thuế trước khi tính thuế đối với thu nhập từ tiền lương, tiền công của người nộp thuế là cá nhân cư trú. Giảm trừ gia cảnh gồm: a) Mức giảm trừ đối với người nộp thuế là 15,5 triệu đồng/tháng (186 triệu đồng/năm); b) Mức giảm trừ đối với mỗi người phụ thuộc là 6,2 triệu đồng/tháng."
+    },
+    {
+      "source_id": "2c70eb7b-886b-4c49-b84a-a1f7d41ea707",
+      "citation_number": 8,
+      "cited_text": "- Kể từ kỳ tính thuế năm 2026 (từ ngày 01/01/2026), mức giảm trừ gia cảnh được điều chỉnh theo Nghị quyết số 110/2025/UBTVQH15 của Ủy ban Thường vụ Quốc hội, thay thế quy định hiện hành tại Nghị quyết số 954/2020/UBTVQH14. Theo đó, mức giảm trừ gia cảnh mới được quy định như sau: + Mức giảm trừ đối với người nộp thuế là 15,5 triệu đồng/tháng (tương đương 186 triệu đồng/năm). + Mức giảm trừ đối với mỗi người phụ thuộc là 6,2 triệu đồng/tháng. Việc điều chỉnh mức giảm trừ gia cảnh này có hiệu lực từ ngày 01/01/2026 và được áp dụng cho kỳ tính thuế năm 2026, giúp tăng ngưỡng thu nhập được miễn thuế và giảm bớt nghĩa vụ thuế của người nộp thuế trong bối cảnh chi phí sinh hoạt và thu nhập bình quân tăng lên."
+    },
+    {
+      "source_id": "8d634e89-4cf1-4382-9e58-64ff646e1b4c",
+      "citation_number": 9,
+      "cited_text": "(Mức thu nhập trên được xác định sau khi đã trừ các khoản được miễn, giảm và các chi phí hợp lệ theo quy định pháp luật thuế TNCN.) 2. Cách tính thuế TNCN năm 2026 theo mức giảm trừ gia cảnh mới Hướng dẫn tính thuế TNCN. Cùng với việc điều chỉnh mức giảm trừ gia cảnh từ kỳ tính thuế năm 2026, Luật Thuế thu nhập cá nhân 2025 được ban hành và có hiệu lực từ 01/7/2026. Tuy nhiên, quy định về thu nhập từ tiền lương, tiền công để tính thuế TNCN được áp dụng ngay từ 01/01/2026, làm căn cứ tính thuế cho cả năm."
+    },
+    {
+      "source_id": "c693ed43-716e-407b-a855-9716ee6f31ea",
+      "citation_number": 10,
+      "cited_text": "Đang theo dõi Điều 29. Hiệu lực thi hành Đang theo dõi Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này. Đang theo dõi Các quy định liên quan đến thu nhập từ kinh doanh, từ tiền lương, tiền công của cá nhân cư trú áp dụng từ kỳ tính thuế năm 2026. Đang theo dõi Luật Thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 , Luật số 71/2014/QH13 , Luật số 31/2024/QH15 , Luật số 43/2024/QH15, Luật số 48/2024/QH15 , Luật số 56/2025/QH15 , Luật số 71/2025/QH15 và Luật số 93/2025/QH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành; riêng các quy định liên quan đến thu nhập từ kinh doanh, từ tiền lương, tiền công của cá nhân cư trú hết hiệu lực thi hành từ kỳ tính thuế năm 2026."
+    },
+    {
+      "source_id": "385e1d04-afda-45ac-bf53-6299ea2e2c0f",
+      "citation_number": 11,
+      "cited_text": "Chương IV ĐIỀU KHOẢN THI HÀNH Điều 29. Điều khoản thi hành Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026, trừ quy định tại khoản 2 Điều này. Các quy định liên quan đến thu nhập từ kinh doanh, từ tiền lương, tiền công của cá nhân cư trú áp dụng từ kỳ tính thuế năm 2026. Luật Thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật số 71/2014/QH13, Luật số 31/2024/QH15, Luật số 48/2024/QH15, Luật số 56/2025/QH15, Luật số 71/2025/QH15, Luật số 93/2025/QH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành; riêng các quy định liên quan đến thu nhập từ kinh doanh, từ tiền lương, tiền công của cá nhân cư trú hết hiệu lực thi hành từ kỳ tính thuế năm 2026. Trường hợp có quy định khác nhau về ưu đãi thuế giữa Luật này với Luật Thủ đô, nghị quyết của Quốc hội và giải pháp quy định tại điểm h khoản 8 Điều 10 của Luật Tổ chức Chính phủ thì áp dụng theo Luật Thủ đô, nghị quyết của Quốc hội và giải pháp quy định tại điểm h khoản 8 Điều 10 của Luật Tổ chức Chính phủ. Trường hợp quy định tại Luật này ưu đãi hơn thì người nộp thuế được lựa chọn áp dụng mức ưu đãi có lợi nhất."
+    },
+    {
+      "source_id": "2c70eb7b-886b-4c49-b84a-a1f7d41ea707",
+      "citation_number": 12,
+      "cited_text": "a) Con chưa thành niên; con là người mất năng lực hành vi dân sự, người khuyết tật, không có khả năng lao động; b) Các cá nhân không có thu nhập hoặc có thu nhập không vượt quá mức do Bộ trưởng Bộ Tài chính quy định, bao gồm con thành niên đang học đại học, cao đẳng, trung học chuyên nghiệp hoặc học nghề; vợ hoặc chồng không có khả năng lao động; bố, mẹ đã hết tuổi lao động hoặc không có khả năng lao động; những người khác không nơi nương tựa mà người nộp thuế phải trực tiếp nuôi dưỡng. Điều 29. Điều khoản thi hành"
+    },
+    {
+      "source_id": "385e1d04-afda-45ac-bf53-6299ea2e2c0f",
+      "citation_number": 13,
+      "cited_text": "– Các mức giảm trừ gia cảnh cũ—11 triệu đồng/tháng cho bản thân người nộp thuế và 4,4 triệu đồng/tháng cho mỗi người phụ thuộc (áp dụng từ năm 2020 theo Nghị quyết 954/2020/UBTVQH14) – đã dần trở nên lạc hậu so với chi phí sinh hoạt thực tế tại các đô thị lớn như Hà Nội và TP.HCM. Một gia đình trung lưu điển hình với hai con nhỏ, dù thu nhập danh nghĩa tăng lên, nhưng thu nhập khả dụng thực tế sau khi trừ đi lạm phát lại không tăng tương ứng, trong khi gánh nặng thuế lại tăng do hiệu ứng “trượt bậc thuế” (bracket creep) của biểu thuế 7 bậc dày đặc cũ."
+    },
+    {
+      "source_id": "ec84071b-4c41-4f36-9d0f-e1358e308bc7",
+      "citation_number": 14,
+      "cited_text": "Theo tính toán của Bộ Tài chính, phương án điều chỉnh này sẽ khiến ngân sách nhà nước giảm thu khoảng 21.000 tỷ đồng mỗi năm. Tuy nhiên, Chính phủ cho rằng điều này là cần thiết để giảm bớt nghĩa vụ thuế trong bối cảnh chi phí sinh hoạt tăng cao và thu nhập thực tế của người dân bị bào mòn bởi lạm phát. Mức giảm trừ đối với người nộp thuế sẽ tăng từ 11 triệu đồng lên 15,5 triệu đồng/tháng, còn mức giảm trừ với mỗi người phụ thuộc sẽ nâng từ 4,4 triệu đồng lên 6,2 triệu đồng/tháng. Trình bày tờ trình trước Quốc hội, Thứ trưởng Bộ Tài chính Nguyễn Đức Chi cho biết Chính phủ đã đề xuất hai phương án."
+    },
+    {
+      "source_id": "8d634e89-4cf1-4382-9e58-64ff646e1b4c",
+      "citation_number": 15,
+      "cited_text": "Lưu ý, khi xác định thu nhập chịu thuế, người nộp thuế còn được trừ các khoản hợp pháp như: tiền đóng bảo hiểm bắt buộc, quỹ hưu trí tự nguyện, các khoản từ thiện – nhân đạo – khuyến học, cùng các khoản thu nhập được miễn thuế hoặc không tính thuế TNCN theo quy định. Thu nhập phải nộp thuế TNCN theo mức giảm trừ gia cảnh mới (tham khảo) <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Số người phụ thuộc",
+            "Thu nhập từ tiền lương, tiền công/tháng",
+            "Thu nhập từ tiền lương, tiền công/năm"
+          ],
+          [
+            "Không có",
+            "Trên 15,5 triệu đồng",
+            "Trên 186 triệu đồng"
+          ],
+          [
+            "01 người",
+            "Trên 21,7 triệu đồng",
+            "Trên 260,4 triệu đồng"
+          ],
+          [
+            "02 người",
+            "Trên 27,9 triệu đồng",
+            "Trên 334,8 triệu đồng"
+          ],
+          [
+            "03 người",
+            "Trên 34,1 triệu đồng",
+            "Trên 409,2 triệu đồng"
+          ],
+          [
+            "04 người",
+            "Trên 40,3 triệu đồng",
+            "Trên 483,6 triệu đồng"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "c1bbe508-f7a9-4ab1-856c-4e083f548353",
+      "citation_number": 16,
+      "cited_text": "Giảm trừ cho bản thân: 15,5 triệu đồng/tháng (tương đương 186 triệu đồng/năm), tăng 4,5 triệu đồng/tháng so với mức cũ 11 triệu đồng. Giảm trừ cho mỗi người phụ thuộc: 6,2 triệu đồng/tháng (tương đương 74,4 triệu đồng/năm), tăng 1,8 triệu đồng/tháng so với mức cũ 4,4 triệu đồng. Với mức giảm trừ mới này, ngưỡng thu nhập không phải nộp thuế từ tiền lương, tiền công cũng được nâng lên đáng kể: Không có người phụ thuộc: thu nhập trên 15,5 triệu đồng/tháng mới phải nộp thuế. Có 1 người phụ thuộc: thu nhập trên 21,7 triệu đồng/tháng mới phải nộp thuế. Có 2 người phụ thuộc: thu nhập trên 27,9 triệu đồng/tháng mới phải nộp thuế."
+    }
+  ]
+}

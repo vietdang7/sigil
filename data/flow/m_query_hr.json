@@ -1,0 +1,1 @@
+{"hop": "query_envelope.json", "tool": "headroom", "raw_tok": 3060, "comp_tok": 2676, "saved_tok": 384, "saved_pct": 12.5, "transforms": ["router:smart_crusher:0.78"]}

@@ -1,0 +1,719 @@
+⠇ Waiting for research to complete...
+
+Research Status:
+  Status: completed
+  Task ID: 778668c8-a616-4651-a4fb-661ce52536ee
+  Sources found: 47
+
+Report:
+# Cải Cách Toàn Diện Thuế Thu Nhập Cá Nhân Năm 2026 tại Việt Nam: Phân Tích 
+Chuyên Sâu Mức Giảm Trừ Gia Cảnh, Điều Kiện Người Phụ Thuộc và Tác Động Thực Thi
+Theo Luật Số 109/2025/QH15
+
+Hệ thống pháp luật thuế thu nhập cá nhân (TNCN) tại Việt Nam đang trải qua một 
+đợt tái cấu trúc mang tính bước ngoặt dưới tác động của Luật Thuế thu nhập cá 
+nhân số 109/2025/QH15, được Quốc hội thông qua vào ngày 10 tháng 12 năm 2025.[1,
+2] Sự ra đời của đạo luật này thay thế cho khuôn khổ pháp lý cũ từ năm 2007, 
+thiết lập một cơ chế điều tiết thu nhập hiện đại, đồng bộ với bối cảnh kinh tế 
+số và định hướng phát triển nguồn nhân lực chất lượng cao của quốc gia.[2, 3, 4]
+
+Mặc dù Luật số 109/2025/QH15 có hiệu lực thi hành chung từ ngày 1 tháng 7 năm 
+2026, các quy định liên quan đến thu nhập từ hoạt động sản xuất, kinh doanh và 
+thu nhập từ tiền lương, tiền công của cá nhân cư trú đã được cho phép áp dụng 
+hồi tố ngay từ kỳ tính thuế năm 2026, tức bắt đầu từ ngày 1 tháng 1 năm 2026.[2,
+5, 6] Sự điều chỉnh linh hoạt này nhằm đảm bảo quyền lợi trực tiếp cho người lao
+động xuyên suốt năm tài chính, đồng thời tạo tiền đề cho các doanh nghiệp chủ 
+động chuyển đổi hệ thống tính lương và kê khai thuế.[1, 7]
+
+---
+
+## Cải Cách Mức Giảm Trừ Gia Cảnh và Nới Rộng Vùng An Toàn Thuế
+
+Sự điều chỉnh mức giảm trừ gia cảnh trong đợt cải cách này được luật hóa từ Nghị
+quyết số 110/2025/UBTVQH15 của Ủy ban Thường vụ Quốc hội ban hành ngày 17 tháng 
+10 năm 2025.[8, 9, 10] Đây là phản ứng chính sách cần thiết nhằm phản ánh đúng 
+sự biến động của chỉ số giá tiêu dùng, mức sống thực tế tăng lên của người dân 
+và áp lực chi phí sinh hoạt tích lũy trong giai đoạn vĩ mô 2020–2025.[11, 12] 
+
+### So Sánh Mức Giảm Trừ Gia Cảnh Cũ và Mới
+
+Mức giảm trừ gia cảnh mới đã tăng gần 41% so với các quy định trước đó, giúp 
+giảm đáng kể nghĩa vụ thuế trực thu đối với đa số tầng lớp lao động.[6, 12, 13]
+
+| Chỉ Tiêu Giảm Trừ Gia Cảnh | Mức Cũ (Áp dụng đến hết kỳ tính thuế 2025) [6] | 
+Mức Mới (Áp dụng từ kỳ tính thuế 2026) [6, 14, 15] | Biên Độ Tăng Trưởng Thực Tế
+[6, 12] |
+| :--- | :--- | :--- | :--- |
+| **Bản thân người nộp thuế** | 11,0 triệu VND/tháng (132 triệu VND/năm) | 15,5 
+triệu VND/tháng (186 triệu VND/năm) | Tăng 4,5 triệu VND/tháng (~40,9%) |
+| **Mỗi người phụ thuộc** | 4,4 triệu VND/tháng (52,8 triệu VND/năm) | 6,2 triệu
+VND/tháng (74,4 triệu VND/năm) | Tăng 1,8 triệu VND/tháng (~40,9%) |
+
+### Xác Định "Vùng An Toàn Thuế" Trong Thực Tế
+
+Trong thực tế vận hành doanh nghiệp, trước khi tính thuế TNCN, người lao động 
+được trừ các khoản bảo hiểm bắt buộc bao gồm bảo hiểm xã hội (8%), bảo hiểm y tế
+(1,5%) và bảo hiểm thất nghiệp (1%), tổng cộng chiếm 10,5% tiền lương làm căn cứ
+đóng bảo hiểm.[13, 16] Sự kết hợp giữa mức giảm trừ gia cảnh mới và nghĩa vụ bảo
+hiểm bắt buộc đã tạo ra một "vùng an toàn thuế" rộng hơn, bảo vệ những người lao
+động có thu nhập thấp và trung bình thấp khỏi nghĩa vụ nộp thuế.[4]
+
+| Số Lượng Người Phụ Thuộc | Ngưỡng Thu Nhập Tính Thuế Theo Luật Định [17] | 
+Ngưỡng Thu Nhập Gross Thực Tế Chưa Phải Nộp Thuế (Có trừ 10,5% BH bắt buộc) [4, 
+11, 16] |
+| :---: | :--- | :--- |
+| **0 người** | Trên 15,5 triệu VND/tháng | Trên 17,3 triệu VND/tháng |
+| **1 người** | Trên 21,7 triệu VND/tháng | Trên 24,2 triệu VND/tháng |
+| **2 người** | Trên 27,9 triệu VND/tháng | Trên 31,1 triệu VND/tháng |
+| **3 người** | Trên 34,1 triệu VND/tháng | Trên 38,1 triệu VND/tháng |
+| **4 người** | Trên 40,3 triệu VND/tháng | Trên 45,0 triệu VND/tháng |
+
+Sự dịch chuyển này giúp giải phóng một lượng tài chính đáng kể cho các hộ gia 
+đình, thúc đẩy tiêu dùng nội địa và tái phân phối thu nhập một cách hiệu quả hơn
+trong nền kinh tế.[7, 11]
+
+---
+
+## Tái Cấu Trúc Biểu Thuế Lũy Tiến Từng Phần và Mở Rộng Cơ Sở Thuế
+
+Một trong những cải cách mang tính đột phá của Luật số 109/2025/QH15 là việc thu
+hẹp số bậc thuế từ 7 bậc xuống còn 5 bậc đối với thu nhập từ tiền lương, tiền 
+công của cá nhân cư trú.[10, 18] Biểu thuế mới được thiết kế theo nguyên tắc kéo
+giãn khoảng cách giữa các bậc thu nhập thấp và trung bình, giúp giảm áp lực thuế
+lũy tiến dồn dập cho đối tượng lao động là chuyên viên, quản lý cấp trung và lực
+lượng lao động kỹ thuật cao.[4, 10]
+
+### Biểu Thuế Lũy Tiến Từng Phần Mới Từ Năm 2026
+
+Sự thay đổi này giữ nguyên thuế suất cao nhất là 35% nhưng nâng ngưỡng áp dụng 
+mức thuế suất này lên trên 100 triệu VND/tháng thay vì mức 80 triệu VND/tháng 
+như trước đây.[10, 18]
+
+| Bậc Thuế | Thu Nhập Tính Thuế/Năm [10, 17] | Thu Nhập Tính Thuế/Tháng [10, 17]
+| Thuế Suất (%) [10, 17] |
+| :---: | :--- | :--- | :---: |
+| **1** | Đến 120 triệu VND | Đến 10 triệu VND | 5% |
+| **2** | Trên 120 triệu đến 360 triệu VND | Trên 10 triệu đến 30 triệu VND | 
+10% |
+| **3** | Trên 360 triệu đến 720 triệu VND | Trên 30 triệu đến 60 triệu VND | 
+20% |
+| **4** | Trên 720 triệu đến 1,2 tỷ VND | Trên 60 triệu đến 100 triệu VND | 30% 
+|
+| **5** | Trên 1,2 tỷ VND | Trên 100 triệu VND | 35% |
+
+### Mở Rộng Cơ Sở Thuế Đối Với Các Loại Thu Nhập Mới
+
+Để bù đắp cho việc tăng mức giảm trừ gia cảnh và giãn biểu thuế lũy tiến, Luật 
+số 109/2025/QH15 đã bổ sung một loạt các nguồn thu chịu thuế mới, phản ánh sự 
+phát triển của các loại tài sản và phương thức giao dịch hiện đại.[3, 4] Các 
+loại thu nhập chịu thuế bổ sung bao gồm [3, 19]:
+* Thu nhập phát sinh từ hoạt động kinh doanh thương mại điện tử và kinh doanh 
+trên nền tảng số.[3, 19]
+* Thu nhập từ hoạt động đại lý, môi giới và hợp tác kinh doanh trực tiếp với tổ 
+chức.[3, 19]
+* Thu nhập từ chuyển nhượng tên miền internet quốc gia Việt Nam ".vn".[3, 19]
+* Thu nhập từ chuyển nhượng kết quả giảm phát thải khí nhà kính và các loại tín 
+chỉ carbon.[3, 19]
+* Thu nhập từ chuyển nhượng biển số xe trúng đấu giá.[3, 19]
+* Thu nhập từ chuyển nhượng tài sản số và chuyển nhượng vàng miếng.[3, 19]
+
+Riêng đối với giao dịch chuyển nhượng tài sản số và chuyển nhượng vàng miếng, 
+luật quy định áp dụng mức thuế suất trực tiếp là 0,1% tính trên giá trị chuyển 
+nhượng của từng lần giao dịch.[5, 10, 20] Cơ chế này đảm bảo tính đơn giản trong
+thu nộp, giảm thiểu chi phí tuân thủ cho người nộp thuế và nâng cao hiệu quả 
+giám sát của cơ quan quản lý trong việc kiểm soát các dòng tài sản có tính thanh
+khoản cao.[3, 10]
+
+---
+
+## Chuẩn Hóa Điều Kiện Người Phụ Thuộc và Thủ Tục Hồ Sơ Đăng Ký
+
+Nhằm đưa công tác quản lý thuế đi vào thực chất và hạn chế tình trạng lạm dụng 
+việc khai trùng hoặc khai khống người phụ thuộc, Dự thảo Nghị định hướng dẫn 
+Luật Thuế TNCN 109/2025/QH15 (công bố tháng 4 năm 2026) đề xuất thiết lập các 
+tiêu chí chuẩn hóa và khắt khe hơn đối với người phụ thuộc.[1]
+
+### Các Thay Đổi Quan Trọng Về Tiêu Chí Xác Định Người Phụ Thuộc
+
+Dự thảo Nghị định hướng tới việc siết chặt điều kiện áp dụng đối với nhiều nhóm 
+đối tượng phụ thuộc khác nhau nhằm đảm bảo tính công bằng xã hội.[1]
+
+* **Đối với con từ 18 tuổi trở lên:** Quy định mới đề xuất chỉ chấp nhận con 
+trên 18 tuổi bị mất năng lực hành vi dân sự là người phụ thuộc.[1] Điều này thay
+thế cho quy định cũ có phạm vi rộng hơn là "bị khuyết tật, không có khả năng lao
+động", qua đó đòi hỏi sự xác thực pháp lý rõ ràng hơn từ cơ quan có thẩm 
+quyền.[1]
+* **Đối với nhóm người phụ thuộc khác:** Đối tượng người phụ thuộc khác (như 
+anh, chị, em ruột; ông bà nội, ngoại; cô, dì, chú, bác; cháu ruột không nơi 
+nương tựa mà người nộp thuế trực tiếp nuôi dưỡng) bắt buộc phải đáp ứng đồng 
+thời ba điều kiện mới bao gồm: thuộc danh sách hộ nghèo hoặc hộ cận nghèo; đang 
+sống cùng hoặc được người nộp thuế chu cấp nuôi dưỡng tối thiểu bằng mức giảm 
+trừ người phụ thuộc (6,2 triệu VND/tháng); và phải có văn bản xác nhận đồng ý 
+của chính người phụ thuộc đó.[1, 21]
+* **Ngưỡng thu nhập đánh giá điều kiện:** Thay vì áp dụng mức trần cứng nhắc là 
+không quá 1 triệu VND/tháng cho tất cả các trường hợp như quy định cũ, luật mới 
+cho phép xác định linh hoạt dựa trên ngưỡng thu nhập bình quân tháng trong năm 
+từ mọi nguồn thu nhập không vượt quá mức quy định cụ thể của Bộ Tài chính trong 
+từng thời kỳ.[1, 22, 23]
+* **Thời hạn đăng ký người phụ thuộc:** Người nộp thuế phải thực hiện đăng ký 
+người phụ thuộc trước ngày 31 tháng 12 của năm tính thuế, thay vì được phép bổ 
+sung hồi tố tại thời điểm thực hiện quyết toán thuế cuối năm như quy định cũ.[1]
+* **Giới hạn ủy quyền quyết toán thuế thay:** Cá nhân chỉ được ủy quyền cho 
+doanh nghiệp quyết toán thuế thay nếu chỉ có duy nhất một nguồn thu nhập từ tiền
+lương, tiền công tại chính tổ chức đó.[1] Điều này thu hẹp đáng kể phạm vi ủy 
+quyền so với trước đây khi áp dụng chung cho cả những người có hợp đồng lao động
+từ ba tháng trở lên đang làm việc tại thời điểm quyết toán.[1]
+
+### Hệ Thống Hồ Sơ Minh Chứng Người Phụ Thuộc Chi Tiết
+
+Mỗi nhóm người phụ thuộc đòi hỏi các loại giấy tờ pháp lý cụ thể nhằm đảm bảo 
+tính chặt chẽ trong hồ sơ giảm trừ gia cảnh.[21, 24]
+
+| Nhóm Đối Tượng | Hồ Sơ Minh Chứng Cần Thiết Theo Quy Định Hiện Hành [21, 24, 
+25, 26] |
+| :--- | :--- |
+| **Con dưới 18 tuổi** | - Bản chụp Giấy khai sinh của con.<br>- Bản chụp 
+CMND/CCCD (nếu có). |
+| **Con từ 18 tuổi trở lên đang đi học** | - Bản chụp Giấy khai sinh.<br>- Bản 
+chụp CMND/CCCD.<br>- Bản chụp Thẻ sinh viên hoặc bản khai có xác nhận của nhà 
+trường, hoặc các giấy tờ khác chứng minh đang theo học tại các cơ sở giáo dục 
+đại học, cao đẳng, trung học chuyên nghiệp hoặc học nghề. |
+| **Con bị khuyết tật/Mất năng lực hành vi** | - Bản chụp Giấy khai sinh và 
+CMND/CCCD.<br>- Bản chụp Giấy xác nhận khuyết tật theo quy định của pháp luật 
+hoặc quyết định tuyên bố mất năng lực hành vi dân sự từ cơ quan thẩm quyền. |
+| **Con nuôi, con riêng, con ngoài giá thú** | - Toàn bộ hồ sơ theo từng trường 
+hợp nêu trên.<br>- Bản chụp Quyết định công nhận việc nuôi con nuôi, hoặc Quyết 
+định công nhận việc nhận cha, mẹ, con của cơ quan Nhà nước có thẩm quyền. |
+| **Vợ hoặc chồng của người nộp thuế** | - Bản chụp CMND/CCCD.<br>- Bản chụp 
+Giấy chứng nhận kết hôn hoặc Giấy xác nhận cư trú, Thông báo số định danh cá 
+nhân chứng minh quan hệ vợ chồng.<br>- Trường hợp trong độ tuổi lao động: Phải 
+bổ sung Giấy xác nhận khuyết tật hoặc hồ sơ bệnh án hiểm nghèo (như AIDS, ung 
+thư, suy thận mãn) chứng minh mất khả năng lao động. |
+| **Cha mẹ đẻ, cha mẹ vợ/chồng, cha dượng, mẹ kế, cha mẹ nuôi hợp pháp** | - Bản
+chụp CMND/CCCD.<br>- Giấy tờ xác định mối quan hệ hợp pháp (Giấy khai sinh của 
+người nộp thuế, Quyết định nhận cha/mẹ/con).<br>- Trường hợp trong độ tuổi lao 
+động: Phải có thêm Giấy xác nhận khuyết tật hoặc hồ sơ bệnh án chứng minh không 
+có khả năng lao động. |
+| **Các cá nhân khác không nơi nương tựa** | - Bản chụp CMND/CCCD hoặc Giấy khai
+sinh.<br>- Giấy tờ hợp pháp xác định nghĩa vụ nuôi dưỡng trực tiếp theo pháp 
+luật.<br>- Bản tự khai của người nộp thuế (Mẫu ban hành kèm Thông tư số 
+80/2021/TT-BTC) có xác nhận của UBND cấp xã nơi người phụ thuộc cư trú về việc 
+họ không có ai nuôi dưỡng.<br>- Trường hợp trong độ tuổi lao động: Giấy xác nhận
+khuyết tật hoặc hồ sơ bệnh án hiểm nghèo. |
+
+---
+
+## Các Khoản Giảm Trừ Mới và Ưu Đãi Thuế Gắn Với An Sinh Xã Hội
+
+Sự thay đổi mang tính nhân văn lớn nhất trong Luật số 109/2025/QH15 là việc đưa 
+các chi phí thực tế phục vụ nhu cầu thiết yếu của đời sống vào nhóm các khoản 
+được trừ trước khi tính thuế TNCN đối với thu nhập từ tiền lương, tiền công của 
+cá nhân cư trú.[5, 23]
+
+### Giảm Trừ Chi Phí Y Tế, Giáo Dục và Đào Tạo
+Dự thảo Nghị định đề xuất cho phép người nộp thuế được giảm trừ chi phí y tế 
+thực tế phát sinh trong năm trong phạm vi từ 20 triệu đến 23 triệu VND/năm.[1] 
+Đồng thời, chi phí dành cho giáo dục - đào tạo được đề xuất mức giảm trừ từ 21 
+triệu đến 24 triệu VND/năm.[1] Các khoản chi này được áp dụng cho cả bản thân 
+người nộp thuế lẫn người phụ thuộc của họ, với điều kiện phải có hóa đơn, chứng 
+từ hợp lệ và không được chi trả bởi các nguồn bảo hiểm hoặc các hình thức hỗ trợ
+tài chính khác.[1, 22] 
+
+Hiện nay, dư luận xã hội và các chuyên gia đang kiến nghị cơ quan soạn thảo làm 
+rõ việc áp dụng mức trần này cần được tính riêng cho từng người phụ thuộc thay 
+vì áp dụng tổng gộp, nhằm tránh gây bất lợi cho những gia đình đông con đi học 
+hoặc có nhiều người thân ốm đau.[27]
+
+### Tăng Định Mức Miễn Thuế Đối Với Các Khoản Phúc Lợi và An Sinh
+Nhằm tạo điều kiện cho các doanh nghiệp chăm sóc tốt hơn đời sống người lao 
+động, các định mức miễn thuế đối với một số khoản phụ cấp và phúc lợi cũng được 
+đề xuất nâng lên đáng kể.[1, 23]
+
+* **Tiền ăn giữa ca, ăn trưa:** Mức miễn thuế tối đa được đề xuất tăng lên **1,2
+triệu VND/người/tháng** do người sử dụng lao động chi trả trực tiếp hoặc gián 
+tiếp.[23] Con số này vượt trội so với mức trần cũ 730.000 VND/tháng vốn đã bị 
+bãi bỏ.[23]
+* **Tiền làm thêm giờ, làm ca đêm:** Toàn bộ tiền lương làm việc ban đêm, làm 
+thêm giờ theo quy định của pháp luật được đề xuất miễn thuế TNCN hoàn toàn, thay
+vì chỉ miễn thuế đối với phần tiền lương trả cao hơn so với giờ làm việc thông 
+thường như quy định trước đây.[5, 23]
+* **Thanh toán ngày phép chưa sử dụng:** Các khoản chi trả cho những ngày người 
+lao động không nghỉ phép theo quy định pháp luật sẽ không tính vào thu nhập chịu
+thuế TNCN.[5, 23]
+* **Trợ cấp thôi việc, trợ cấp mất việc làm:** Khoản trợ cấp thôi việc, mất việc
+nhận được theo quy định pháp luật, và cả phần doanh nghiệp chi trả vượt mức quy 
+định theo thỏa thuận giữa hai bên, đều được đề xuất không tính vào thu nhập chịu
+thuế TNCN.[23, 28]
+* **Ưu đãi thuế đối với nhân lực công nghệ số chất lượng cao:** Để khuyến khích 
+phát triển các ngành công nghệ mũi nhọn như bán dẫn, chip tích hợp và trí tuệ 
+nhân tạo (AI), Điều 41 Dự thảo Nghị định đề xuất miễn thuế TNCN hoàn toàn trong 
+thời hạn 5 năm đối với toàn bộ thu nhập từ tiền lương, tiền công của các chuyên 
+gia đáp ứng điều kiện khi tham gia vào các dự án công nghệ số trọng điểm tại các
+khu công nghệ tập trung.[1, 23]
+* **Ưu đãi thị trường tài chính cá nhân:** Bổ sung quy định giảm 50% thuế TNCN 
+đối với thu nhập từ lợi tức của nhà đầu tư cá nhân được chia từ các quỹ đầu tư 
+chứng khoán và quỹ đầu tư bất động sản hợp pháp trong thời hạn 5 năm kể từ ngày 
+1 tháng 7 năm 2026 đến hết ngày 30 tháng 6 năm 2031.[29]
+
+---
+
+## Thay Đổi Căn Bản Trong Thuế Thu Nhập Từ Kinh Doanh của Hộ và Cá Nhân Kinh 
+Doanh
+
+Luật số 109/2025/QH15 cũng mang đến một cuộc cải cách triệt để đối với hoạt động
+sản xuất, kinh doanh của hộ kinh doanh và cá nhân kinh doanh cư trú, xóa bỏ cơ 
+chế "thuế khoán" vốn tồn tại nhiều bất cập và chuyển hoàn toàn sang cơ chế quản 
+lý dựa trên doanh thu thực tế.[2, 30]
+
+### Nâng Ngưỡng Doanh Thu Miễn Thuế
+Cá nhân cư trú có hoạt động sản xuất, kinh doanh đạt doanh thu hàng năm từ **500
+triệu VND trở xuống** sẽ hoàn toàn không phải nộp thuế TNCN và thuế giá trị gia 
+tăng (GTGT).[2, 5, 10] Đây là sự điều chỉnh tăng gấp 5 lần so với mức ngưỡng cũ 
+là 100 triệu VND và tăng đáng kể so với các dự thảo trung gian trước đó.[10, 13,
+18] Quy định này giúp giảm áp lực tài chính rất lớn cho các hộ kinh doanh nhỏ lẻ
+và các cá nhân hoạt động thương mại quy mô gia đình.[5, 18]
+
+### Các Phương Pháp Tính Thuế Áp Dụng Cho Hộ Kinh Doanh và Cá Nhân Kinh Doanh
+
+Đối với cá nhân có doanh thu vượt trên ngưỡng 500 triệu VND/năm, Luật số 
+109/2025/QH15 thiết lập các cơ chế tính thuế phân lập dựa trên quy mô doanh 
+thu.[2, 18]
+
+| Quy Mô Doanh Thu/Năm | Phương Pháp Tính Thuế Hợp Pháp Được Lựa Chọn [2, 5, 18]
+| Công Thức Tính Thuế TNCN [2, 5, 18] |
+| :--- | :--- | :--- |
+| **Dưới 500 triệu VND** | Miễn thuế TNCN hoàn toàn.[2, 5] | Không phải nộp 
+thuế. |
+| **Từ 500 triệu đến 3 tỷ VND** | **Lựa chọn 1:** Tính theo tỷ lệ trên doanh thu
+tính thuế (doanh thu vượt ngưỡng).[2, 5] | $\text{Thế phải nộp} = (\text{Doanh 
+thu} - 500\text{ triệu}) \times \text{Thuế suất theo ngành}$ |
+| | **Lựa chọn 2:** Phương pháp khoán trên thu nhập thực tế chịu thuế với thuế 
+suất cố định 15% (tương đương thuế suất TNDN của doanh nghiệp nhỏ).[2, 10, 18] |
+$\text{Thế phải nộp} = (\text{Doanh thu} - \text{Chi phí hợp lý}) \times 15\%$ |
+| **Từ 3 tỷ đến 50 tỷ VND** | Tính theo thu nhập chịu thuế dựa trên sổ sách kế 
+toán xác định chi phí thực tế.[2] | $\text{Thế phải nộp} = (\text{Doanh thu} - 
+\text{Chi phí hợp lý}) \times 17\%$ |
+| **Trên 50 tỷ VND** | Tính theo thu nhập chịu thuế dựa trên sổ sách kế toán xác
+định chi phí thực tế.[2] | $\text{Thế phải nộp} = (\text{Doanh thu} - \text{Chi 
+phí hợp lý}) \times 20\%$ |
+
+Đối với phương pháp tính theo tỷ lệ trên doanh thu, mức thuế suất cụ thể được 
+quy định chi tiết theo từng nhóm ngành nghề kinh doanh [2]:
+* Phân phối, cung cấp hàng hóa: Thuế suất 0,5%.[2]
+* Dịch vụ, xây dựng không bao thầu nguyên vật liệu: Thuế suất 2%.[2]
+* Hoạt động cho thuê tài sản, đại lý bảo hiểm, đại lý xổ số, đại lý bán hàng đa 
+cấp: Thuế suất 5%.[2]
+* Hoạt động cung cấp sản phẩm và dịch vụ nội dung thông tin số (như giải trí, 
+trò chơi điện tử, phim số, ảnh số, nhạc số, quảng cáo số): Thuế suất 5%.[28]
+* Hoạt động kinh doanh khác: Thuế suất 1%.[2]
+
+Riêng đối với hoạt động cho thuê bất động sản (ngoại trừ dịch vụ kinh doanh lưu 
+trú), số thuế TNCN phải nộp được xác định bằng phần doanh thu vượt trên ngưỡng 
+500 triệu VND nhân với thuế suất 5%.[2, 5]
+
+---
+
+## Hướng Dẫn Thực Hành Xác Định Nghĩa Vụ Thuế Thu Nhập Cá Nhân
+
+Để minh họa một cách trực quan tác động của việc áp dụng đồng thời mức giảm trừ 
+gia cảnh mới và biểu thuế lũy tiến từng phần 5 bậc từ kỳ tính thuế năm 2026, hãy
+xem xét ví dụ cụ thể của một cá nhân cư trú.[15, 17]
+
+### Tình Huống Giả Định
+Bà C có tổng thu nhập chịu thuế nhận được trong tháng là 50.000.000 VND.[15] Bà 
+C đã đăng ký giảm trừ gia cảnh cho 02 người phụ thuộc (con nhỏ).[15] Các khoản 
+đóng bảo hiểm bắt buộc của Bà C được xác định trên mức lương trần quy định là 
+46.800.000 VND đối với bảo hiểm xã hội, bảo hiểm y tế và tính trên mức thực nhận
+đối với bảo hiểm thất nghiệp.[15]
+
+Nghĩa vụ đóng bảo hiểm bắt buộc của Bà C trong tháng được tính như sau [15]:
+
+$$\text{Bảo hiểm bắt buộc} = (46,8 \text{ triệu VND} \times 9,5\%) + (50,0 
+\text{ triệu VND} \times 1\%) = 4,446 \text{ triệu VND} + 0,5 \text{ triệu VND} 
+= 4,946 \text{ triệu VND}$$
+
+Số tiền này được làm tròn tương đối thành 4.900.000 VND để phục vụ việc xác định
+các khoản giảm trừ.[15]
+
+### Quy Trình Tính Toán Nghĩa Vụ Thuế TNCN
+
+**Bước 1: Tổng hợp các khoản giảm trừ hợp pháp trong tháng** [15, 17]
+* Giảm trừ gia cảnh cho bản thân người nộp thuế: $15.500.000 \text{ VND}$.[15]
+* Giảm trừ gia cảnh cho 02 người phụ thuộc: $6.200.000 \text{ VND} \times 2 = 
+12.400.000 \text{ VND}$.[15]
+* Bảo hiểm xã hội, y tế, thất nghiệp bắt buộc: $4.900.000 \text{ VND}$.[15]
+
+$$\sum \text{Các khoản giảm trừ} = 15.500.000 + 12.400.000 + 4.900.000 = 
+32.800.000 \text{ VND}$$
+
+**Bước 2: Xác định thu nhập tính thuế** [15, 17]
+
+$$\text{Thu nhập tính thuế} = \text{Thu nhập chịu thuế} - \sum \text{Các khoản 
+giảm trừ} = 50.000.000 - 32.800.000 = 17.200.000 \text{ VND}$$
+
+**Bước 3: Xác định số thuế phải nộp theo biểu thuế lũy tiến từng phần mới** [15]
+Với mức thu nhập tính thuế là 17.200.000 VND, nghĩa vụ thuế của Bà C được phân 
+bổ vào hai bậc thuế đầu tiên của biểu thuế 5 bậc mới.[15]
+* **Bậc 1:** Thu nhập tính thuế đến 10.000.000 VND chịu thuế suất 5% [15]:
+
+$$\text{Thuế Bậc 1} = 10.000.000 \text{ VND} \times 5\% = 500.000 \text{ VND}$$
+
+* **Bậc 2:** Phần thu nhập tính thuế vượt trên 10.000.000 VND đến 30.000.000 VND
+chịu thuế suất 10%.[15] Phần thu nhập chịu thuế của Bà C rơi vào bậc này là: 
+$17.200.000 - 10.000.000 = 7.200.000 \text{ VND}$.[15]
+
+$$\text{Thuế Bậc 2} = 7.200.000 \text{ VND} \times 10\% = 720.000 \text{ VND}$$
+
+* **Tổng số thuế TNCN Bà C phải nộp thực tế trong tháng:** [15]
+
+$$\text{Tổng số thuế phải nộp} = \text{Thuế Bậc 1} + \text{Thuế Bậc 2} = 500.000
++ 720.000 = 1.220.000 \text{ VND}$$
+
+*(Lưu ý: Nếu tính chính xác theo các số lẻ thập phân chưa làm tròn của khoản bảo
+hiểm bắt buộc là 4.946.000 VND, thu nhập tính thuế thực tế sẽ là 17.154.000 VND,
+tương ứng với số thuế phải nộp chính xác là 1.215.400 VND [15]).*
+
+So với biểu thuế 7 bậc cũ trước đây, việc nới rộng dải thu nhập của Bậc 2 lên 
+tới 30 triệu VND/tháng giúp cho phần lớn thu nhập của Bà C chỉ bị điều tiết ở 
+mức thuế suất thấp 10%, mang lại lợi ích tài chính rõ rệt cho người nộp thuế.[4,
+15]
+
+---
+
+## Số Hóa Công Tác Quản Lý Thuế và Thủ Tục Chuyển Tiếp Cho Doanh Nghiệp
+
+Sự thay đổi về chính sách thuế TNCN năm 2026 đòi hỏi các tổ chức chi trả thu 
+nhập và cơ quan quản lý thuế phải nâng cấp đồng bộ hạ tầng công nghệ và quy 
+trình nghiệp vụ nhằm đáp ứng các yêu cầu kiểm soát mới của Nhà nước.[1, 31]
+
+### Chuyển Đổi Sang Số Định Danh Cá Nhân và Tích Hợp Cơ Sở Dữ Liệu
+Theo quy định tại Thông tư số 86/2024/TT-BTC của Bộ Tài chính, kể từ ngày 1 
+tháng 7 năm 2025, số định danh cá nhân (12 chữ số) do Bộ Công an cấp chính thức 
+được sử dụng để thay thế hoàn toàn cho mã số thuế đối với cá nhân nộp thuế, 
+người phụ thuộc cũng như người đại diện của các hộ gia đình, hộ kinh doanh.[31, 
+32] 
+
+Sự chuyển đổi này mang lại những cải cách hành chính cốt lõi [31]:
+* Cơ quan thuế tự động tra cứu, xác thực thông tin cá nhân từ Cơ sở dữ liệu quốc
+gia về dân cư.[31]
+* Người nộp thuế không cần phải kê khai lại các trường thông tin cá nhân đã có 
+sẵn trong hệ thống quản lý của Bộ Công an.[31]
+* Việc thực hiện các thủ tục hành chính thuế có thể được thực hiện trực tiếp 
+thông qua tài khoản định danh điện tử VNeID.[31]
+
+### Quy Trình Kỹ Thuật Đăng Ký và Luân Chuyển Người Phụ Thuộc Khi Chuyển Công Ty
+Khi người lao động thay đổi nơi làm việc trong năm tính thuế 2026, quy trình 
+luân chuyển thông tin người phụ thuộc giữa cơ quan chi trả cũ và mới phải tuân 
+thủ nghiêm ngặt các bước kỹ thuật nhằm tránh tình trạng đăng ký trùng lặp mã số 
+thuế của người phụ thuộc.[13, 33]
+
+| Bước Thực Hiện | Nội Dung Nghiệp Vụ Tại Công Ty Cũ [33] | Nội Dung Nghiệp Vụ 
+Tại Công Ty Mới [33] |
+| :---: | :--- | :--- |
+| **Bước 1** | Người lao động lập Tờ khai đăng ký người phụ thuộc theo Mẫu số 
+07/ĐK-NPT-TNCN (ban hành kèm Thông tư số 80/2021/TT-BTC).[33] | Người lao động 
+chuẩn bị bộ hồ sơ chứng minh mối quan hệ hợp pháp của người phụ thuộc và tờ khai
+Mẫu số 07/ĐK-NPT-TNCN.[33] |
+| **Bước 2** | Tại cột "Thời điểm kết thúc", người lao động ghi rõ tháng cuối 
+cùng nhận lương và làm việc tại công ty cũ (ví dụ: 03/2026).[33] | Tại cột "Thời
+điểm bắt đầu", người lao động ghi rõ tháng bắt đầu nhận lương và làm việc tại 
+công ty mới (ví dụ: 04/2026).[33] |
+| **Bước 3** | Nộp tờ khai cho bộ phận kế toán của công ty cũ.[33] | Nộp toàn bộ
+hồ sơ cho bộ phận kế toán của công ty mới.[33] |
+| **Bước 4** | Kế toán sử dụng phần mềm HTKK chọn tờ khai Mẫu số 20-ĐK-TH-TCT 
+(theo Thông tư số 86/2024/TT-BTC), nhập thông tin và kết xuất file XML nộp lên 
+cổng Thuế điện tử để báo giảm (cắt) người phụ thuộc.[33, 34] | Kế toán công ty 
+mới sử dụng phần mềm HTKK nhập thông tin người phụ thuộc vào Mẫu số 
+20-ĐK-TH-TCT, ký số điện tử và nộp lên hệ thống để báo tăng người phụ thuộc từ 
+tháng tương ứng.[33, 34, 35] |
+
+Sự phối hợp nhịp nhàng giữa bên chi trả cũ và bên chi trả mới giúp bảo toàn 
+quyền lợi giảm trừ gia cảnh liên tục cho người lao động, đồng thời đảm bảo tính 
+chính xác của dữ liệu trên hệ thống quản lý của Tổng cục Thuế.[33, 35]
+
+---
+
+## Nhận Định Định Hướng Chính Sách
+
+Cuộc cải cách chính sách thuế TNCN năm 2026 theo Luật số 109/2025/QH15 đánh dấu 
+sự trưởng thành mang tính hệ thống của nền tài chính công Việt Nam.[2, 3] Việc 
+đồng thời nới rộng khoảng cách các bậc thuế, nâng mạnh mức giảm trừ gia cảnh và 
+áp dụng các cơ chế giảm trừ chi phí thực tế đối với y tế, giáo dục đã trực tiếp 
+tháo gỡ khó khăn kinh tế cho hàng triệu hộ gia đình.[1, 10, 18] 
+
+Bên cạnh đó, việc chuyển đổi mô hình quản lý thuế hộ kinh doanh sang kiểm soát 
+doanh thu thực tế và số hóa định danh thuế thông qua cơ sở dữ liệu dân cư quốc 
+gia là những bước đi mang tính nền tảng, tạo dựng một môi trường kinh doanh minh
+bạch, bình đẳng và bền vững cho tương lai.[2, 3, 31]
+
+---
+
+1. Dự thảo Nghị định hướng dẫn Luật Thuế Thu nhập cá nhân 109/2025/QH15 - EY, 
+(https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/docum
+ents/ey-vietnam-people-advisory-services-tax-alert-april-2026-draft-decree-guidi
+ng-the-implementation-of-personal-income-tax-law-income-from-salaries-and-wages-
+vn-1.pdf)
+2. Luật thuế TNCN số 109/2025/QH15 hiệu lực từ 01/07/2026, 
+(https://ketoanfata.com/luat-thue-tncn-109-2025-qh15-ngay-10-12-2025/)
+3. Luật Thuế thu nhập cá nhân 2025, số 109/2025/QH15 - Luật Việt Nam, 
+(https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh15-42
+2733-d1.html)
+4. Luật số 109/2025/QH15 - Thuế thu nhập cá nhân (TNCN): Cập nhật & hướng dẫn 
+thực thi, (https://taca.edu.vn/luat-so-109-2025-qh15-thue-thu-nhap-ca-nhan/)
+5. Tin nhanh Tư vấn Thuế & Nhân sự | Tháng 12 năm 2025 | Luật Thuế thu nhập cá 
+nhân 109/2025/QH15, 
+(https://www.ey.com/vi_vn/technical/tax/tax-and-law-updates/luat-thue-thu-nhap-c
+a-nhan-109-2025-qh15)
+6. Mức giảm trừ gia cảnh 2026 cho bản thân và người phụ thuộc, 
+(https://ketoanthienung.net/cac-khoan-giam-tru-gia-canh-moi-nhat.htm)
+7. Hiểu đúng về thời điểm áp dụng mức giảm trừ gia cảnh 15,5 triệu đồng - Báo 
+Lao Động, 
+(https://laodong.vn/kinh-doanh/hieu-dung-ve-thoi-diem-ap-dung-muc-giam-tru-gia-c
+anh-155-trieu-dong-1659532.ldo)
+8. Từ 2026, nâng mức giảm trừ gia cảnh thuế thu nhập cá nhân lên 15,5 triệu 
+đồng/tháng, 
+(https://vneconomy.vn/tu-2026-nang-muc-giam-tru-gia-canh-thue-thu-nhap-ca-nhan-l
+en-155-trieu-dongthang.htm)
+9. Untitled, 
+(https://luatvietnam.vn/thue-phi-le-phi/muc-giam-tru-gia-canh-565-33633-article.
+html#:~:text=M%E1%BB%A9c%20gi%E1%BA%A3m%20tr%E1%BB%AB%20gia%20c%E1%BA%A3nh%20t%E
+1%BB%AB%20ng%C3%A0y%2001%2F01%2F2026,%2C2%20tri%E1%BB%87u%20%C4%91%E1%BB%93ng%2F
+th%C3%A1ng.)
+10. Một số điểm mới của Luật số 109/2025/QH15 (Luật Thuế thu nhập cá nhân) - 
+Tax24, 
+(https://tax24.com.vn/thuedientu/tin-tuc/tin-tuc-chung/mot-so-diem-moi-cua-luat-
+so-1092025-qh15-luat-thue-thu-nhap-ca-nhan-6603.html)
+11. Người phụ thuộc 2026: Mức giảm trừ mới nhất & cách đăng ký chi tiết - 
+EasyHRM, (https://easyhrm.vn/tin-tuc/nguoi-phu-thuoc-2026/)
+12. Chính thức nâng giảm trừ gia cảnh lên 15,5 triệu/tháng, áp dụng từ kỳ tính 
+thuế 2026, 
+(https://tuoitre.vn/chinh-thuc-nang-giam-tru-gia-canh-len-15-5-trieu-thang-ap-du
+ng-tu-ky-tinh-thue-2026-20251017103939942.htm)
+13. Hướng dẫn chi tiết thuế thu nhập cá nhân 2026: Quy định mới, cách tính và 
+giảm trừ gia cảnh - Kế Toán Thuận Thiên, 
+(https://ketoanthuanthien.vn/kien-thuc/thue-thu-nhap-ca-nhan/)
+14. Mức giảm trừ gia cảnh | Cập nhật quy định thuế TNCN mới nhất - xCyber, 
+(https://xcyber.vn/muc-giam-tru-gia-canh-moi-nhat/)
+15. Cách tính thuế thu nhập cá nhân năm 2026 theo mức giảm trừ gia cảnh mới - 
+Báo Lao Động, 
+(https://laodong.vn/kinh-doanh/cach-tinh-thue-thu-nhap-ca-nhan-nam-2026-theo-muc
+-giam-tru-gia-canh-moi-1643574.ldo)
+16. Chính thức tăng mức giảm trừ gia cảnh lên 15,5 triệu đồng từ 2026 - MISA 
+meInvoice, 
+(https://www.meinvoice.vn/tin-tuc/37341/nang-muc-giam-tru-gia-canh-thue-tncn/)
+17. Cách tính thuế TNCN năm 2026 theo mức giảm trừ gia cảnh mới nhất - 
+E-invoice, (https://einvoice.vn/tin-tuc/tinh-thue-tncn-2026)
+18. Luật thuế thu nhập cá nhân mới 2025 số 109/2025/QH15 - MISA meInvoice, 
+(https://www.meinvoice.vn/tin-tuc/13150/luat-thue-tncn/)
+19. Tải file Luật Thuế thu nhập cá nhân 2025 - Luật Việt Nam, 
+(https://luatvietnam.vn/thue-phi-le-phi/tai-file-luat-thue-thu-nhap-ca-nhan-2025
+-565-106230-article.html)
+20. Luật Thuế thu nhập cá nhân - Chính phủ, 
+(https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat109-2025.pdf)
+21. Hồ sơ giảm trừ gia cảnh 2026 cho người phụ thuộc gồm những gì? - Nhanh.vn, 
+(https://nhanh.vn/ho-so-giam-tru-gia-canh-2026-cho-nguoi-phu-thuoc-gom-nhung-gi-
+n169243.html)
+22. Quy định giảm trừ gia cảnh trong thuế thu nhập cá nhân, 
+(https://xaydungchinhsach.chinhphu.vn/quy-dinh-giam-tru-gia-canh-trong-thue-thu-
+nhap-ca-nhan-119260327071750084.htm)
+23. Tin nhanh Tư vấn Thuế & Nhân sự | Tháng 4 năm 2026 | Dự thảo ..., 
+(https://www.ey.com/vi_vn/technical/tax/tax-and-law-updates/du-thao-nghi-dinh-hu
+ong-dan-luat-thue-thu-nhap-ca-nhan-109-2025-qh15-thu-nhap-tu-tien-luong-tien-con
+g)
+24. Hồ sơ chứng minh người phụ thuộc 2026 gồm những gì? - Luật Việt Nam, 
+(https://luatvietnam.vn/thue-phi-le-phi/ho-so-xin-giam-tru-gia-canh-565-34787-ar
+ticle.html)
+25. Thủ tục, hồ sơ chứng minh người phụ thuộc, làm thủ tục giảm trừ gia cảnh 
+thuế TNCN, 
+(https://laodong.vn/ban-doc/thu-tuc-ho-so-chung-minh-nguoi-phu-thuoc-lam-thu-tuc
+-giam-tru-gia-canh-thue-tncn-1619668.ldo)
+26. Hồ sơ giảm trừ gia cảnh cho người phụ thuộc gồm những gì? - FastCA, 
+(https://fastca.vn/ho-so-giam-tru-gia-canh-cho-nguoi-phu-thuoc-nam-2025)
+27. Dự thảo Nghị định quy định chi tiết một số điều của Luật Thuế thu ..., 
+(https://chinhphu.vn/du-thao-vbqppl/du-thao-nghi-dinh-quy-dinh-chi-tiet-mot-so-d
+ieu-cua-luat-thue-thu-nhap-ca-nhan-7780)
+28. Dự thảo - VIB Online, 
+(https://vibonline.com.vn/wp-content/uploads/2026/04/2.-Du-thao-To-trinh_.pdf)
+29. Dự thảo Nghị định hướng dẫn Luật Thuế TNCN - Cổng thông tin điện tử Bộ Tài 
+Chính, 
+(https://mof.gov.vn/tin-tuc-tai-chinh/tin-tuc-su-kien-8/du-thao-nghi-dinh-huong-
+dan-luat-thue-tncn-de-xuat-nhieu-chinh-sach-co-loi-cho-nguoi-nop-thue)
+30. Điểm mới dự thảo Luật thuế TNCN cập nhật 2025 (mới nhất) - FastCA, 
+(https://fastca.vn/tong-hop-diem-moi-du-thao-luat-thue-tncn-thay-the-tai-ve-du-t
+hao-moi-nhat-29-08-2025)
+31. Những điểm mới quan trọng cần lưu ý tại Thông tư số 86/2024/TT-BTC - MISA 
+ASP, 
+(https://asp.misa.vn/tt/kien-thuc/nhung-diem-moi-quan-trong-can-luu-y-tai-thong-
+tu-so-86-2024-tt-btc/)
+32. Thông tư 86/2024/TT-BTC quy định về đăng ký thuế - LuatVietnam, 
+(https://luatvietnam.vn/thue/thong-tu-86-2024-tt-btc-cua-bo-tai-chinh-quy-dinh-v
+e-dang-ky-thue-382319-d1.html)
+33. Cách đăng ký người phụ thuộc khi chuyển công ty đúng chuẩn - xCyber, 
+(https://xcyber.vn/cach-dang-ky-nguoi-phu-thuoc-khi-chuyen-cong-ty/)
+34. Cách đăng ký người phụ thuộc 2026 trên Dịch Vụ Công, 
+(https://ketoanthienung.net/cach-dang-ky-nguoi-phu-thuoc-giam-tru-gia-canh-moi-n
+hat.htm)
+35. 3 cách đăng ký người phụ thuộc giảm trừ gia cảnh CHI TIẾT - MISA meInvoice, 
+(https://www.meinvoice.vn/tin-tuc/18942/cach-dang-ky-nguoi-phu-thuoc-giam-tru-gi
+a-canh/)
+
+
+Discovered Sources:
+  [0] Cải Cách Toàn Diện Thuế Thu Nhập Cá Nhân Năm 2026 tại Việt Nam: Phân Tích 
+Chuyên Sâu Mức Giảm Trừ Gia Cảnh, Điều Kiện Người Phụ Thuộc và Tác Động Thực Thi
+Theo Luật Số 109/2025/QH15
+  [1] Luật số 109/2025/QH15 - Thuế thu nhập cá nhân (TNCN): Cập nhật & hướng dẫn
+thực thi
+      https://taca.edu.vn/luat-so-109-2025-qh15-thue-thu-nhap-ca-nhan/
+  [2] Một số điểm mới của Luật số 109/2025/QH15 (Luật Thuế thu nhập cá nhân) - 
+Tax24
+      https://tax24.com.vn/thuedientu/tin-tuc/tin-tuc-chung/mot-so-diem-moi-cua-
+luat-so-1092025-qh15-luat-thue-thu-nhap-ca-nhan-6603.html
+  [3] Hướng dẫn chi tiết thuế thu nhập cá nhân 2026: Quy định mới, cách tính và 
+giảm trừ gia cảnh - Kế Toán Thuận Thiên
+      https://ketoanthuanthien.vn/kien-thuc/thue-thu-nhap-ca-nhan/
+  [4] Cách tính thuế TNCN năm 2026 theo mức giảm trừ gia cảnh mới nhất - 
+E-invoice
+      https://einvoice.vn/tin-tuc/tinh-thue-tncn-2026
+  [5] Cách tính thuế thu nhập cá nhân năm 2026 theo mức giảm trừ gia cảnh mới - 
+Báo Lao Động
+      https://laodong.vn/kinh-doanh/cach-tinh-thue-thu-nhap-ca-nhan-nam-2026-the
+o-muc-giam-tru-gia-canh-moi-1643574.ldo
+  [6] Quy định giảm trừ gia cảnh trong thuế thu nhập cá nhân
+      https://xaydungchinhsach.chinhphu.vn/quy-dinh-giam-tru-gia-canh-trong-thue
+-thu-nhap-ca-nhan-119260327071750084.htm
+  [7] Chính thức tăng mức giảm trừ gia cảnh lên 15,5 triệu đồng từ 2026 - MISA 
+meInvoice
+      https://www.meinvoice.vn/tin-tuc/37341/nang-muc-giam-tru-gia-canh-thue-tnc
+n/
+  [8] Luật thuế TNCN số 109/2025/QH15 hiệu lực từ 01/07/2026
+      https://ketoanfata.com/luat-thue-tncn-109-2025-qh15-ngay-10-12-2025/
+  [9] Hiểu đúng về thời điểm áp dụng mức giảm trừ gia cảnh 15,5 triệu đồng - Báo
+Lao Động
+      https://laodong.vn/kinh-doanh/hieu-dung-ve-thoi-diem-ap-dung-muc-giam-tru-
+gia-canh-155-trieu-dong-1659532.ldo
+  [10] Chính thức nâng giảm trừ gia cảnh lên 15,5 triệu/tháng, áp dụng từ kỳ 
+tính thuế 2026
+      https://tuoitre.vn/chinh-thuc-nang-giam-tru-gia-canh-len-15-5-trieu-thang-
+ap-dung-tu-ky-tinh-thue-2026-20251017103939942.htm
+  [11] Người phụ thuộc 2026: Mức giảm trừ mới nhất & cách đăng ký chi tiết - 
+EasyHRM
+      https://easyhrm.vn/tin-tuc/nguoi-phu-thuoc-2026/
+  [12] Hồ sơ chứng minh người phụ thuộc 2026 gồm những gì? - Luật Việt Nam
+      https://luatvietnam.vn/thue-phi-le-phi/ho-so-xin-giam-tru-gia-canh-565-347
+87-article.html
+  [13] 
+      https://luatvietnam.vn/thue-phi-le-phi/muc-giam-tru-gia-canh-565-33633-art
+icle.html#:~:text=M%E1%BB%A9c%20gi%E1%BA%A3m%20tr%E1%BB%AB%20gia%20c%E1%BA%A3nh%
+20t%E1%BB%AB%20ng%C3%A0y%2001%2F01%2F2026,%2C2%20tri%E1%BB%87u%20%C4%91%E1%BB%93
+ng%2Fth%C3%A1ng.
+  [14] Mức giảm trừ gia cảnh 2026 cho bản thân và người phụ thuộc
+      https://ketoanthienung.net/cac-khoan-giam-tru-gia-canh-moi-nhat.htm
+  [15] Từ 2026, nâng mức giảm trừ gia cảnh thuế thu nhập cá nhân lên 15,5 triệu 
+đồng/tháng
+      https://vneconomy.vn/tu-2026-nang-muc-giam-tru-gia-canh-thue-thu-nhap-ca-n
+han-len-155-trieu-dongthang.htm
+  [16] Mức giảm trừ gia cảnh | Cập nhật quy định thuế TNCN mới nhất - xCyber
+      https://xcyber.vn/muc-giam-tru-gia-canh-moi-nhat/
+  [17] Tin nhanh Tư vấn Thuế & Nhân sự | Tháng 12 năm 2025 | Luật Thuế thu nhập 
+cá nhân 109/2025/QH15
+      https://www.ey.com/vi_vn/technical/tax/tax-and-law-updates/luat-thue-thu-n
+hap-ca-nhan-109-2025-qh15
+  [18] Luật Thuế thu nhập cá nhân 2025, số 109/2025/QH15 - Luật Việt Nam
+      https://luatvietnam.vn/thue/luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-qh
+15-422733-d1.html
+  [19] Tin nhanh Tư vấn Thuế & Nhân sự | Tháng 4 năm 2026 | Dự thảo ...
+      https://www.ey.com/vi_vn/technical/tax/tax-and-law-updates/du-thao-nghi-di
+nh-huong-dan-luat-thue-thu-nhap-ca-nhan-109-2025-qh15-thu-nhap-tu-tien-luong-tie
+n-cong
+  [20] Dự thảo Nghị định hướng dẫn Luật Thuế Thu nhập cá nhân 109/2025/QH15 - EY
+      https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/
+documents/ey-vietnam-people-advisory-services-tax-alert-april-2026-draft-decree-
+guiding-the-implementation-of-personal-income-tax-law-income-from-salaries-and-w
+ages-vn-1.pdf
+  [21] Dự thảo Nghị định quy định chi tiết một số điều của Luật Thuế thu ...
+      https://chinhphu.vn/du-thao-vbqppl/du-thao-nghi-dinh-quy-dinh-chi-tiet-mot
+-so-dieu-cua-luat-thue-thu-nhap-ca-nhan-7780
+  [22] Dự thảo - VIB Online
+      https://vibonline.com.vn/wp-content/uploads/2026/04/2.-Du-thao-To-trinh_.p
+df
+  [23] Dự thảo Nghị định hướng dẫn Luật Thuế TNCN - Cổng thông tin điện tử Bộ 
+Tài Chính
+      https://mof.gov.vn/tin-tuc-tai-chinh/tin-tuc-su-kien-8/du-thao-nghi-dinh-h
+uong-dan-luat-thue-tncn-de-xuat-nhieu-chinh-sach-co-loi-cho-nguoi-nop-thue
+  [24] Luật Thuế thu nhập cá nhân - Chính phủ
+      https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat109-2025.pdf
+  [25] Tải file Luật Thuế thu nhập cá nhân 2025 - Luật Việt Nam
+      https://luatvietnam.vn/thue-phi-le-phi/tai-file-luat-thue-thu-nhap-ca-nhan
+-2025-565-106230-article.html
+  [26] Điểm mới dự thảo Luật thuế TNCN cập nhật 2025 (mới nhất) - FastCA
+      https://fastca.vn/tong-hop-diem-moi-du-thao-luat-thue-tncn-thay-the-tai-ve
+-du-thao-moi-nhat-29-08-2025
+  [27] Luật thuế thu nhập cá nhân mới 2025 số 109/2025/QH15 - MISA meInvoice
+      https://www.meinvoice.vn/tin-tuc/13150/luat-thue-tncn/
+  [28] Hồ sơ giảm trừ gia cảnh 2026 cho người phụ thuộc gồm những gì? - Nhanh.vn
+      https://nhanh.vn/ho-so-giam-tru-gia-canh-2026-cho-nguoi-phu-thuoc-gom-nhun
+g-gi-n169243.html
+  [29] Thủ tục, hồ sơ chứng minh người phụ thuộc, làm thủ tục giảm trừ gia cảnh 
+thuế TNCN
+      https://laodong.vn/ban-doc/thu-tuc-ho-so-chung-minh-nguoi-phu-thuoc-lam-th
+u-tuc-giam-tru-gia-canh-thue-tncn-1619668.ldo
+  [30] Hồ sơ giảm trừ gia cảnh cho người phụ thuộc gồm những gì? - FastCA
+      https://fastca.vn/ho-so-giam-tru-gia-canh-cho-nguoi-phu-thuoc-nam-2025
+  [31] Những điểm mới quan trọng cần lưu ý tại Thông tư số 86/2024/TT-BTC - MISA
+ASP
+      https://asp.misa.vn/tt/kien-thuc/nhung-diem-moi-quan-trong-can-luu-y-tai-t
+hong-tu-so-86-2024-tt-btc/
+  [32] Thông tư 86/2024/TT-BTC quy định về đăng ký thuế - LuatVietnam
+      https://luatvietnam.vn/thue/thong-tu-86-2024-tt-btc-cua-bo-tai-chinh-quy-d
+inh-ve-dang-ky-thue-382319-d1.html
+  [33] Cách đăng ký người phụ thuộc 2026 trên Dịch Vụ Công
+      https://ketoanthienung.net/cach-dang-ky-nguoi-phu-thuoc-giam-tru-gia-canh-
+moi-nhat.htm
+  [34] Cách đăng ký người phụ thuộc khi chuyển công ty đúng chuẩn - xCyber
+      https://xcyber.vn/cach-dang-ky-nguoi-phu-thuoc-khi-chuyen-cong-ty/
+  [35] 3 cách đăng ký người phụ thuộc giảm trừ gia cảnh CHI TIẾT - MISA 
+meInvoice
+      https://www.meinvoice.vn/tin-tuc/18942/cach-dang-ky-nguoi-phu-thuoc-giam-t
+ru-gia-canh/
+  [36] Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, Luật 
+Thuế giá trị gia tăng, Luật Thuế thu nhập doanh nghiệp và Luật Thuế tiêu thụ đặc
+biệt - duthaoonline.quochoi.vn
+      https://duthaoonline.quochoi.vn/dt/luat-sua-doi-bo-sung-mot-so-dieu-cua-lu
+at-thue-thu-nhap-ca-nhan-luat-thue-gia-tri-gia-tang-luat-thue-thu-nhap-doanh-ngh
+iep-va-luat-thue-tieu-thu-dac-biet/260421171734378296
+  [37] Luật số 109/2025/QH15 của Quốc hội: Luật Thuế thu nhập cá nhân - Chính 
+phủ
+      https://chinhphu.vn/?pageid=27160&docid=216495&classid=1&typegroupid=3
+  [38] Hồ sơ chứng minh người phụ thuộc năm 2026 gồm những gì? - xCyber
+      https://xcyber.vn/ho-so-chung-minh-nguoi-phu-thuoc-nam-2026/
+  [39] Tăng giảm trừ gia cảnh từ 2026 lên 15,5 triệu đồng/tháng: Lương bao nhiêu
+phải nộp thuế TNCN? - E-invoice
+      https://einvoice.vn/tin-tuc/luong-bao-nhieu-phai-nop-thue-tncn
+  [40] Từ năm 2026, nâng mức giảm trừ với người nộp thuế lên 15,5 triệu 
+đồng/tháng
+      https://laodong.vn/infographic/tu-nam-2026-nang-muc-giam-tru-voi-nguoi-nop
+-thue-len-155-trieu-dongthang-1623231.ldo
+  [41] Thông tư số 86/2024/TT-BTC của Bộ Tài chính quy định về đăng ký thuế
+      https://baocaotaichinh.vn/thu-vien/thong-tu-so-86-2024-tt-btc-cua-bo-tai-c
+hinh-quy-dinh-ve-dang-ky-thue-1178433928-433111
+  [42] 08 điểm mới quan trọng trong Thông tư 86/2024/TT-BTC về đăng ký thuế - 
+xCyber
+      https://xcyber.vn/8-diem-moi-trong-thong-tu-86-2024-tt-btc-ve-dang-ky-thue
+/
+  [43] Những điểm mới trong Thông tư 86/2024/TT-BTC về đăng ký thuế theo Công 
+văn 339/TCT-KK – Tải về ở đâu? - NewCA
+      https://newca.vn/thong-tu-86-2024-tt-btc-ve-dang-ky-thue-theo-cong-van-339
+-tct-kk/
+  [44] Luật số 109/2025/QH15 của Quốc hội: Luật Thuế thu nhập cá nhân - Hệ thống
+văn bản
+      https://vanban.chinhphu.vn/?pageid=27160&docid=216495&classid=1&typegroupi
+d=3
+  [45] Nghị định số 320/2025/NĐ-CP của Chính phủ: Quy định chi tiết một số điều 
+và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp
+      https://vanban.chinhphu.vn/?pageid=27160&docid=216219
+  [46] Luật thuế thu nhập cá nhân mới nhất 2025 và hướng dẫn chi tiết - FastCA
+      https://fastca.vn/luat-thue-thu-nhap-ca-nhan-moi-nhat-2025
+
+Run 'nlm research import 733c1055-a6e4-4b21-b7ae-b3db797983fb <task-id>' to 
+import sources.

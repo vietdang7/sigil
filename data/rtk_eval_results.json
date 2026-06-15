@@ -1,0 +1,344 @@
+[
+  {
+    "label": "ls dir",
+    "category": "fs",
+    "raw_tokens": 663.0,
+    "rtk_tokens": 114.0,
+    "saving_pct": 82.8,
+    "stable": true,
+    "raw_runs": [
+      663,
+      663,
+      663
+    ],
+    "rtk_runs": [
+      114,
+      114,
+      114
+    ],
+    "rtk_sample": ".superpowers/\ndata/\ndocs/\nscripts/\nsigil.egg-info/\ntests/\n.gitignore  64B\nREADME.md  7.0K\nUSER_GUIDE.md  15.2K\ncompressor.py  16.9K\ncompressor_v2.py  12.4K\ndecoder-prompt-v2.txt  750B\ndecoder-prompt.txt  1.0K\npyproject.toml  205B\nrequirements.txt  92B\nsigil.py  6.4K\n"
+  },
+  {
+    "label": "find *.py",
+    "category": "fs",
+    "raw_tokens": 215.0,
+    "rtk_tokens": 132.0,
+    "saving_pct": 38.6,
+    "stable": true,
+    "raw_runs": [
+      215,
+      215,
+      215
+    ],
+    "rtk_runs": [
+      132,
+      132,
+      132
+    ],
+    "rtk_sample": "30F 3D:\n\n./ compressor.py compressor_v2.py sigil.py\nscripts/ __init__.py codec.py eval_harness.py fidelity_test.py investigate_ratio.py rtk_eval.py sigil_chat.py tokens.py v2_experiment.py v2_fidelity.py v2_m4_code.py v2_production_measure.py\ntests/ __init__.py conftest.py test_c"
+  },
+  {
+    "label": "read py (compressor.py)",
+    "category": "read-default",
+    "raw_tokens": 4435.0,
+    "rtk_tokens": 4435.0,
+    "saving_pct": 0.0,
+    "stable": true,
+    "raw_runs": [
+      4435,
+      4435,
+      4435
+    ],
+    "rtk_runs": [
+      4435,
+      4435,
+      4435
+    ],
+    "rtk_sample": "# compressor.py\n\"\"\"SIGIL compressor — single-file deterministic prose-to-SIGIL compressor.\n\nSee docs/superpowers/specs/2026-04-20-sigil-language-design.md for the\ndesign. Organized as a series of functions (stages 1-5) plus helper\nclasses (Lexicon, Profile).\n\"\"\"\n\nfrom __future__ "
+  },
+  {
+    "label": "read py minimal",
+    "category": "read-min",
+    "raw_tokens": 4435.0,
+    "rtk_tokens": 4211.0,
+    "saving_pct": 5.1,
+    "stable": true,
+    "raw_runs": [
+      4435,
+      4435,
+      4435
+    ],
+    "rtk_runs": [
+      4211,
+      4211,
+      4211
+    ],
+    "rtk_sample": "\"\"\"SIGIL compressor — single-file deterministic prose-to-SIGIL compressor.\n\nSee docs/superpowers/specs/2026-04-20-sigil-language-design.md for the\ndesign. Organized as a series of functions (stages 1-5) plus helper\nclasses (Lexicon, Profile).\n\"\"\"\n\nfrom __future__ import annotatio"
+  },
+  {
+    "label": "read py aggressive",
+    "category": "read-agg",
+    "raw_tokens": 4435.0,
+    "rtk_tokens": 402.0,
+    "saving_pct": 90.9,
+    "stable": true,
+    "raw_runs": [
+      4435,
+      4435,
+      4435
+    ],
+    "rtk_runs": [
+      402,
+      402,
+      402
+    ],
+    "rtk_sample": "from __future__ import annotations\nimport yaml\nimport regex as re2  # `regex` package — richer than stdlib `re`\nfrom dataclasses import dataclass\nfrom typing import Optional\nclass Lexicon:\n    // ... implementation\n    def from_file(cls, path: str) -> \"Lexicon\":\n    // ... implem"
+  },
+  {
+    "label": "read py ultra",
+    "category": "read-ultra",
+    "raw_tokens": 4435.0,
+    "rtk_tokens": 4435.0,
+    "saving_pct": 0.0,
+    "stable": true,
+    "raw_runs": [
+      4435,
+      4435,
+      4435
+    ],
+    "rtk_runs": [
+      4435,
+      4435,
+      4435
+    ],
+    "rtk_sample": "# compressor.py\n\"\"\"SIGIL compressor — single-file deterministic prose-to-SIGIL compressor.\n\nSee docs/superpowers/specs/2026-04-20-sigil-language-design.md for the\ndesign. Organized as a series of functions (stages 1-5) plus helper\nclasses (Lexicon, Profile).\n\"\"\"\n\nfrom __future__ "
+  },
+  {
+    "label": "git status",
+    "category": "git",
+    "raw_tokens": 212.0,
+    "rtk_tokens": 183.0,
+    "saving_pct": 13.7,
+    "stable": true,
+    "raw_runs": [
+      212,
+      212,
+      212
+    ],
+    "rtk_runs": [
+      183,
+      183,
+      183
+    ],
+    "rtk_sample": "* feat/sigil-v2\n?? data/answer.txt\n?? data/eval_bundle.json\n?? data/long_doc.json\n?? data/probe_big.json\n?? data/probe_codec.txt\n?? data/probe_dedia.txt\n?? data/probe_natural.txt\n?? data/probe_payloads.json\n?? data/user_doc_pit.sigil\n?? data/user_doc_pit.txt\n?? docs/2026-06-13-de"
+  },
+  {
+    "label": "git log -20",
+    "category": "git",
+    "raw_tokens": 2411.0,
+    "rtk_tokens": 894.0,
+    "saving_pct": 62.9,
+    "stable": true,
+    "raw_runs": [
+      2411,
+      2411,
+      2411
+    ],
+    "rtk_runs": [
+      894,
+      894,
+      894
+    ],
+    "rtk_sample": "0acbc77 feat(sigil_chat): --lexicon flag to switch lexicon per session (tech/legal/etc) (8 weeks ago) <Viet Dang>\n3449b48 feat(v2-tech): extend lexicon with tech/semiconductor VN vocabulary (8 weeks ago) <Viet Dang>\n  Added ~40 entries covering:\n  supply/demand/capacity/shortage/"
+  },
+  {
+    "label": "git show HEAD",
+    "category": "git",
+    "raw_tokens": 550.0,
+    "rtk_tokens": 407.0,
+    "saving_pct": 26.0,
+    "stable": true,
+    "raw_runs": [
+      550,
+      550,
+      550
+    ],
+    "rtk_runs": [
+      407,
+      407,
+      407
+    ],
+    "rtk_sample": "0acbc77 feat(sigil_chat): --lexicon flag to switch lexicon per session (tech/legal/etc) (8 weeks ago) <Viet Dang>\nscripts/sigil_chat.py | 9 ++++++---\n 1 file changed, 6 insertions(+), 3 deletions(-)\n\nscripts/sigil_chat.py\n  @@ -44,9 +44,9 @@ CYAN = \"\\x1b[36m\"\n  -def load_assets()"
+  },
+  {
+    "label": "git diff HEAD~3",
+    "category": "git",
+    "raw_tokens": 15237.0,
+    "rtk_tokens": 5064.0,
+    "saving_pct": 66.8,
+    "stable": true,
+    "raw_runs": [
+      15237,
+      15237,
+      15237
+    ],
+    "rtk_runs": [
+      5064,
+      5064,
+      5064
+    ],
+    "rtk_sample": "USER_GUIDE.md                  | 462 +++++++++++++++++++++++++++++++++++++++++\n data/sigil-lexicon-v2-tech.yml | 342 ++++++++++++++++++++++++++++++\n scripts/sigil_chat.py          | 215 +++++++++++++++++++\n 3 files changed, 1019 insertions(+)\n\nChanges:\n\nUSER_GUIDE.md\n  @@ -0,0 +1"
+  },
+  {
+    "label": "grep token",
+    "category": "grep",
+    "raw_tokens": 1008350.0,
+    "rtk_tokens": 14.0,
+    "saving_pct": 100.0,
+    "stable": true,
+    "raw_runs": [
+      1008350,
+      1008350,
+      1008350
+    ],
+    "rtk_runs": [
+      14,
+      14,
+      14
+    ],
+    "rtk_sample": "44648 matches in 0 files:\n\n[+44648 more]\n"
+  },
+  {
+    "label": "json probe_big",
+    "category": "json",
+    "raw_tokens": 6715.0,
+    "rtk_tokens": 107.0,
+    "saving_pct": 98.4,
+    "stable": true,
+    "raw_runs": [
+      6715,
+      6715,
+      6715
+    ],
+    "rtk_runs": [
+      107,
+      107,
+      107
+    ],
+    "rtk_sample": "{\n  codec: \"a) Cơ quan State, đơn vị lực lượng vũ trang nhân dân sử dụng...\"\n  dedia: \"a) Co quan nha nuoc, don vi luc luong vu trang nhan dan su dung tai san nha n...\"\n  natural: \"a) Cơ quan nhà nước, đơn vị lực lượng vũ trang nhân dân sử...\"\n}\n"
+  },
+  {
+    "label": "json keys-only",
+    "category": "json",
+    "raw_tokens": 6715.0,
+    "rtk_tokens": 27.0,
+    "saving_pct": 99.6,
+    "stable": true,
+    "raw_runs": [
+      6715,
+      6715,
+      6715
+    ],
+    "rtk_runs": [
+      27,
+      27,
+      27
+    ],
+    "rtk_sample": "{\n  codec: string[5749],\n  dedia: string[5085],\n  natural: string[6698]\n}\n"
+  },
+  {
+    "label": "pytest",
+    "category": "test",
+    "raw_tokens": 23.0,
+    "rtk_tokens": 14.0,
+    "saving_pct": 39.1,
+    "stable": true,
+    "raw_runs": [
+      23,
+      23,
+      23
+    ],
+    "rtk_runs": [
+      14,
+      14,
+      14
+    ],
+    "rtk_sample": "SUMMARY:\n  89 passed in 0.95s\n\n"
+  },
+  {
+    "label": "VN read default",
+    "category": "vn-prose",
+    "raw_tokens": 1760.0,
+    "rtk_tokens": 1760.0,
+    "saving_pct": 0.0,
+    "stable": true,
+    "raw_runs": [
+      1760,
+      1760,
+      1760
+    ],
+    "rtk_runs": [
+      1760,
+      1760,
+      1760
+    ],
+    "rtk_sample": "LUẬT THUẾ THU NHẬP CÁ NHÂN\n\nCăn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;\n\nQuốc hội ban hành Luật Thuế thu nhập cá nhân.\n\nChương I NHỮNG QUY ĐỊNH CHUNG\n\nĐiều 1. Phạm vi điều chỉnh\nLuật này quy định "
+  },
+  {
+    "label": "VN read minimal",
+    "category": "vn-prose",
+    "raw_tokens": 1760.0,
+    "rtk_tokens": 1760.0,
+    "saving_pct": 0.0,
+    "stable": true,
+    "raw_runs": [
+      1760,
+      1760,
+      1760
+    ],
+    "rtk_runs": [
+      1760,
+      1760,
+      1760
+    ],
+    "rtk_sample": "LUẬT THUẾ THU NHẬP CÁ NHÂN\n\nCăn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;\n\nQuốc hội ban hành Luật Thuế thu nhập cá nhân.\n\nChương I NHỮNG QUY ĐỊNH CHUNG\n\nĐiều 1. Phạm vi điều chỉnh\nLuật này quy định "
+  },
+  {
+    "label": "VN read aggressive",
+    "category": "vn-prose",
+    "raw_tokens": 1760.0,
+    "rtk_tokens": 1760.0,
+    "saving_pct": 0.0,
+    "stable": true,
+    "raw_runs": [
+      1760,
+      1760,
+      1760
+    ],
+    "rtk_runs": [
+      1760,
+      1760,
+      1760
+    ],
+    "rtk_sample": "LUẬT THUẾ THU NHẬP CÁ NHÂN\n\nCăn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;\n\nQuốc hội ban hành Luật Thuế thu nhập cá nhân.\n\nChương I NHỮNG QUY ĐỊNH CHUNG\n\nĐiều 1. Phạm vi điều chỉnh\nLuật này quy định "
+  },
+  {
+    "label": "VN read ultra",
+    "category": "vn-prose",
+    "raw_tokens": 1760.0,
+    "rtk_tokens": 1760.0,
+    "saving_pct": 0.0,
+    "stable": true,
+    "raw_runs": [
+      1760,
+      1760,
+      1760
+    ],
+    "rtk_runs": [
+      1760,
+      1760,
+      1760
+    ],
+    "rtk_sample": "LUẬT THUẾ THU NHẬP CÁ NHÂN\n\nCăn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;\n\nQuốc hội ban hành Luật Thuế thu nhập cá nhân.\n\nChương I NHỮNG QUY ĐỊNH CHUNG\n\nĐiều 1. Phạm vi điều chỉnh\nLuật này quy định "
+  }
+]

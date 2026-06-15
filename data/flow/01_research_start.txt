@@ -1,0 +1,11 @@
+✓ Research started
+  Query: Mức giảm trừ gia cảnh và người phụ thuộc trong thuế thu nhập cá nhân 
+mới nhất năm 2026 tại Việt Nam theo Luật số 109/2025/QH15
+  Source: web
+  Mode: deep
+  Notebook ID: 733c1055-a6e4-4b21-b7ae-b3db797983fb
+  Task ID: 2a208f98-93bb-4f79-aa1e-100976477c99
+
+Estimated time: ~5 minutes
+Run 'nlm research status 733c1055-a6e4-4b21-b7ae-b3db797983fb' to check 
+progress.

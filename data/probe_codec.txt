@@ -1,0 +1,80 @@
+a) Cơ quan State, đơn vị lực lượng vũ trang nhân dân sử dụng tài sản State;
+b) Cán bộ, công chức, viên chức;
+c) Sĩ quan, hạ sĩ quan, quân nhân chuyên nghiệp;
+d) Người đang bị truy cứu trách nhiệm hình sự;
+đ) Người chưa thành niên, người bị hạn chế/mất năng lực hành vi dân sự;
+e) Tổ chức là LegalEntity thương mại bị cấm kinh doanh.
+a) Tên Co và mã số Co;
+b) Địa chỉ trụ sở chính;
+c) Họ, tên, địa chỉ, quốc tịch, số giấy tờ pháp lý của LegalRep;
+d) CharCap.
+a) Tên Co và mã số Co;
+b) Địa chỉ trụ sở chính;
+c) Họ, tên, địa chỉ liên lạc, quốc tịch, số giấy tờ pháp lý của cá nhân wrt chủ Own;
+d) CharCap wrt công ty, InvCap wrt Co tư nhân.
+FNI có thể Establish các loại hình Co:
+a) Giấy đề nghị Register Co (theo mẫu);
+b) Charter;
+c) Bản sao giấy tờ pháp lý của chủ Own (hộ chiếu wrt cá nhân nước ngoài);
+d) Bản sao IRC (IRC);
+đ) Văn bản ủy quyền cho người Submit Dossier (nếu không phải chủ Own trực tiếp Submit);
+e) Giấy xác nhận vốn pháp định (wrt ngành nghề yêu cầu vốn pháp định).
+a) Giấy đề nghị Register Co;
+b) Charter;
+c) Danh sách Member;
+d) Bản sao giấy tờ pháp lý của từng Member;
+đ) Bản sao IRC (IRC);
+e) Contract liên doanh (nếu có đối tác Việt Nam).
+a) Submit Dossier trực tiếp tại BRO;
+b) Submit Dossier qua mạng điện tử (Cổng thông tin quốc gia về Register Co).
+a) Công bố nội dung Register Co trên Cổng thông tin quốc gia;
+b) Khắc con dấu Co;
+c) Register thuế tại cơ quan thuế;
+d) Mở tài khoản ngân hàng;
+đ) Notify mẫu con dấu.
+a) Ưu đãi CIT, bao gồm Apply mức TaxRate CIT thấp hơn mức TaxRate thông thường có Term hoặc toàn bộ thời gian Perform InvProject; TaxExempt, TaxRed và các ưu đãi khác theo Provide của pháp luật về CIT;
+b) TaxExempt nhập khẩu wrt hàng hóa nhập khẩu để tạo tài sản cố định; nguyên liệu, vật tư, linh kiện nhập khẩu để sản xuất theo Provide của pháp luật về thuế xuất khẩu, thuế nhập khẩu;
+c) Miễn, Cut tiền thuê đất, tiền sử dụng đất, thuế sử dụng đất;
+d) Khấu hao nhanh, tăng mức chi phí được trừ khi tính thu nhập chịu thuế.
+a) Hoạt động công nghệ cao, sản phẩm công nghiệp hỗ trợ, nghiên cứu và phát triển;
+b) Sản xuất vật liệu mới, năng lượng mới, năng lượng sạch, năng lượng tái tạo;
+c) Sản xuất sản phẩm tiết kiệm năng lượng;
+d) Sản xuất sản phẩm điện tử, sản phẩm cơ khí trọng điểm, máy nông nghiệp;
+đ) Đóng tàu;
+e) Sản xuất, lắp ráp ô tô, phụ tùng ô tô;
+g) Công nghiệp môi trường, xây dựng kết cấu hạ tầng, vận tải hành khách công cộng tại đô thị;
+h) Giáo dục mầm non, giáo dục phổ thông, giáo dục nghề nghiệp, giáo dục đại học;
+i) Khám bệnh, chữa bệnh; sản xuất thuốc, nguyên liệu làm thuốc;
+k) Nghiên cứu khoa học và phát triển công nghệ;
+l) Ứng dụng công nghệ thông tin;
+a) HardArea, SpecHardArea;
+b) Khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế.
+a) InvProject Establish mới hoặc mở rộng trung tâm nghiên cứu và phát triển (R&D) có tổng InvCap từ 3.000 tỷ đồng trở lên;
+b) InvProject Establish mới trung tâm đổi mới sáng tạo quốc gia;
+c) InvProject thuộc ngành, nghề đặc biệt InvIncent có quy mô InvCap từ 30.000 tỷ đồng trở lên.
+Inv được hỗ trợ đầu tư bao gồm:
+1. Hỗ trợ phát triển hệ thống kết cấu hạ tầng kỹ thuật, hạ tầng xã hội trong và ngoài hàng rào dự án;
+2. Hỗ trợ đào tạo, phát triển nguồn nhân lực;
+3. Hỗ trợ tín dụng;
+4. Hỗ trợ tiếp cận mặt bằng sản xuất, kinh doanh; hỗ trợ di dời cơ sở sản xuất ra khỏi đô thị;
+5. Hỗ trợ khoa học, kỹ thuật, chuyển giao công nghệ.
+a) Hoạt động công nghệ cao theo Provide của pháp luật về công nghệ cao, bao gồm:
+b) Sản phẩm công nghiệp hỗ trợ thuộc Danh mục sản phẩm công nghiệp hỗ trợ ưu tiên phát triển;
+c) Sản xuất năng lượng sạch, năng lượng tái tạo, năng lượng từ việc tiêu hủy chất thải;
+d) Sản xuất ô tô, phụ tùng ô tô, đóng tàu;
+đ) Giáo dục đại học, giáo dục nghề nghiệp;
+e) Khám chữa bệnh, sản xuất thuốc, nguyên liệu thuốc, sinh phẩm y tế;
+g) Đầu tư kinh doanh hạ tầng khu công nghiệp, khu chế xuất, khu công nghệ cao, khu chức năng trong khu kinh tế;
+h) Nông nghiệp ứng dụng công nghệ cao, nông nghiệp hữu cơ;
+a) Các huyện miền núi, vùng cao, vùng sâu, vùng xa;
+b) Vùng có điều kiện kinh tế - xã hội khó khăn theo danh sách Gov ban hành.
+a) Các xã đặc biệt khó khăn vùng dân tộc thiểu số và miền núi;
+b) Các xã đặc biệt khó khăn vùng bãi ngang ven biển và hải đảo.
+a) Khu công nghiệp được Establish theo Provide pháp luật;
+b) Khu chế xuất;
+c) Khu công nghệ cao: Hòa Lạc, Đà Nẵng, TP.HCM;
+d) Khu kinh tế: Vân Đồn, Phú Quốc, Bắc Vân Phong, Dung Quất, Chu Lai, Chân Mây - Lăng Cô, Nhơn Hội, Đình Vũ - Cát Hải, Nghi Sơn...
+a) IRC (IRC);
+b) ERC (ERC);
+c) Dossier InvProject;
+d) Tài liệu chứng minh Meet điều kiện ưu đãi.
