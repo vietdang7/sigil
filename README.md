@@ -38,7 +38,7 @@ slice Headroom leaves untouched. No fork, no adapter needed.
 Requires Python ≥ 3.11.
 
 ```bash
-cd /Users/vietdang/lang-research      # or wherever this repo lives
+cd /path/to/lang-research             # this repo's root (the dir containing sigil.py)
 python -m venv .venv && source .venv/bin/activate
 
 # --- SIGIL core ---
